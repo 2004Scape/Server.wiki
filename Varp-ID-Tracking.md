@@ -11,6 +11,23 @@ note: to appear first cannot be organized into quests folder, the rest may
 2. ?
 3. mcannon_ammo
 
+### src/scripts/?/
+
+4. ?
+5. grail_progress
+6. ?
+7. ?
+8. ?
+9. ?
+10. cog_progress
+11. fishingcompo_progress
+12. ?
+13. ?
+14. arthur_progress
+15. ?
+16. ?
+17. arena_progress
+
 ### src/scripts/music/
 
 18. music_mode
