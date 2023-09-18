@@ -1,0 +1,68 @@
+## March 3 2004
+
+* Regenerated IDs
+
+### src/scripts/music/
+
+18. music_mode
+19. ?
+20. music1
+21. music2
+22. music3
+23. music4
+24. music5
+25. music6
+
+## March 17 2004
+
+* Revision 204
+
+### src/scripts/tutorial/
+
+281. tutorial_progress
+
+## March 25 2004
+
+* "Duelling and Extras"
+
+286. duel_settings
+
+## April 1 2004
+
+* "RuneScape chat improved!"
+* Split private chat onto main window
+
+287. split_privatechat
+
+## April 15 2004
+
+* Revision 216 or 217
+* "The Underground Pass"
+* Underground Pass launched (varp 161 in use for quest progress)
+* Iban staff usable/chargeable
+* Hide option in chat filter
+
+## April 20 2004
+
+* Revision 218
+* "Enchanting Rings"
+
+290. ring_of_recoil (guess)
+291. ring_of_forging (guess)
+
+## May 5 2004
+
+* Revision 222
+* "Bigger Banks & Treasure Trails"
+
+### src/scripts/minigames/game_trail/
+
+292. trail_clue
+
+## May 18 2004
+
+* Revision 225
+* "Big Chompy Bird Hunting"
+
+293. chompybird_progress
+294. chompybird_kills (guess)
