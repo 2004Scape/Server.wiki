@@ -2,6 +2,13 @@
 
 * Regenerated IDs
 
+### src/scripts/mcannon/
+
+0. mcannon_progress
+1. ?
+2. ?
+3. mcannon_ammo
+
 ### src/scripts/music/
 
 18. music_mode
@@ -12,6 +19,8 @@
 23. music4
 24. music5
 25. music6
+
+### src/scripts/?/
 
 ## March 17 2004
 
