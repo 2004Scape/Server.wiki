@@ -2,48 +2,32 @@
 
 * Regenerated IDs
 
-### src/scripts/mcannon/
-
-note: to appear first cannot be organized into quests folder, the rest may
-
-0. mcannon_progress
-1. ?
-2. ?
-3. mcannon_ammo
-
-### src/scripts/?/
-
-4. ?
-5. grail_progress
-6. ?
-7. ?
-8. ?
-9. ?
-10. cog_progress
-11. fishingcompo_progress
-12. ?
-13. ?
-14. arthur_progress
-15. ?
-16. ?
-17. arena_progress
-
-### src/scripts/music/
-
-18. music_mode
-19. ?
-20. music1
-21. music2
-22. music3
-23. music4
-24. music5
-25. music6
-
-### src/scripts/player/
-
-### src/scripts/skill_combat/
-
-### src/scripts/skill_cooking/
+|Varp|Name|Folder|Note|
+|-|-|-|-|
+|0|mcannon_progress|src/scripts/mcannon/|Has to be in top-level mcannon folder to appear first|
+|3|mcannon_ammo|src/scripts/mcannon/|
+|5|grail_progress|
+|10|cog_progress|
+|11|fishingcompo_progress|
+|14|arthur_progress|
+|17|arena_progress|
+|18|music_mode|src/scripts/music/|
+|20|music1|
+|21|music2|
+|22|music3|
+|23|music4|
+|24|music5|
+|25|music6|
+|26|ikov_progress|
+|29|cook_progress|
+|30|drunkmonk_progress|
+|31|doric_progress|
+|32|haunted_progress|
+|43|attackstyle|
+|60|sheepherder_progress|
+|62|gobdip_progress|
+|63|runemysteries_progress|
+|65|waterfall_progress|
 
 ## March 17 2004
 
