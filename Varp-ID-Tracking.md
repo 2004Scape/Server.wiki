@@ -20,7 +20,11 @@
 24. music5
 25. music6
 
-### src/scripts/?/
+### src/scripts/player/
+
+### src/scripts/skill_combat/
+
+### src/scripts/skill_cooking/
 
 ## March 17 2004
 
