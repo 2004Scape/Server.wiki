@@ -33,22 +33,26 @@
 
 * Revision 204
 
-### src/scripts/tutorial/
-
-281. tutorial_progress
+|Varp|Name|Folder|Note|
+|-|-|-|-|
+|281|tutorial_progress|src/scripts/tutorial/|
 
 ## March 25 2004
 
 * "Duelling and Extras"
 
-286. duel_settings
+|Varp|Name|Folder|Note|
+|-|-|-|-|
+|286|duel_settings|
 
 ## April 1 2004
 
 * "RuneScape chat improved!"
 * Split private chat onto main window
 
-287. split_privatechat
+|Varp|Name|Folder|Note|
+|-|-|-|-|
+|287|split_privatechat|
 
 ## April 15 2004
 
@@ -63,8 +67,10 @@
 * Revision 218
 * "Enchanting Rings"
 
-290. ring_of_recoil (guess)
-291. ring_of_forging (guess)
+|Varp|Name|Folder|Note|
+|-|-|-|-|
+|290|ring_of_recoil||No confirmation on varp|
+|291|ring_of_forging||No confirmation on varp|
 
 ## May 5 2004
 
@@ -73,7 +79,9 @@
 
 ### src/scripts/minigames/game_trail/
 
-292. trail_clue
+|Varp|Name|Folder|Note|
+|-|-|-|-|
+|292|trail_clue|src/scripts/minigames/game_trail/|
 
 ## May 18 2004
 
