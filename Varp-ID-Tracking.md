@@ -80,5 +80,7 @@
 * Revision 225
 * "Big Chompy Bird Hunting"
 
-293. chompybird_progress
-294. chompybird_kills (guess)
+|Varp|Name|Folder|Note|
+|-|-|-|-|
+|293|chompybird_progress|src/scripts/quests/quest_chompybird/|No confirmation on folder name|
+|294|chompybird_kills|src/scripts/quests/quest_chompybird/|No confirmation on varp|
