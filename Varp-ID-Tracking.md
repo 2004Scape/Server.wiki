@@ -4,6 +4,8 @@
 
 ### src/scripts/mcannon/
 
+note: to appear first cannot be organized into quests folder
+
 0. mcannon_progress
 1. ?
 2. ?
