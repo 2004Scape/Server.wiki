@@ -38,7 +38,7 @@
 
 * Revision 216 or 217
 * "The Underground Pass"
-* Underground Pass launched (varp 161 in use for quest progress)
+* Underground Pass launched (varp 161 in use for quest progress as it was available pre-launch)
 * Iban staff usable/chargeable
 * Hide option in chat filter
 
