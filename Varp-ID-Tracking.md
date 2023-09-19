@@ -48,9 +48,10 @@ Lots of unknowns here. Assumption is that .varp files are loaded alphabetically 
 |60|sheepherder_progress|
 |62|gobdip_progress|
 |63|runemysteries_progress|
-|67|waterfall_progress|
-|68|waterfall_progress|
-|71|hetty_progress|
+|65|waterfall_progress|
+|67|hetty_progress|
+|68|biohazard_progress|
+|71|hunt_progress|
 |75|boat_takeoff|
 |76|scorpcatcher_progress|
 |77|barcrawl_progress|
