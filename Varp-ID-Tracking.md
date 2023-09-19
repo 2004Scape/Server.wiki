@@ -2,7 +2,7 @@
 
 * Regenerated IDs
 
-Lots of unknowns here. Assumption is that it's all alphabetical (everything else is) and we don't know the 2004 folder structure. We know some of OSRS' structure, but I have seen reorganization done across OSRS design streams that means we can't rely on it 100%.
+Lots of unknowns here. Assumption is that .varp files are loaded alphabetically based on their folder/filename (everything else is) and we don't know the 2004 folder structure. We know some of OSRS' structure, but I have seen reorganization done across OSRS design streams that means we can't rely on it 100%.
 
 |Varp|Name|Folder|Note|
 |-|-|-|-|
