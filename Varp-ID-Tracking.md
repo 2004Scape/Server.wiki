@@ -1,4 +1,4 @@
-**Note to other projects: this level is detail has no benefit beyond documenting the original game. The later your revision, the harder it will be.**
+**Note to other projects: this level of detail has no benefit beyond documenting the original game. The later your revision, the harder it will be.**
 
 ## March 3 2004
 
