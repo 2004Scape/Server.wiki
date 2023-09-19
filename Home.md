@@ -1,1 +1,1 @@
-Welcome to the Server wiki!
+# 2004scape
