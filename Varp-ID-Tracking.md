@@ -32,17 +32,17 @@ Lots of unknowns here. Assumption is that .varp files are loaded alphabetically 
 |44|com_stabattack||No confirmation on varp. Equipment bonuses.|
 |45|com_stabdef||No confirmation on varp. Equipment bonuses.|
 |46|com_slashattack||No confirmation on varp. Equipment bonuses.|
-|47|com_slashdef||No confirmation on varp. Equipment bonuses. Leaked name.|
+|47|com_slashdef||Equipment bonuses. Leaked name.|
 |48|com_crushattack||No confirmation on varp. Equipment bonuses.|
 |49|com_crushdef||No confirmation on varp. Equipment bonuses.|
-|50|com_magicattack||No confirmation on varp. Equipment bonuses. Leaked name.|
+|50|com_magicattack||Equipment bonuses. Leaked name.|
 |51|com_magicdef||No confirmation on varp. Equipment bonuses.|
 |52|com_rangeattack||No confirmation on varp. Equipment bonuses.|
 |53|com_rangedef||No confirmation on varp. Equipment bonuses.|
 |54|com_strength||No confirmation on varp. Equipment bonuses.|
 |55|com_prayer||No confirmation on varp. Equipment bonuses.|
 |56|com_attackanim||No confirmation on varp.|
-|57|com_defendanim||No confirmation on varp. Leaked name.|
+|57|com_defendanim||Leaked name.|
 |58|com_attacksound||No confirmation on varp.|
 |59|com_attackspeed||No confirmation on varp.|
 |60|sheepherder_progress|
