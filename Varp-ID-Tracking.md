@@ -68,9 +68,9 @@
 |148|crest_progress|
 |150|grandtree_progress|
 |153|glider_takeoff|
-|156|target1|
-|157|target2|
-|158|target3|
+|156|target1||Ranging minigame interface|
+|157|target2||Ranging minigame interface|
+|158|target3||Ranging minigame interface|
 |159|seaslug_progress|
 |160|imp_progress|
 |161|upass_progress|
@@ -97,9 +97,9 @@
 |222|demon_progress|
 |223|hazeelcult_progess|
 |226|ball_progress|
-|261|temp_if1||Used in thessalia makeover interface|
-|262|temp_if2||Used in thessalia makeover interface|
-|263|temp_if3||Used in thessalia makeover interface|
+|261|temp_if1||Thessalia makeover interface|
+|262|temp_if2||Thessalia makeover interface|
+|263|temp_if3||Thessalia makeover interface|
 |267|magearena_progress|
 |273|prince_progress|
 
