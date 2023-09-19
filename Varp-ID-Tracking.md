@@ -39,11 +39,9 @@ Lots of unknowns here. Assumption is that .varp files are loaded alphabetically 
 |51|com_magicdef||No confirmation on varp. Equipment bonuses.|
 |52|com_rangeattack||No confirmation on varp. Equipment bonuses.|
 |53|com_rangedef||No confirmation on varp. Equipment bonuses.|
-|54|com_strength||No confirmation on varp. Equipment bonuses.|
-|55|com_prayer||No confirmation on varp. Equipment bonuses.|
-|56|com_attackanim||No confirmation on varp.|
-|57|com_defendanim||Leaked name. ID not confirmed.|
-|58|com_attacksound||No confirmation on varp.|
+|54|com_attackanim||No confirmation on varp.|
+|55|com_defendanim||Leaked name. ID not confirmed.|
+|56|com_attacksound||No confirmation on varp.|
 |60|sheepherder_progress|
 |62|gobdip_progress|
 |63|runemysteries_progress|
