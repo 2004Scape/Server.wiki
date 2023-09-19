@@ -78,6 +78,7 @@ Lots of unknowns here. Assumption is that .varp files are loaded alphabetically 
 |159|seaslug_progress|
 |160|imp_progress|
 |161|upass_progress|
+|165|elena_progress|
 |166|game_brightness|
 |168|music_volume|
 |169|sound_volume|
@@ -140,6 +141,11 @@ Lots of unknowns here. Assumption is that .varp files are loaded alphabetically 
 * Iban staff usable/chargeable
 * Hide option in chat filter
 
+|Varp|Name|Folder|Note|
+|-|-|-|-|
+|288|iban_staff||No confirmation on varp. For charges.|
+|289|upass_grid||No confirmation on varp.|
+
 ## April 20 2004
 
 * Revision 218
@@ -147,8 +153,8 @@ Lots of unknowns here. Assumption is that .varp files are loaded alphabetically 
 
 |Varp|Name|Folder|Note|
 |-|-|-|-|
-|290|ring_of_recoil||No confirmation on varp|
-|291|ring_of_forging||No confirmation on varp|
+|290|ring_of_recoil||No confirmation on varp. For charges.|
+|291|ring_of_forging||No confirmation on varp. For charges.|
 
 ## May 5 2004
 
