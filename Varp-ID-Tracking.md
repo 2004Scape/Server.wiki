@@ -97,9 +97,9 @@
 |222|demon_progress|
 |223|hazeelcult_progess|
 |226|ball_progress|
-|261|temp_if1||Used in thessalia|
-|262|temp_if2||Used in thessalia|
-|263|temp_if3||Used in thessalia|
+|261|temp_if1||Used in thessalia makeover interface|
+|262|temp_if2||Used in thessalia makeover interface|
+|263|temp_if3||Used in thessalia makeover interface|
 |267|magearena_progress|
 |273|prince_progress|
 
