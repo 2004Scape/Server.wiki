@@ -6,7 +6,7 @@
 |-|-|-|-|
 |0|mcannon_progress|src/scripts/mcannon/|Has to be in top-level mcannon folder to appear first|
 |3|mcannon_ammo|src/scripts/mcannon/|
-|5|grail_progress|
+|5|grail_progress||Not sure how this is organizationally laid out, maybe not named after prefix, maybe named inside an area folder, etc|
 |10|cog_progress|
 |11|fishingcompo_progress|
 |14|arthur_progress|
