@@ -2,6 +2,8 @@
 
 * Regenerated IDs
 
+Lots of unknowns here. Assumption is that it's all alphabetical (everything else is) and we don't know the 2004 folder structure. We know some of OSRS' structure, but I have seen reorganization done across OSRS design streams that means we can't rely on it 100%.
+
 |Varp|Name|Folder|Note|
 |-|-|-|-|
 |0|mcannon_progress|src/scripts/mcannon/|Has to be in top-level mcannon folder to appear first|
