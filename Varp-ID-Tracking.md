@@ -9,6 +9,7 @@ Lots of unknowns here. Assumption is that .varp files are loaded alphabetically 
 |Varp|Name|Folder|Note|
 |-|-|-|-|
 |0|mcannon_progress|src/scripts/mcannon/|Has to be in top-level mcannon folder to appear first|
+|2|varp_2||Related to cannon ammo and if (%var2 = 4 & calc(map_world % 128)). Not confirmed name.|
 |3|mcannon_ammo|src/scripts/mcannon/|
 |5|grail_progress||Not sure how this is organizationally laid out, maybe not named after prefix, maybe named inside an area folder, etc|
 |10|cog_progress|
@@ -28,6 +29,22 @@ Lots of unknowns here. Assumption is that .varp files are loaded alphabetically 
 |31|doric_progress|
 |32|haunted_progress|
 |43|attackstyle|
+|44|com_stabattack||No confirmation on varp. Equipment bonuses.|
+|45|com_stabdef||No confirmation on varp. Equipment bonuses.|
+|46|com_slashattack||No confirmation on varp. Equipment bonuses.|
+|47|com_slashdef||No confirmation on varp. Equipment bonuses. Leaked name.|
+|48|com_crushattack||No confirmation on varp. Equipment bonuses.|
+|49|com_crushdef||No confirmation on varp. Equipment bonuses.|
+|50|com_magicattack||No confirmation on varp. Equipment bonuses. Leaked name.|
+|51|com_magicdef||No confirmation on varp. Equipment bonuses.|
+|52|com_rangeattack||No confirmation on varp. Equipment bonuses.|
+|53|com_rangedef||No confirmation on varp. Equipment bonuses.|
+|54|com_strength||No confirmation on varp. Equipment bonuses.|
+|55|com_prayer||No confirmation on varp. Equipment bonuses.|
+|56|com_attackanim||No confirmation on varp.|
+|57|com_defendanim||No confirmation on varp. Leaked name.|
+|58|com_attacksound||No confirmation on varp.|
+|59|com_attackspeed||No confirmation on varp.|
 |60|sheepherder_progress|
 |62|gobdip_progress|
 |63|runemysteries_progress|
