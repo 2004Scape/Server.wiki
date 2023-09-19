@@ -29,16 +29,16 @@ Lots of unknowns here. Assumption is that .varp files are loaded alphabetically 
 |31|doric_progress|
 |32|haunted_progress|
 |43|attackstyle|
-|44|com_stabattack||No confirmation on varp. Equipment bonuses.|
-|45|com_stabdef||No confirmation on varp. Equipment bonuses.|
-|46|com_slashattack||No confirmation on varp. Equipment bonuses.|
-|47|com_slashdef||Equipment bonuses. Leaked name. ID not confirmed.|
-|48|com_crushattack||No confirmation on varp. Equipment bonuses.|
-|49|com_crushdef||No confirmation on varp. Equipment bonuses.|
-|50|com_magicattack||Equipment bonuses. Leaked name. ID not confirmed.|
-|51|com_magicdef||No confirmation on varp. Equipment bonuses.|
-|52|com_rangeattack||No confirmation on varp. Equipment bonuses.|
-|53|com_rangedef||No confirmation on varp. Equipment bonuses.|
+|44|com_stabattack||No confirmation on varp.|
+|45|com_stabdef||No confirmation on varp.|
+|46|com_slashattack||No confirmation on varp.|
+|47|com_slashdef||Leaked name. ID not confirmed.|
+|48|com_crushattack||No confirmation on varp.|
+|49|com_crushdef||No confirmation on varp.|
+|50|com_magicattack||Leaked name. ID not confirmed.|
+|51|com_magicdef||No confirmation on varp.|
+|52|com_rangeattack||No confirmation on varp.|
+|53|com_rangedef||No confirmation on varp.|
 |54|com_attackanim||No confirmation on varp.|
 |55|com_defendanim||Leaked name. ID not confirmed.|
 |56|com_attacksound||No confirmation on varp.|
