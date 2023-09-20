@@ -42,6 +42,8 @@ Lots of unknowns here. Assumption is that .varp files are loaded alphabetically 
 |54|com_attackanim||No confirmation on varp.|
 |55|com_defendanim||Leaked name. ID not confirmed.|
 |56|com_attacksound||No confirmation on varp.|
+|57|com_maxhit||No confirmation on varp.|
+|58|action_delay||No confirmation on varp. Name comes from leaked "%npc_action_delay"|
 |60|sheepherder_progress|
 |62|gobdip_progress|
 |63|runemysteries_progress|
