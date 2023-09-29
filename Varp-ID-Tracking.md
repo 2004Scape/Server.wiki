@@ -140,7 +140,13 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |261|temp_if1|yes||Thessalia makeover interface|
 |262|temp_if2|yes||Thessalia makeover interface|
 |263|temp_if3|yes||Thessalia makeover interface|
+|264|varp_264|yes||No idea what it is.|
+|265|varp_265|yes||No idea what it is.|
+|266|varp_266|yes||No idea what it is.|
 |267|magearena_progress|yes|
+|268|varp_268|yes||No idea what it is.|
+|269|varp_269|yes||No idea what it is.|
+|270|varp_270|yes||No idea what it is.|
 |272|varp_272|yes||Related to the Magic spell Charge buff timer.|
 |273|prince_progress|yes|
 
