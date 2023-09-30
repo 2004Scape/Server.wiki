@@ -66,7 +66,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |71|hunt_progress|yes|
 |75|boat_takeoff|yes|
 |76|scorpcatcher_progress|yes|
-|77|barcrawl_progress|yes|
+|77|barcrawl_progress|yes||Only has 3 stages.|
+|78|barcrawl_card|no||To track the barcrawl bars.|
 |79|xplamp|yes|
 |80|druid_progress|yes|
 |83|prayer1|yes|
