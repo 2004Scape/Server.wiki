@@ -8,7 +8,7 @@
 
 Lots of unknowns here. Assumption is that .varp files are loaded alphabetically based on their folder/filename (everything else is) and we don't know the 2004 folder structure. We know some of OSRS' structure, but I have seen reorganization done across OSRS design streams that means we can't rely on it 100%.
 
-The varps not listed below means they are considered "server only" meaning that they are never transmitted to the client, thus we have no idea what they are used for, but they definitely exist. Lots of content requires varps that don't need to be transmitted to the client i.e. tracking agility obstacle courses progress, jewellery charges, combat formulas and etc. These varps can be kind of guessed based on the number of new varps that are released for a weekly update and correlating that to any new content newly released that week.
+The varps not listed below means they are considered "server only" meaning that they are never transmitted to the client, thus we have no idea what they are used for, but they definitely exist. Lots of content requires varps that don't need to be transmitted to the client i.e. tracking agility obstacle courses progress, jewellery charges, combat formulas and etc. These varps can be kind of guessed based on the number of new varps that are released for a weekly update and correlating that to any new content newly released that week. *Confirmed meaning they are transmitted to the client in some way*
 
 Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to see what OSRS currently sees client sided. The more updates that are released, the more possible chance of discovering new varps and their use.
 
