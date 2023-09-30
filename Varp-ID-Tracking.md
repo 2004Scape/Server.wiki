@@ -219,3 +219,9 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |-|-|-|-|-|
 |293|chompybird_progress|yes|src/scripts/quests/quest_chompybird/|No confirmation on folder name|
 |294|chompybird_kills|no|src/scripts/quests/quest_chompybird/|
+
+## Other Revisions
+
+|Varp|Name|Confirmed|Folder|Note|
+|-|-|-|-|-|
+|561|jmod_attackable|yes||From a picture leak on RuneStar.|
