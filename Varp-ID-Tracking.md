@@ -37,9 +37,9 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |30|drunkmonk_progress|yes|
 |31|doric_progress|yes|
 |32|haunted_progress|yes|
-|33|gnome_course_progress|no|
-|34|barbarian_course_progress|no|
-|35|wilderness_course_progress|no|
+|33|gnome_course_progress|no||Gnome agility course.|
+|34|barbarian_course_progress|no||Barbarian Outpost agility course.|
+|35|wilderness_course_progress|no||Wilderness agility course.|
 |43|attackstyle|yes|
 |44|com_stabattack|no|
 |45|com_stabdef|no|
