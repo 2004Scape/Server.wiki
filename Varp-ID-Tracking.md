@@ -63,7 +63,11 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |65|waterfall_progress|yes|
 |67|hetty_progress|yes|
 |68|biohazard_progress|yes|
+|70|plantation_employed|no|
 |71|hunt_progress|yes|
+|72|food_store_employed|no|
+|73|crate_bananas|no|
+|74|crate_rum|no|
 |75|boat_takeoff|yes|
 |76|scorpcatcher_progress|yes|
 |77|barcrawl_progress|yes||Only has 3 stages.|
