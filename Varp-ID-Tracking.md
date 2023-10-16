@@ -33,6 +33,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |24|music5|yes|src/scripts/music/|
 |25|music6|yes|src/scripts/music/|
 |26|ikov_progress|yes|
+|27|haunted_lever|no||For Ernest the Chicken quest.|
+|28|manor_fountain_poisoned|no||For Ernest the Chicken quest.|
 |29|cook_progress|yes|
 |30|drunkmonk_progress|yes|
 |31|doric_progress|yes|
@@ -40,6 +42,9 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |33|gnome_course_progress|no||Gnome agility course.|
 |34|barbarian_course_progress|no||Barbarian Outpost agility course.|
 |35|wilderness_course_progress|no||Wilderness agility course.|
+|40|eat_delay|no|
+|41|eat_delay2|no|
+|42|drink_delay|no|
 |43|attackstyle|yes|
 |44|com_stabattack|no|
 |45|com_stabdef|no|
@@ -103,6 +108,9 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |130|blackknight_progress|yes|
 |131|itexam_progress|yes|
 |139|legends_progress|yes|
+|140|book_page|no||For gnome cooking.|
+|141|gnome_bar_progress|no||For gnome cooking.|
+|142|gnome_restaurant_progress|no||For gnome cooking.|
 |143|gnomeball|yes|
 |144|romeojuliet_progress|yes|
 |145|vm_kudos_get_quest_status1|yes||No clue what it's used for though.|
@@ -142,6 +150,35 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |222|demon_progress|yes|
 |223|hazeelcult_progess|yes|
 |226|ball_progress|yes|
+|227|gnome_drink_ingredient1|no||For gnome cooking.|
+|228|gnome_drink_ingredient2|no||For gnome cooking.|
+|229|gnome_drink_ingredient3|no||For gnome cooking.|
+|230|gnome_drink_ingredient4|no||For gnome cooking.|
+|231|gnome_drink_ingredient5|no||For gnome cooking.|
+|232|gnome_drink_ingredient6|no||For gnome cooking.|
+|233|gnome_drink_ingredient7|no||For gnome cooking.|
+|234|gnome_bowl_ingredient1|no||For gnome cooking.|
+|235|gnome_bowl_ingredient2|no||For gnome cooking.|
+|236|gnome_bowl_ingredient3|no||For gnome cooking.|
+|237|gnome_bowl_ingredient4|no||For gnome cooking.|
+|238|gnome_bowl_ingredient5|no||For gnome cooking.|
+|239|gnome_bowl_ingredient6|no||For gnome cooking.|
+|240|gnome_bowl_ingredient7|no||For gnome cooking.|
+|241|gnome_bowl_ingredient8|no||For gnome cooking.|
+|242|gnome_bowl_ingredient9|no||For gnome cooking.|
+|243|gnome_bowl_ingredient10|no||For gnome cooking.|
+|244|gnome_bowl_ingredient11|no||For gnome cooking.|
+|245|gnome_crunchies_ingredient1|no||For gnome cooking.|
+|246|gnome_crunchies_ingredient2|no||For gnome cooking.|
+|247|gnome_crunchies_ingredient3|no||For gnome cooking.|
+|248|gnome_crunchies_ingredient4|no||For gnome cooking.|
+|249|gnome_crunchies_ingredient5|no||For gnome cooking.|
+|250|gnome_batta_ingredient1|no||For gnome cooking.|
+|251|gnome_batta_ingredient2|no||For gnome cooking.|
+|252|gnome_batta_ingredient3|no||For gnome cooking.|
+|253|gnome_batta_ingredient4|no||For gnome cooking.|
+|254|gnome_batta_ingredient5|no||For gnome cooking.|
+|255|gnome_batta_ingredient6|no||For gnome cooking.|
 |261|temp_if1|yes||Thessalia makeover interface|
 |262|temp_if2|yes||Thessalia makeover interface|
 |263|temp_if3|yes||Thessalia makeover interface|
