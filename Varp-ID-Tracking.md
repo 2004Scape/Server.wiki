@@ -245,8 +245,6 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 * Revision 222
 * "Bigger Banks & Treasure Trails"
 
-### src/scripts/minigames/game_trail/
-
 |Varp|Name|Confirmed|Folder|Note|
 |-|-|-|-|-|
 |292|trail_clue|yes|src/scripts/minigames/game_trail/|
