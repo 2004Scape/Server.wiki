@@ -105,6 +105,13 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |115|bank_noted|yes|
 |116|zombiequeen_progress|yes|
 |122|squire_progress|yes|
+|123|skill_clock|no||Name is leaked.|
+|124|skill_anim|no|
+|125|skill_sound|no|
+|126|shop|no|
+|127|shop_buy|no|
+|128|shop_sell|no|
+|129|shop_haggle|no|
 |130|blackknight_progress|yes|
 |131|itexam_progress|yes|
 |139|legends_progress|yes|
@@ -179,6 +186,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |253|gnome_batta_ingredient4|no||For gnome cooking.|
 |254|gnome_batta_ingredient5|no||For gnome cooking.|
 |255|gnome_batta_ingredient6|no||For gnome cooking.|
+|256|thread_used|no||For crafting.|
 |261|temp_if1|yes||Thessalia makeover interface|
 |262|temp_if2|yes||Thessalia makeover interface|
 |263|temp_if3|yes||Thessalia makeover interface|
