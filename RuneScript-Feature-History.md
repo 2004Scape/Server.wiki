@@ -17,7 +17,8 @@
 * namedobj type - [1](https://twitter.com/JagexAsh/status/1708748463054241796)
 * inv_del(inv $inv, obj $obj) command - [1](https://twitter.com/JagexAsh/status/1708748463054241796), [2](https://twitter.com/JagexAsh/status/1679942100249464833), [3](https://twitter.com/JagexAsh/status/1679943943130054656)
 * inv_delslot(inv $inv, int $slot) command - [1](https://twitter.com/JagexAsh/status/1708748463054241796)
-* obj_takeitem command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
+* obj_takeitem command "**obj_takeitem() and inv_dropslot() or inv_dropitem() are the ones.**
+**They're distinct from inv_del()+obj_add() because they have built-in sanity checks to ensure the item *definitely* existed in the first place before generating it at the destination**" - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 * inv_dropslot command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 * inv_dropitem command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 * obj_add command - [1](https://twitter.com/JagexAsh/status/1679942100249464833), [2](https://twitter.com/JagexAsh/status/1679943943130054656)
