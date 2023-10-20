@@ -10,3 +10,10 @@
 ## Late-2004
 
 * Strong queues - [1](https://twitter.com/jagexash/status/1698973910048403797)
+
+## To Be Organized
+
+* obj type
+* namedobj type
+* inv_del(inv, obj) command
+* inv_delslot(inv, int) command
