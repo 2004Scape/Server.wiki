@@ -5,13 +5,22 @@
 
 ## September 2004
 
-* weak queue: [#11](#11)
+* weak queue: [#11](#11), added for make-x functionality
 
 ## Late 2004
 
 * strong queue: [#11](#11)
 
+## 2005+
+
+(todo sources)
+
+* region commands
+* p_loaddelay command (note: maybe 2004?)
+
 ## OSRS
+
+(todo sources)
 
 * controllers
 * soft queue
