@@ -23,10 +23,10 @@
 * obj_add command - [1](https://twitter.com/JagexAsh/status/1679942100249464833), [2](https://twitter.com/JagexAsh/status/1679943943130054656)
 * obj_setvar command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 * inv_moveitem command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
-* both_moveinv command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
+* both_moveinv command "**moving the entire inventory's contents. It was designed for the original trade screens. If we want to move just one item, we might move the item to a separate inventory first, on its own, so that both_moveinv() can transfer it**" - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 * inv_moveitem_cert command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 * inv_moveitem_uncert command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 * inv_swapslot command (RS3) - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 * inv_movetoslot(inv $from, inv $to, int $fromSlot, int $toSlot) command "**If inv_movetoslot() is given a destination slot that's full, it performs a swap**" - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
-* inv_movefromslot(inv $from, inv $to, int $fromSlot) command "**It chooses the destination slot as the first empty one in the destination inventory, or overflows otherwise.**" - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
+* inv_movefromslot(inv $from, inv $to, int $fromSlot) command "**It chooses the destination slot as the first empty one in the destination inventory, or overflows otherwise**" - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 
