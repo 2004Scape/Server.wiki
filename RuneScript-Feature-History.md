@@ -15,8 +15,8 @@
 
 * obj type - [1](https://twitter.com/JagexAsh/status/1708748463054241796)
 * namedobj type - [1](https://twitter.com/JagexAsh/status/1708748463054241796)
-* inv_del(inv, obj) command - [1](https://twitter.com/JagexAsh/status/1708748463054241796), [2](https://twitter.com/JagexAsh/status/1679942100249464833), [3](https://twitter.com/JagexAsh/status/1679943943130054656)
-* inv_delslot(inv, int) command - [1](https://twitter.com/JagexAsh/status/1708748463054241796)
+* inv_del(inv $inv, obj $obj) command - [1](https://twitter.com/JagexAsh/status/1708748463054241796), [2](https://twitter.com/JagexAsh/status/1679942100249464833), [3](https://twitter.com/JagexAsh/status/1679943943130054656)
+* inv_delslot(inv $inv, int $slot) command - [1](https://twitter.com/JagexAsh/status/1708748463054241796)
 * obj_takeitem command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 * inv_dropslot command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 * inv_dropitem command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
@@ -27,6 +27,6 @@
 * inv_moveitem_cert command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 * inv_moveitem_uncert command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 * inv_swapslot command (RS3) - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
-* inv_movetoslot command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
-* inv_movefromslot command - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
+* inv_movetoslot(inv $from, inv $to, int $fromSlot, int $toSlot) command "If inv_movetoslot() is given a destination slot that's full, it performs a swap" - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
+* inv_movefromslot(inv $from, inv $to, int $fromSlot) command "It chooses the destination slot as the first empty one in the destination inventory, or overflows otherwise." - [1](https://twitter.com/JagexAsh/status/1679942100249464833)
 
