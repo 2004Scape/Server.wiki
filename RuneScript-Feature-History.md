@@ -41,7 +41,7 @@
 * secondary pointer var: [#6](#6)
 * p_exactmove command: [#7](#7)
 * p_delay command: [#7](#7)
-* p_walk command: [#8](#8)
+* p_walk command: [#8](#8) [#10](#10)
 * p_locmerge command: [#9](#9)
 * p_teleport command: [#10](#10)
 * p_telejump command: [#10](#10)
