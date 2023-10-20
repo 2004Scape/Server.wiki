@@ -11,6 +11,11 @@
 
 * strong queue: [#11](#11)
 
+## OSRS
+
+* controllers
+* soft queue
+
 ## To-Be-Organized
 
 * arrivedelay: [#1](#1)
