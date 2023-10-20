@@ -47,6 +47,7 @@
 * inv_delslot command: [#13](#13)
 * obj type: [#13](#13)
 * namedobj type: [#13](#13)
+* buffer_full command: [#14](#14)
 
 ## References
 
@@ -127,3 +128,7 @@
 1708084689141895625
 
 ![image](https://github.com/2004scape/Server/assets/5841704/d4a88324-b575-4ea4-a2c6-bea5d0f4ecc4)
+
+### 14
+
+![image](https://github.com/2004scape/Server/assets/5841704/77881138-ef95-4581-ace2-b556c9b5d4b7)
