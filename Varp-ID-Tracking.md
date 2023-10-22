@@ -42,6 +42,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |33|gnome_course_progress|no||Gnome agility course.|
 |34|barbarian_course_progress|no||Barbarian Outpost agility course.|
 |35|wilderness_course_progress|no||Wilderness agility course.|
+|38|combat_logout_delay|no||Used for the combat logout timer.|
+|39|magic_utility_delay|no||Used for magic utility spells.|
 |40|eat_delay|no|
 |41|eat_delay2|no|
 |42|drink_delay|no|
@@ -61,7 +63,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |56|com_attacksound|no|
 |57|com_maxhit|no|
 |58|action_delay|no||Name comes from leaked "%npc_action_delay"|
-|58|com_defendsound|no|
+|59|npc_action_delay|no||Name is leaked though.|
 |60|sheepherder_progress|yes|
 |62|gobdip_progress|yes|
 |63|runemysteries_progress|yes|
