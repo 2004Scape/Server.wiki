@@ -63,7 +63,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |56|com_attacksound|no|
 |57|com_maxhit|no|
 |58|action_delay|no||Name comes from leaked "%npc_action_delay"|
-|59|npc_action_delay|no||Name is leaked though.|
+|59|npc_action_delay|no||Name is leaked though. This needs to be a varn.|
 |60|sheepherder_progress|yes|
 |62|gobdip_progress|yes|
 |63|runemysteries_progress|yes|
