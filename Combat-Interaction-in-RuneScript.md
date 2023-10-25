@@ -73,6 +73,7 @@ This does not have an active player pointer.
 npc_anim(human_death, 0); // make the npc do a human death animation.
 npc_delay(1); // delay the npc 2 ticks (how long the death animation should be)
 npc_del; // remove the npc from the world
+// drop items on floor here.
 ```
 
 # ai_opplayer1-5
