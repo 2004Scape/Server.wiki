@@ -93,9 +93,9 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |92|prayer_steelskin|yes||Name is not confirmed.|
 |93|prayer_ultimatestrength|yes||Name is not confirmed.|
 |94|prayer_incrediblereflexes|yes||Name is not confirmed.|
-|95|prayer_protectfrommagic|yes|||
+|95|prayer_protectfrommagic|yes||Leaked.|
 |96|prayer_protectfrommissiles|yes||Name is not confirmed.|
-|97|prayer_protectfrommelee|yes|||
+|97|prayer_protectfrommelee|yes||Leaked.|
 |98|prayer_drain_counter|no||Name leaked from a Jagex powerpoint presentation.|
 |99|prayer_drain_effect|no||Name leaked from a Jagex powerpoint presentation.|
 |100|prayer_drain_resistance|no||Name leaked from a Jagex powerpoint presentation.|
