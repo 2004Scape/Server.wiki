@@ -14,6 +14,9 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 
 **If there is a specific piece of content that requires the use of a varp, freely use any of the ones **not** listed below. Let someone know so this document can stay updated** 👍 
 
+---------------------------------
+**Number of Available Varps: 93**
+
 |Varp|Name|Confirmed|Folder|Note|
 |-|-|-|-|-|
 |0|mcannon_progress|yes|src/scripts/mcannon/|Has to be in top-level mcannon folder to appear first|
