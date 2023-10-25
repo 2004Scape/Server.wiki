@@ -125,7 +125,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |106|newcomers_pos|yes|
 |107|priest_progress|yes|
 |108|attackstyle_magic|yes|
-|109|varp_109|yes||Related to the Fishing Trawlier. [Here](https://chisel.weirdgloop.org/varbs/display?varbit=923)|
+|109|varp_109|yes||Related to the Fishing Trawler. [Here](https://chisel.weirdgloop.org/varbs/display?varbit=923)|
 |110|🟢|
 |111|tree_progress|yes|
 |112|itgronigen_progress|yes|
