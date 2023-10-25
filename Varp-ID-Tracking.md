@@ -66,6 +66,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |60|sheepherder_progress|yes|
 |62|gobdip_progress|yes|
 |63|runemysteries_progress|yes|
+|64|exit_essence_mine_coord|no||Used for when teleporting to the rune essence mine.|
 |65|waterfall_progress|yes|
 |67|hetty_progress|yes|
 |68|biohazard_progress|yes|
@@ -80,21 +81,24 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |78|barcrawl_card|no||To track the barcrawl bars.|
 |79|xplamp|yes|
 |80|druid_progress|yes|
-|83|prayer1|yes|
-|84|prayer2|yes|
-|85|prayer3|yes|
-|86|prayer4|yes|
-|87|prayer5|yes|
-|88|prayer6|yes|
-|89|prayer7|yes|
-|90|prayer8|yes|
-|91|prayer9|yes|
-|92|prayer10|yes|
-|93|prayer11|yes|
-|94|prayer12|yes|
-|95|prayer13|yes|
-|96|prayer14|yes|
-|97|prayer15|yes|
+|83|prayer_thickskin|yes||Name is not confirmed.|
+|84|prayer_strengthburst|yes||Name is not confirmed.|
+|85|prayer_clarity|yes||Name is not confirmed.|
+|86|prayer_rockskin|yes||Name is not confirmed.|
+|87|prayer_superhumanstrength|yes||Name is not confirmed.|
+|88|prayer_improvedreflexes|yes||Name is not confirmed.|
+|89|prayer_rapidrestore|yes||Name is not confirmed.|
+|90|prayer_rapidheal|yes||Name is not confirmed.|
+|91|prayer_protectitems|yes||Name is not confirmed.|
+|92|prayer_steelskin|yes||Name is not confirmed.|
+|93|prayer_ultimatestrength|yes||Name is not confirmed.|
+|94|prayer_incrediblereflexes|yes||Name is not confirmed.|
+|95|prayer_protectfrommagic|yes|||
+|96|prayer_protectfrommissiles|yes||Name is not confirmed.|
+|97|prayer_protectfrommelee|yes|||
+|98|prayer_drain_counter|no||Name leaked from a Jagex powerpoint presentation.|
+|99|prayer_drain_effect|no||Name leaked from a Jagex powerpoint presentation.|
+|100|prayer_drain_resistance|no||Name leaked from a Jagex powerpoint presentation.|
 |101|questpoints|yes|
 |102|varp_102|yes||Related to poison debuff timer.|
 |106|newcomers_pos|yes|
