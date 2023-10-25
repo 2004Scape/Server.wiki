@@ -100,7 +100,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |99|prayer_drain_effect|no||Name leaked from a Jagex powerpoint presentation.|
 |100|prayer_drain_resistance|no||Name leaked from a Jagex powerpoint presentation.|
 |101|questpoints|yes|
-|102|varp_102|yes||Related to poison debuff timer.|
+|102|poison|no||Related to poison debuff timer. Leaked name.|
 |106|newcomers_pos|yes|
 |107|priest_progress|yes|
 |108|attackstyle_magic|yes|
