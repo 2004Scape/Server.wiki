@@ -100,7 +100,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |99|prayer_drain_effect|no||Name leaked from a Jagex powerpoint presentation.|
 |100|prayer_drain_resistance|no||Name leaked from a Jagex powerpoint presentation.|
 |101|questpoints|yes|
-|102|poison|no||Related to poison debuff timer. Leaked name.|
+|102|poison|yes||Related to poison debuff timer. Leaked name.|
 |106|newcomers_pos|yes|
 |107|priest_progress|yes|
 |108|attackstyle_magic|yes|
@@ -195,13 +195,13 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |261|temp_if1|yes||Thessalia makeover interface|
 |262|temp_if2|yes||Thessalia makeover interface|
 |263|temp_if3|yes||Thessalia makeover interface|
-|264|varp_264|yes||No idea what it is.|
-|265|varp_265|yes||No idea what it is.|
-|266|varp_266|yes||No idea what it is.|
+|264|varp_264|yes||Related to god books. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
+|265|varp_265|yes||Related to god books. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
+|266|varp_266|yes||Related to god books. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
 |267|magearena_progress|yes|
-|268|varp_268|yes||No idea what it is.|
-|269|varp_269|yes||No idea what it is.|
-|270|varp_270|yes||No idea what it is.|
+|268|varp_268|yes||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
+|269|varp_269|yes||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
+|270|varp_270|yes||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
 |272|varp_272|yes||Related to the Magic spell Charge buff timer.|
 |273|prince_progress|yes|
 
