@@ -79,6 +79,7 @@ npc_del; // remove the npc from the world
 # ai_opplayer1-5
 
 This is a general example of an `ai_opplayer2` which runs every tick when set on the npc mode.
+`ai_opplayer2` is specifically used for an npc to defend from an enemy in combat for op range interactions.
 This is how you would code for an npc attacking the active player back for example.
 These types of npc modes has an active player pointer.
 
