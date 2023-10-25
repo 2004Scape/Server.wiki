@@ -20,12 +20,22 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |1|varp_1|yes||No idea what it's used for though.|
 |2|varp_2|yes|src/scripts/mcannon/|Related to cannon ammo and if (%var2 = 4 & calc(map_world % 128)). Not confirmed name.|
 |3|mcannon_ammo|yes|src/scripts/mcannon/|
+|4|🟢|
 |5|grail_progress|yes||Not sure how this is organizationally laid out, maybe not named after prefix, maybe named inside an area folder, etc|
+|6|🟢|
+|7|🟢|
+|8|🟢|
+|9|🟢|
 |10|cog_progress|yes|
 |11|fishingcompo_progress|yes|
+|12|🟢|
+|13|🟢|
 |14|arthur_progress|yes|
+|15|🟢|
+|16|🟢|
 |17|arena_progress|yes|
 |18|music_mode|yes|src/scripts/music/|
+|19|🟢|
 |20|music1|yes|src/scripts/music/|
 |21|music2|yes|src/scripts/music/|
 |22|music3|yes|src/scripts/music/|
@@ -42,6 +52,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |33|gnome_course_progress|no||Gnome agility course.|
 |34|barbarian_course_progress|no||Barbarian Outpost agility course.|
 |35|wilderness_course_progress|no||Wilderness agility course.|
+|36|🟢|
+|37|🟢|
 |38|combat_logout_delay|no||Used for the combat logout timer.|
 |39|magic_utility_delay|no||Used for magic utility spells.|
 |40|eat_delay|no|
@@ -63,13 +75,17 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |56|com_attacksound|no|
 |57|com_maxhit|no|
 |58|action_delay|no||Name comes from leaked "%npc_action_delay"|
+|59|🟢|
 |60|sheepherder_progress|yes|
+|61|🟢|
 |62|gobdip_progress|yes|
 |63|runemysteries_progress|yes|
 |64|exit_essence_mine_coord|no||Used for when teleporting to the rune essence mine.|
 |65|waterfall_progress|yes|
+|66|🟢|
 |67|hetty_progress|yes|
 |68|biohazard_progress|yes|
+|69|🟢|
 |70|plantation_employed|no|
 |71|hunt_progress|yes|
 |72|food_store_employed|no|
@@ -81,6 +97,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |78|barcrawl_card|no||To track the barcrawl bars.|
 |79|xplamp|yes|
 |80|druid_progress|yes|
+|81|🟢|
+|82|🟢|
 |83|prayer_thickskin|yes||Name is not confirmed.|
 |84|prayer_strengthburst|yes||Name is not confirmed.|
 |85|prayer_clarity|yes||Name is not confirmed.|
@@ -101,14 +119,25 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |100|prayer_drain_resistance|no||Name leaked from a Jagex powerpoint presentation.|
 |101|questpoints|yes|
 |102|poison|yes||Related to poison debuff timer. Leaked name.|
+|103|🟢|
+|104|🟢|
+|105|🟢|
 |106|newcomers_pos|yes|
 |107|priest_progress|yes|
 |108|attackstyle_magic|yes|
 |109|varp_109|yes||No clue what it's used for though.|
+|110|🟢|
 |111|tree_progress|yes|
 |112|itgronigen_progress|yes|
+|113|🟢|
+|114|🟢|
 |115|bank_noted|yes|
 |116|zombiequeen_progress|yes|
+|117|🟢|
+|118|🟢|
+|119|🟢|
+|120|🟢|
+|121|🟢|
 |122|squire_progress|yes|
 |123|skill_clock|no||Name is leaked.|
 |124|skill_anim|no|
@@ -119,6 +148,13 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |129|shop_haggle|no|
 |130|blackknight_progress|yes|
 |131|itexam_progress|yes|
+|132|🟢|
+|133|🟢|
+|134|🟢|
+|135|🟢|
+|136|🟢|
+|137|🟢|
+|138|🟢|
 |139|legends_progress|yes|
 |140|book_page|no||For gnome cooking.|
 |141|gnome_bar_progress|no||For gnome cooking.|
@@ -129,16 +165,25 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |146|vm_kudos_get_quest_status2|yes||No clue what it's used for though.|
 |147|zanaris_progress|yes|
 |148|crest_progress|yes|
+|149|🟢|
 |150|grandtree_progress|yes|
+|151|🟢|
+|152|🟢|
 |153|glider_takeoff|yes|
+|154|🟢|
+|155|🟢|
 |156|target1|yes||Ranging minigame interface|
 |157|target2|yes||Ranging minigame interface|
 |158|target3|yes||Ranging minigame interface|
 |159|seaslug_progress|yes|
 |160|imp_progress|yes|
 |161|upass_progress|yes|
+|162|🟢|
+|163|🟢|
+|164|🟢|
 |165|elena_progress|yes|
 |166|game_brightness|yes|
+|167|🟢|
 |168|music_volume|yes|
 |169|sound_volume|yes|
 |170|mouse_buttons|yes|
@@ -148,19 +193,55 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |174|temp_run|yes|
 |175|junglepotion_progress|yes|
 |176|dragon_progress|yes|
+|177|🟢|
 |178|vampire_progress|yes|
 |179|sheep_progress|yes|
 |180|fluffs_progress|yes|
+|181|🟢|
+|182|🟢|
+|183|🟢|
+|184|🟢|
+|185|🟢|
+|186|🟢|
+|187|🟢|
 |188|hero_progress|yes|
+|189|🟢|
+|190|🟢|
+|191|🟢|
 |192|murder_progress|yes|
+|193|🟢|
+|194|🟢|
 |195|murder_murderer_id|yes
+|196|🟢|
 |197|desertrescue_progress|yes|
+|198|🟢|
+|199|🟢|
 |200|totem_progress|yes|
+|201|🟢|
+|202|🟢|
+|203|🟢|
+|204|🟢|
+|205|🟢|
+|206|🟢|
+|207|🟢|
+|208|🟢|
+|209|🟢|
 |210|smithing_bars|yes|
 |211|smithing_level|yes|
 |212|itwatchtower_progress|yes|
+|213|🟢|
+|214|🟢|
+|215|🟢|
+|216|🟢|
+|217|🟢|
+|218|🟢|
+|219|🟢|
+|220|🟢|
+|221|🟢|
 |222|demon_progress|yes|
 |223|hazeelcult_progess|yes|
+|224|🟢|
+|225|🟢|
 |226|ball_progress|yes|
 |227|gnome_drink_ingredient1|no||For gnome cooking.|
 |228|gnome_drink_ingredient2|no||For gnome cooking.|
@@ -192,6 +273,10 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |254|gnome_batta_ingredient5|no||For gnome cooking.|
 |255|gnome_batta_ingredient6|no||For gnome cooking.|
 |256|thread_used|no||For crafting.|
+|257|🟢|
+|258|🟢|
+|259|🟢|
+|260|🟢|
 |261|temp_if1|yes||Thessalia makeover interface|
 |262|temp_if2|yes||Thessalia makeover interface|
 |263|temp_if3|yes||Thessalia makeover interface|
@@ -202,8 +287,16 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |268|varp_268|yes||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
 |269|varp_269|yes||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
 |270|varp_270|yes||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
+|271|🟢|
 |272|varp_272|yes||Related to the Magic spell Charge buff timer.|
 |273|prince_progress|yes|
+|274|🟢|
+|275|🟢|
+|276|🟢|
+|277|🟢|
+|278|🟢|
+|279|🟢|
+|280|🟢|
 
 ## March 17 2004
 
