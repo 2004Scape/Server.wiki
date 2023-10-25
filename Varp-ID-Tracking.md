@@ -195,9 +195,9 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |261|temp_if1|yes||Thessalia makeover interface|
 |262|temp_if2|yes||Thessalia makeover interface|
 |263|temp_if3|yes||Thessalia makeover interface|
-|264|varp_264|yes||Related to god books/magearena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
-|265|varp_265|yes||Related to god books/magearena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
-|266|varp_266|yes||Related to god books/magearena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
+|264|varp_264|yes||Related to god books/statue/mage arena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
+|265|varp_265|yes||Related to god books/statue/mage arena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
+|266|varp_266|yes||Related to god books/statue/mage arena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
 |267|magearena_progress|yes|
 |268|varp_268|yes||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
 |269|varp_269|yes||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
