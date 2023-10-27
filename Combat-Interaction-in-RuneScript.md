@@ -70,17 +70,22 @@ This does not have an active player pointer.
 ```ts
 [ai_queue2,_]
 def_int $damage = 100; // the amount of damage to apply
-if ($damage = 0) {
-    npc_damage(^hitmark_block, 0); // npc blocks the damage
-} else {
-    npc_damage(^hitmark_damage, $damage); // npc gets the damage applied
-}
-
-// if the npc is now dead
+// if the npc is already dead
 if (npc_stat(hitpoints) = 0) {
-    npc_setmode(none); // set the npc mode to `none` which makes the npc do nothing
-    npc_queue(3, 0); // queue the npc to `ai_queue3`
+    return;
 }
+// damage the npc
+if ($damage = 0) {
+    npc_damage(^hitmark_block, 0);
+} else {
+    npc_damage(^hitmark_damage, $damage);
+}
+if (npc_stat(hitpoints) > 0) {
+    return;
+}
+// if the npc died from this damage
+npc_setmode(none);
+npc_queue(3, 0);
 ```
 
 # ai_queue3
