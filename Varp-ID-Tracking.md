@@ -15,7 +15,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 **If there is a specific piece of content that requires the use of a varp, freely use any of the ones **not** listed below. Let someone know so this document can stay updated** 👍 
 
 ---------------------------------
-**Number of Available Varps: 93**
+**Number of Available Varps: 92**
 
 |Varp|Name|Confirmed|Folder|Note|
 |-|-|-|-|-|
@@ -101,7 +101,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |79|xplamp|yes|
 |80|druid_progress|yes|
 |81|🟢|
-|82|🟢|
+|82|prayer_guild|no||Prayer guild joined.|
 |83|prayer_thickskin|yes||Name is not confirmed.|
 |84|prayer_strengthburst|yes||Name is not confirmed.|
 |85|prayer_clarity|yes||Name is not confirmed.|
