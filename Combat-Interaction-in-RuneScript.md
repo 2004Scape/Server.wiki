@@ -125,8 +125,6 @@ def_int $attack_roll;
 def_int $maxhit_roll;
 $attack_roll, $maxhit_roll = ~npc_meleedamage;
 
-npc_say("Clock: <tostring(map_clock)>, Attack Roll: <tostring($attack_roll)>, Max Hit: <tostring($maxhit_roll)>");
-
 if (randominc($attack_roll) > randominc(~player_combat_defence_stat(npc_param(damagetype)))) {
     ~playerhit_n_melee(randominc($maxhit_roll), npc_param(attackrate));
     return;
