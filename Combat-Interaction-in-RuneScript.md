@@ -26,18 +26,39 @@ if (%action_delay > map_clock) {
 
 ~p_combat_stat; // update combat varps before swinging
 
+// flinching
+if (add(%npc_action_delay, 8) < map_clock) {
+    def_int $attackspeed = npc_param(attackrate);
+    %npc_action_delay = add(map_clock, add(divide($attackspeed, 2), 1));
+}
+
 if (~combat_hit_chance = true) {
 }
 
 anim(%com_attackanim, 0); // our attack animation
 sound_synth(%com_attacksound, 0, 0); // our attack sound
-npc_queue(2, 0); // queue the npc on ai_queue2
-npc_setmode(opplayer2); // set the npc to ai mode for this specific interaction
-npc_anim(human_unarmedblock, 0); // make the npc defend this tick
+npc_queue(2, 0); // queue the npc on ai_queue1 for retaliation
+npc_queue(2, 0); // queue the npc on ai_queue2 for damage
+npc_anim(npc_param(defend_anim), 0); // delay npc this tick
+sound_synth(npc_param(defend_sound), 0, 20); // delay 1 client tick for the hit queue
+%npc_retaliation_pid = uid;
 // set the skill clock depending on the weapon attack rate
 def_obj $weapon = inv_getobj(worn, ^wearpos_rhand);
 %action_delay = add(map_clock, oc_param($weapon, attackrate)); // set our action delay for our weapon speed
-// repeat the process here
+p_opnpc(2);
+```
+
+# ai_queue1
+
+When you set `npc_queue(1, 0);`, this is queueing an `ai_queue1` on the npc with a delay of 0 (1 tick).
+`ai_queue1` is specifically only used for combat retaliation for an npc by searching for a target and starting the combat ai mode.
+This does not have an active player pointer.
+
+```ts
+[ai_queue1,_] 
+if (finduid(%npc_retaliation_pid) = true) { // give player pointer
+    npc_setmode(opplayer2); // set ai mode to opplayer2
+}
 ```
 
 # ai_queue2
@@ -70,10 +91,12 @@ This does not have an active player pointer.
 
 ```ts
 [ai_queue3,_]
-npc_anim(human_death, 0); // make the npc do a human death animation.
+npc_anim(npc_param(death_anim), 0); // make the npc do a human death animation.
 npc_delay(1); // delay the npc 2 ticks (how long the death animation should be)
 npc_del; // remove the npc from the world
-// drop items on floor here.
+if (finduid(npc_findhero) = true) { // gives pointer to player
+    obj_add(npc_coord, npc_param(death_drop), 1, 200); // drop the item
+}
 ```
 
 # ai_opplayer1-5
@@ -85,28 +108,39 @@ These types of npc modes has an active player pointer.
 
 ```ts
 [ai_opplayer2,_]
-if (%npc_action_delay > map_clock) { // this means the npc is currently unavailable to fight
-    return;
-}
-if_close; // closes interfaces on the active player
-npc_anim(human_unarmedpunch, 0); // make the npc do the attack animation
+if (%npc_action_delay > map_clock) return;
+npc_anim(npc_param(attack_anim), 0);
+anim(%com_defendanim, 0);
+sound_synth(npc_param(attack_sound), 0, 0);
+~npc_meleeattack;
 
+// perform a basic melee attack from the npc to the player.
+[proc,npc_meleeattack]
 def_int $attack_roll;
 def_int $maxhit_roll;
-$attack_roll, $maxhit_roll = ~npc_combat_stat; // grabs npc combat stats similar to how player does theirs.
+$attack_roll, $maxhit_roll = ~npc_meleedamage;
 
-// apply damage on the active player.
-def_int $damage = randominc($maxhit_roll);
-if ($damage = 0) {
-    damage(uid, ^hitmark_block, 0);
-} else {
-    damage(uid, ^hitmark_damage, $damage);
+npc_say("Clock: <tostring(map_clock)>, Attack Roll: <tostring($attack_roll)>, Max Hit: <tostring($maxhit_roll)>");
+
+if (randominc($attack_roll) > randominc(~player_combat_defence_stat(npc_param(damagetype)))) {
+    ~playerhit_n_melee(randominc($maxhit_roll), npc_param(attackrate));
+    return;
 }
+~playerhit_n_melee(0, npc_param(attackrate));
 
-// make the active player to their defend animation.
-def_obj $weapon = inv_getobj(worn, ^wearpos_rhand);
-anim(oc_param($weapon, defend_anim), 0);
-%npc_action_delay = add(map_clock, nc_param(npc_type, attackrate)); // set the npc action delay for their attack speed (varn)
-%combat_logout_delay = add(map_clock, 17); // set the active player logout delay
-// this trigger is automatically ran again every tick.
+[proc,playerhit_n_melee](int $damage, int $delay)
+~damage_self($damage);
+queue(playerhit_n_retaliate, 0, npc_uid); // this should be a queue* command
+%npc_action_delay = add(map_clock, $delay);
+%combat_logout_delay = add(map_clock, 17); // 10 seconds
+
+[queue,playerhit_n_retaliate](npc_uid $nid)
+def_boolean $retaliate = true;
+if ($retaliate = true & p_finduid(uid) = true & npc_finduid($nid) = true) {
+    // npc flinches player
+    if (%action_delay < map_clock) {
+        %action_delay = add(map_clock, divide(npc_param(attackrate), 2));
+    }
+    p_opnpc(2);
+}
 ```
