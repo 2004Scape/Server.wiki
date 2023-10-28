@@ -37,7 +37,7 @@ if (~combat_hit_chance = true) {
 
 anim(%com_attackanim, 0); // our attack animation
 sound_synth(%com_attacksound, 0, 0); // our attack sound
-npc_queue(2, 0); // queue the npc on ai_queue1 for retaliation
+npc_queue(1, 0); // queue the npc on ai_queue1 for retaliation
 npc_queue(2, 0); // queue the npc on ai_queue2 for damage
 npc_anim(npc_param(defend_anim), 0); // delay npc this tick
 sound_synth(npc_param(defend_sound), 0, 20); // delay 1 client tick for the hit queue
