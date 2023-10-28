@@ -1,3 +1,12 @@
+Sequences are _normally_ named with a prefix that corresponds to its associated skeleton.
+
+Example:
+1. `imp_ready`
+2. `imp_walk`
+3. `imp_attack`
+4. `imp_block`
+5. `imp_death`
+
 |Skeleton|Name|Note|
 |-|-|-|
 |4|human|
