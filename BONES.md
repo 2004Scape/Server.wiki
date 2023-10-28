@@ -1,4 +1,4 @@
-Sequences are _normally_ named with a prefix that corresponds to its associated skeleton.
+Sequences are _normally_ named with a prefix that corresponds to its associated skeleton and the action showed.
 
 Example:
 1. `imp_ready`
