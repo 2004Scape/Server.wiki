@@ -9,7 +9,7 @@ Example:
 
 |Skeleton|Name|Note|
 |-|-|-|
-|?|insect|
+|?|swarm|(insects)
 |4|human|
 |20|fishingspot|
 |54|whirlpool|
