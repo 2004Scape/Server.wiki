@@ -12,6 +12,7 @@ Example:
 |4|human|
 |20|fishingspot|
 |54|whirlpool|
+|71|duck|
 |72|shark|
 |73|chicken|
 |74|bird|
