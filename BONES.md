@@ -26,6 +26,7 @@
 |100|demon|
 |100|chompy|
 |104|souless|
+|105|giantrat|
 |107|bear|
 |108|scorpion|
 |109|smallscorpion|
