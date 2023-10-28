@@ -1,3 +1,4 @@
+### [BONES](https://github.com/2004scape/Server/wiki/BONES)
 ### [Combat Interaction in RuneScript](https://github.com/2004scape/Server/wiki/Combat-Interaction-in-RuneScript)
 ### [Movement Restrictions (moverestrict)](https://github.com/2004scape/Server/wiki/Movement-Restrictions-(moverestrict))
 ### [Npc Modes](https://github.com/2004scape/Server/wiki/Npc-Modes)
