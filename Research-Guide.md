@@ -49,4 +49,4 @@ Reading through forums can give you a good idea on how content works by getting 
 * [Neoseeker](https://www.neoseeker.com/forums/2410/141.htm)
 
 ## 5. Blog Posts
-You can look at blog posts to determine when specific things were changed. Luckily, [OSRS Wiki](https://oldschool.runescape.wiki/) has every blog post from Jagex nicely organized. We can use the `incategory` search parameter to help us go through blog posts. For example, you can search `fletching incategory:"2004 updates"`, to see everytime "fletching" has been mentioned in a blog post from 2004. Just make sure you switch to the `Everything` in the search results.
+You can look at blog posts to determine when specific things were changed. Luckily, [OSRS Wiki](https://oldschool.runescape.wiki/) has every blog post from Jagex nicely organized. We can use the `incategory` search parameter to help us go through blog posts. For example, you can search `fletching incategory:"2004 updates"`, to see everytime "fletching" has been mentioned in a blog post from 2004. Just make sure you switch to the `Everything` tab in the search results.
