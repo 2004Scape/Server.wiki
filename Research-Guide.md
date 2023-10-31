@@ -15,6 +15,7 @@ Fan sites are extremely useful due to their skill, city, or area guides. These g
 
 **List of fan-sites:** 
 * [Fields of rune](https://web.archive.org/web/20230000000000*/http://fieldsofrune.com/)
+* [Mega Runescape](https://web.archive.org/web/20230000000000*/megars.illusionfxnet.com)
 * [N0valyfe's Blog](https://web.archive.org/web/20230000000000*/http://n0valyfe.freehostia.com/index.php)
 * [Nomad Gaming](https://web.archive.org/web/20230000000000*/http://www.nomadgaming.com/)
 * [RSCB](https://web.archive.org/web/20230000000000*/http://rscb.sitesled.com/)
