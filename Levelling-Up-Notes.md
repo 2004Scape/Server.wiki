@@ -1,2 +1,0 @@
-- Will cancel action cooking on a range.
-- Will not cancel action when mining pure essence.
