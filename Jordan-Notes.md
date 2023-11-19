@@ -9,3 +9,6 @@
 ![image](https://github.com/2004scape/Server/assets/76214316/509deb1f-b33e-47ba-b324-622b4dd42955)
 - While not fly fishing and having 0 feathers:
 ![image](https://github.com/2004scape/Server/assets/76214316/89e8bdf0-a6b0-41c5-ab84-40c1ce599604)
+- Using Cooking range and nothing to cook:
+![image](https://github.com/2004scape/Server/assets/76214316/b0159994-f864-4aaa-b794-2c26ef7e748d)
+
