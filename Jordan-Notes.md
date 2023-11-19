@@ -1,5 +1,5 @@
-- Will cancel action cooking on a range.
-- Will not cancel action when mining pure essence.
+- Level up will cancel action cooking on a range.
+- Level up will not cancel action when mining pure essence.
 - Some npcs can try to retreat during combat when hit either a 0 or non 0 and their remaining health < half health. There is a 1 in x chance of retreating (playerescape)
 ![ezgif com-optimize (5)](https://github.com/2004scape/Server/assets/76214316/387a49ca-b5de-4495-8dc0-6cc59e52a604)
 ![idk 30](https://github.com/2004scape/Server/assets/76214316/04e0b34c-ac20-4405-951a-4744b2605196)
