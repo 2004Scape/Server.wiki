@@ -5,3 +5,7 @@
 ![idk 30](https://github.com/2004scape/Server/assets/76214316/04e0b34c-ac20-4405-951a-4744b2605196)
 ![idk 32](https://github.com/2004scape/Server/assets/76214316/75f7404a-9a0b-46f0-a144-815fe52b1d79)
 - Level up will not cancel action when fishing. If a fishing spot moves while the dialogue is open, you will move to the fishing spot new tile after closing the level up dialogue.
+- While fly fishing and running out of feathers:
+![image](https://github.com/2004scape/Server/assets/76214316/509deb1f-b33e-47ba-b324-622b4dd42955)
+- While not fly fishing and having 0 feathers:
+![image](https://github.com/2004scape/Server/assets/76214316/89e8bdf0-a6b0-41c5-ab84-40c1ce599604)
