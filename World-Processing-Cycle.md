@@ -63,7 +63,7 @@ note: while movecheck is just a theory, we are able to override freezes with oth
 ## Player logout
 
 - run long queues
-- logout if player has nothing in their queue
+- remove player if they have nothing in their queue
 
 ## Loc/obj despawn/respawn
 
