@@ -11,6 +11,8 @@ Each section is listed in order.
 - read packets
 - calculate pathfinding request
 
+note: pathfinding calculates *once* at the end to save processing time! do not do it for every move packet
+
 ## NPC processing
 
 - if not busy:
