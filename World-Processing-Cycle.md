@@ -1,5 +1,11 @@
 Each section is listed in order.
 
+Some unknowns:
+- longqueue processing details
+- "logout" trigger to cancel logout
+- run energy restore
+- "movecheck" trigger to cancel movement
+
 ## World processing
 
 - world queue
@@ -52,7 +58,7 @@ note: controllers do not exist in these early years. Included for completeness.
 - loc/obj interactions
 - movement (the pathfinding request)
   - theory: run `movecheck` trigger, to conditionally cancel movement (bind effects)
-  - theory/custom: run `move` trigger, to execute a script when entering a new tile (area system does not exist in 2004)
+  - theory/custom: run `move` trigger, to execute a script when entering a new tile (area system does not exist in 2004 but need to play music)
 - player/npc interactions
 - close interface if attempting to logout
 
