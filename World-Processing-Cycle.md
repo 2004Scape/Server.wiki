@@ -58,7 +58,7 @@ note: controllers do not exist in these early years. Included for completeness.
 - player/npc interactions
 - close interface if attempting to logout
 
-note: closing interfaces clears weak queue
+note: closing interfaces clears weak queue  
 note: player stat regen is a soft timer  
 note: player run energy recovery is at the engine level (not controlled in runescript)  
 note: [weak queues were introduced september 2004, and strong came separately after that](https://github.com/2004scape/Server/wiki/RuneScript-Feature-History#11)  
