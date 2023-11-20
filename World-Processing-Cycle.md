@@ -55,10 +55,10 @@ note: controllers do not exist in these early years. Included for completeness.
   - area trigger, not in 2004
   - theory: logout trigger? (to cancel)
   - theory: maybe run energy restore here? not queueing...
+  - theory/custom: run `move` trigger, to execute a script when entering a new tile (area system does not exist in 2004 but need to play music)
 - loc/obj interactions
 - movement (the pathfinding request)
   - theory: run `movecheck` trigger, to conditionally cancel movement (bind effects)
-  - theory/custom: run `move` trigger, to execute a script when entering a new tile (area system does not exist in 2004 but need to play music)
 - player/npc interactions
 - close interface if attempting to logout
 
