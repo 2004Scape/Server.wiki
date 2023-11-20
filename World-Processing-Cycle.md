@@ -45,7 +45,7 @@ note: controllers do not exist in these early years. Included for completeness.
 - timers
 - soft timers
 - engine queue
-  - levelup trigger (run on stat level change), area trigger, (maybe run energy restore?)
+  - levelup trigger (queued after gaining a level), area trigger, (maybe run energy restore?)
 - loc/obj interactions
 - movement (the pathfinding request)
   - theory: run `movecheck` trigger, to conditionally cancel movement (bind effects)
@@ -56,7 +56,8 @@ note: controllers do not exist in these early years. Included for completeness.
 note: player stat regen is a soft timer  
 note: player run energy is at the engine level (not controlled in runescript)  
 note: [weak queues were introduced september 2004, and strong came separately after that](https://github.com/2004scape/Server/wiki/RuneScript-Feature-History#11)  
-note: while movecheck is just a theory, we are able to override freezes with other effects which proves there can only be 1 registered trigger
+note: area trigger is not in 2004, added with .area configs which can be painted onto tiles to run on
+note: while movecheck is just a theory, we are able to override freezes with other effects which proves there can only be 1 registered trigger  
 
 ## Player logout
 
