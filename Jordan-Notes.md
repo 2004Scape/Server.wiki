@@ -11,4 +11,4 @@
 ![image](https://github.com/2004scape/Server/assets/76214316/89e8bdf0-a6b0-41c5-ab84-40c1ce599604)
 - Using Cooking range and nothing to cook:
 ![image](https://github.com/2004scape/Server/assets/76214316/b0159994-f864-4aaa-b794-2c26ef7e748d)
-
+- Npcs require `blockwalk` property for example npc trees to prevent players walking on them
