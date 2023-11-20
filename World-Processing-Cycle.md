@@ -1,10 +1,10 @@
 Each section is listed in order.
 
-Some unknowns:
-- longqueue processing details
-- "logout" trigger to cancel logout
-- run energy restore
-- "movecheck" trigger to cancel movement
+Some unknowns...
+- run energy recovery processing details: where does it live in player processing
+- longqueue processing details: where to execute accelerated scripts/discard scripts
+- how they cancel logout e.g. a trigger called "logout" that runs when the player requests to logout
+- how they cancel movement e.g. a trigger called "movecheck" that runs pre-movement
 
 ## World processing
 
