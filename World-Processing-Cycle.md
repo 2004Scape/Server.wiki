@@ -43,6 +43,8 @@ note: controllers do not exist in these early years. Included for completeness.
 - player/npc ops
 - close interface if attempting to logout
 
+note: player stat regen is a soft timer
+
 ## Player logout
 
 ## Loc/obj despawn/respawn
