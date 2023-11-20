@@ -16,3 +16,4 @@
 - All of levelup happens on the same tick:
 ![idk 33](https://github.com/2004scape/Server/assets/76214316/ab7b6d36-5768-4d38-8595-a7baad8db718)
 ![image](https://github.com/2004scape/Server/assets/76214316/042462bf-7e72-4600-befa-561cf3510073)
+![image](https://github.com/2004scape/Server/assets/76214316/5c6aeddd-7bfa-4bc5-b74c-8b56b4b33709)
