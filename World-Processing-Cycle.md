@@ -43,10 +43,10 @@ note: controllers do not exist in these early years. Included for completeness.
 ## Player processing
 
 - resume suspended script
-- close interface if strong queued
 - primary queue: normal, strong (late 2004+), soft (osrs?)
-  - running strong clears weak queue
-  - do not run if busy (delayed || modal)
+  - if strong is in the queue at all, close interface
+  - running strong closes interface
+  - do not run script if busy (delayed || modal)
 - weak queue
 - timers
 - soft timers
@@ -58,6 +58,7 @@ note: controllers do not exist in these early years. Included for completeness.
 - player/npc interactions
 - close interface if attempting to logout
 
+note: closing interfaces clears weak queue
 note: player stat regen is a soft timer  
 note: player run energy recovery is at the engine level (not controlled in runescript)  
 note: [weak queues were introduced september 2004, and strong came separately after that](https://github.com/2004scape/Server/wiki/RuneScript-Feature-History#11)  
