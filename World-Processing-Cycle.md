@@ -29,10 +29,9 @@ note: if using clientside pathfinding, the server still has to validate the inpu
   - queue
   - movement
   - modes
-    - null, none, wander, patrol, playerescape, playerfollow, playerface, playerfaceclose, op/ap interactions
 
 note: npc stat regen is done at the engine level here, not like player stat regen  
-note: null mode will set to default mode this tick, which will run starting next tick
+note: null mode will set to default mode (config) this tick, which will run starting next tick
 
 ## Controller processing
 
