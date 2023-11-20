@@ -9,6 +9,7 @@ Each section is listed in order.
 ## Client input
 
 - read packets
+- calculate pathfinding request
 
 ## NPC processing
 
