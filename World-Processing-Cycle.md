@@ -61,7 +61,7 @@ note: controllers do not exist in these early years. Included for completeness.
 - close interface if attempting to logout
 
 note: player stat regen is a soft timer  
-note: player run energy is at the engine level (not controlled in runescript)  
+note: player run energy recovery is at the engine level (not controlled in runescript)  
 note: [weak queues were introduced september 2004, and strong came separately after that](https://github.com/2004scape/Server/wiki/RuneScript-Feature-History#11)  
 note: while movecheck is just a theory, we are able to override freezes with other effects which proves there can only be 1 registered trigger  
 
