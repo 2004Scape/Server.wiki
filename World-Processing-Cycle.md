@@ -70,4 +70,5 @@ note: this isn't observable to test, so may be swapped with the section below (l
 - player info
 - npc info
 - zone updates
+- stat changes
 - flush packets
