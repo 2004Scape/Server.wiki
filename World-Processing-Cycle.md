@@ -23,7 +23,8 @@ note: if using clientside pathfinding, the server still has to validate the inpu
   - queue
   - movement
     - theory: `movecheck` trigger, to conditionally cancel movement (bind effects)
-  - player/npc ops
+  - modes
+    - null, none, wander, patrol, playerescape, playerfollow, playerface, playerfaceclose, op/ap interactions
 
 note: npc stat regen is done at the engine level here, not like player stat regen
 
@@ -45,7 +46,7 @@ note: controllers do not exist in these early years. Included for completeness.
 - engine queue
   - levelup trigger, area trigger, (maybe run energy restore?)
 - loc/obj interactions
-- movement
+- movement (the pathfinding request)
   - theory: run `movecheck` trigger, to conditionally cancel movement (bind effects)
   - theory/custom: run `move` trigger, to execute a script when entering a new tile (area system does not exist in 2004)
 - player/npc interactions
