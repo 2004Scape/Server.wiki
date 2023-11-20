@@ -9,9 +9,10 @@ Each section is listed in order.
 ## Client input
 
 - read packets
-- calculate pathfinding request
+- calculate pathfinding request (if not using clientside pathfinding)
 
-note: pathfinding calculates *once* at the end to save processing time! do not do it for every move packet
+note: pathfinding calculates *once* at the end to save processing time! do not do it for every move packet  
+note: if using clientside pathfinding, the server still has to validate the input (like every other packet should)
 
 ## NPC processing
 
@@ -21,9 +22,10 @@ note: pathfinding calculates *once* at the end to save processing time! do not d
   - timer
   - queue
   - movement
+    - theory: movecheck trigger, to conditionally cancel movement (bind effects)
   - player/npc ops
 
-note: npc stat regen is done at the engine level
+note: npc stat regen is done at the engine level here, not like player stat regen
 
 ## Controller processing
 
@@ -44,6 +46,8 @@ note: controllers do not exist in these early years. Included for completeness.
   - levelup trigger, area trigger, (maybe run energy restore?)
 - loc/obj interactions
 - movement
+  - theory: run `movecheck` trigger, to conditionally cancel movement (bind effects)
+  - theory/custom: run `move` trigger, to execute a script when entering a new tile (area system does not exist in 2004)
 - player/npc interactions
 - close interface if attempting to logout
 
