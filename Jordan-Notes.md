@@ -13,3 +13,6 @@
 ![image](https://github.com/2004scape/Server/assets/76214316/b0159994-f864-4aaa-b794-2c26ef7e748d)
 - Npcs require `blockwalk` property for example npc trees to prevent players walking on them
 - -65 magic attack bonus will 100% splash on rat/chicken/duck.
+- All of levelup happens on the same tick:
+![idk 33](https://github.com/2004scape/Server/assets/76214316/ab7b6d36-5768-4d38-8595-a7baad8db718)
+![image](https://github.com/2004scape/Server/assets/76214316/042462bf-7e72-4600-befa-561cf3510073)
