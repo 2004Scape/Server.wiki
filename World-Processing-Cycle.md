@@ -23,6 +23,8 @@ note: pathfinding calculates *once* at the end to save processing time! do not d
   - movement
   - player/npc ops
 
+note: npc stat regen is done at the engine level
+
 ## Controller processing
 
 - timer
@@ -40,12 +42,14 @@ note: controllers do not exist in these early years. Included for completeness.
 - soft timers
 - engine queue
   - levelup trigger, area trigger, (maybe run energy restore?)
-- loc/obj ops
+- loc/obj interactions
 - movement
-- player/npc ops
+- player/npc interactions
 - close interface if attempting to logout
 
-note: player stat regen is a soft timer
+note: player stat regen is a soft timer  
+note: player run energy is at the engine level (not controlled in runescript)  
+note: [weak queues were introduced september 2004](https://github.com/2004scape/Server/wiki/RuneScript-Feature-History#11), and strong after that
 
 ## Player logout
 
@@ -53,8 +57,8 @@ note: player stat regen is a soft timer
 
 ## Client output
 
-- map update
+- map update (load new zones)
 - player info
 - npc info
 - zone updates
-- send packets
+- flush packets
