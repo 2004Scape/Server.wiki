@@ -49,7 +49,7 @@ note: controllers do not exist in these early years. Included for completeness.
 
 note: player stat regen is a soft timer  
 note: player run energy is at the engine level (not controlled in runescript)  
-note: [weak queues were introduced september 2004](https://github.com/2004scape/Server/wiki/RuneScript-Feature-History#11), and strong after that
+note: [weak queues were introduced september 2004, and strong came separately after that](https://github.com/2004scape/Server/wiki/RuneScript-Feature-History#11)
 
 ## Player logout
 
