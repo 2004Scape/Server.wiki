@@ -54,8 +54,6 @@ note: controllers do not exist in these early years. Included for completeness.
   - levelup trigger, queued after gaining a level
   - area trigger, not in 2004
   - theory: logout trigger? (to cancel)
-  - theory: maybe run energy restore here? not queueing...
-  - theory/custom: run `move` trigger, to execute a script when entering a new tile (need to play music)
 - loc/obj interactions
 - movement (the pathfinding request)
   - theory: run `movecheck` trigger, to conditionally cancel movement (bind effects)
