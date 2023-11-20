@@ -45,6 +45,8 @@ note: controllers do not exist in these early years. Included for completeness.
 - resume suspended script
 - close interface if strong queued
 - primary queue: normal, strong (late 2004+), soft (osrs?)
+  - running strong clears weak queue
+  - do not run if busy (delayed || modal)
 - weak queue
 - timers
 - soft timers
