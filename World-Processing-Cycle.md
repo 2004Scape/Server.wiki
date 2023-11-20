@@ -31,8 +31,8 @@ note: controllers do not exist in these early years. Included for completeness.
 ## Player processing
 
 - resume suspended script
-- primary queue:
-  - close interface if strong process queued
+- close interface if strong queued
+- primary queue
 - weak queue
 - timers
 - soft timers
