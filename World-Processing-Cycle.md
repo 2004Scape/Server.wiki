@@ -28,7 +28,6 @@ note: if using clientside pathfinding, the server still has to validate the inpu
   - timer
   - queue
   - movement
-    - theory: `movecheck` trigger, to conditionally cancel movement (bind effects)
   - modes
     - null, none, wander, patrol, playerescape, playerfollow, playerface, playerfaceclose, op/ap interactions
 
@@ -53,10 +52,8 @@ note: controllers do not exist in these early years. Included for completeness.
 - engine queue
   - levelup trigger, queued after gaining a level
   - area trigger, not in 2004
-  - theory: logout trigger? (to cancel)
 - loc/obj interactions
 - movement (the pathfinding request)
-  - theory: run `movecheck` trigger, to conditionally cancel movement (bind effects)
 - player/npc interactions
 - close interface if attempting to logout
 
