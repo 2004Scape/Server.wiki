@@ -45,7 +45,7 @@ note: controllers do not exist in these early years. Included for completeness.
 - timers
 - soft timers
 - engine queue
-  - levelup trigger, area trigger, (maybe run energy restore?)
+  - levelup trigger (run on stat level change), area trigger, (maybe run energy restore?)
 - loc/obj interactions
 - movement (the pathfinding request)
   - theory: run `movecheck` trigger, to conditionally cancel movement (bind effects)
