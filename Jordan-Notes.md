@@ -19,3 +19,4 @@
 ![image](https://github.com/2004scape/Server/assets/76214316/5c6aeddd-7bfa-4bc5-b74c-8b56b4b33709)
 - walking next to the tree in the gif 1 tile forces `MovementType=Run`. this tree is one of those npc trees that attack you. i'm pretty sure the npc tree should be treated like a `loc` due to `lineofwalk` like for firemaking, however the tree allows for diagonal walking unlike normal `locs`. maybe it does technically not allow diagonal walking but this is shown as diagonal due to the `MovementType=Run`? the tree does not allow you to walk around it like a normal `loc`.
 ![ezgif com-optimize (8)](https://github.com/2004scape/Server/assets/76214316/8b714bd3-a482-449b-af4e-14c3abd4f035)
+![idk 43](https://github.com/2004scape/Server/assets/76214316/f3cf651c-e3e5-4a47-82e0-10ccf732e81a)
