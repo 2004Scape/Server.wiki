@@ -46,10 +46,10 @@ status: not started
 
 ### Fishing
 
-* Cage/Harpoon Fishing
-* Lure/Bait Fishing
-* Net/Bait Fishing
-* Net/Harpoon Fishing
+* Cage/Harpoon fishing
+* Lure/Bait fishing
+* Net/Bait fishing
+* Net/Harpoon fishing
 * Oily Fishing Rod
 * Fishing Guild
 
@@ -80,21 +80,29 @@ status: work-in-progress
 
 ### Prayer
 
-* Pray at Altar
-* Bury Bones
-* Prayer Toggling
+* Pray at altar
+* Bury bones
+* Prayer toggling
 
 ### Runecraft
 
-* Talismans
-* Air, Mind, Water, Earth, Fire, Body, Cosmic, Chaos, Nature
+* Locating and entering with Talismans
+* Air, Mind, Water, Earth, Fire, Body, Cosmic, Chaos, Nature rune crafting
 
 ### Smithing
 
 * Smelting Gold Jewellry, Silver Jewellry, Glass, `Bronze, Iron, Steel, Silver, Gold, Mithril, Adamantite, Runite` Ore
 * Smithing Dagger, Sword, Scimitar, Longsword, 2h Sword, Axe, Mace, Warhammer, Battleaxe, Chainbody, Platelegs, Plateskirt, Platebody, Med Helm, Full Helm, Square Shield, Kiteshield, Dart Tips, Arrowheads, Knives, Wire, Studs, Nails
-* Combining Dragon Square Shield Halves
+* Combining Dragon Square Shield halves
 
 ### Thieving
 
+* Trapped Chests
+* Locked Doors
+* Pickpocketing `Man, Woman, Farmer, Guard, Paladin, Hero, Knight, Gnome, Watchman, Rogue`
+* Stalls `Tea, Silk, Bakers, Gem, Fur, Spice, Silver`
+
 ### Woodcutting
+
+* Cutting `Normal, Burnt, Achey, Oak, Willow, Maple, Yew, Magic` trees
+* Axe Level Requirements
