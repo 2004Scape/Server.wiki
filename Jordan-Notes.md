@@ -21,6 +21,6 @@
 ![ezgif com-optimize (8)](https://github.com/2004scape/Server/assets/76214316/8b714bd3-a482-449b-af4e-14c3abd4f035)
 ![idk 43](https://github.com/2004scape/Server/assets/76214316/f3cf651c-e3e5-4a47-82e0-10ccf732e81a)
 ![idk 44](https://github.com/2004scape/Server/assets/76214316/2d346302-96fa-4771-99b1-00cb8b8c250e)
-- the crate npc does act like a proper loc however....
+- the crate npc does act like a proper loc however.... and does not allow for diagonal walking like the tree/fly trap.
 ![idk 47](https://github.com/2004scape/Server/assets/76214316/d4ddab0b-b790-488f-85b2-87470e0ded5a)
 - Tree/Fly trap/Brawler behave differently from the Crate where the Crate behaves like a normal loc and the others do not.
