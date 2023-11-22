@@ -91,12 +91,8 @@ status: work-in-progress
 
 ### Smithing
 
-* Smelting
-  * Gold Jewellry
-  * Silver Jewellry
-  * Glass
-  * Bronze, Iron, Steel, Silver, Gold, Mithril, Adamantite, Runite
-* Dagger, Sword, Scimitar, Longsword, 2h Sword, Axe, Mace, Warhammer, Battleaxe, Chainbody, Platelegs, Plateskirt, Platebody, Med Helm, Full Helm, Square Shield, Kiteshield, Dart Tips, Arrowheads, Knives, Wire, Studs, Nails
+* Smelting Gold Jewellry, Silver Jewellry, Glass, `Bronze, Iron, Steel, Silver, Gold, Mithril, Adamantite, Runite` Ore
+* Smithing Dagger, Sword, Scimitar, Longsword, 2h Sword, Axe, Mace, Warhammer, Battleaxe, Chainbody, Platelegs, Plateskirt, Platebody, Med Helm, Full Helm, Square Shield, Kiteshield, Dart Tips, Arrowheads, Knives, Wire, Studs, Nails
 * Combining Dragon Square Shield Halves
 
 ### Thieving
