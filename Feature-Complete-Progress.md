@@ -1,4 +1,44 @@
+## Areas
+
+### Tutorial Island
+
+staus: work-in-progress
+
 ## Minigames
+
+## Quests
+
+If you log in, quests that are greyed out are not complete. Red means playable not started. Yellow means in-progress. Green means done.
+
+* Free-to-play:
+  * Done
+    * Black Knight's Fortress
+    * Cook's Assistant
+    * Demon Slayer
+    * Doric's Quest
+    * Ernest the Chicken
+    * Goblin Diplomacy
+    * The Knight's Sword
+    * Imp Catcher
+    * Pirate's Treasure
+    * Pirate Ali Rescue
+    * The Restless Ghost
+    * Romeo & Juliet
+    * Rune Mysteries Quest
+    * Sheep Shearer
+    * Vampire Slayer
+    * Witch's Potion
+  * To Do
+    * Dragon Slayer
+    * Shield of Arrav
+* Members Quests
+  * Done
+    * Druidic Ritual
+    * Fishing Contest
+    * Monk's Friend
+    * Tribal Totem
+  * To Do
+    * (Everything else...)
 
 ## Skills
 
