@@ -1,4 +1,4 @@
-5011 chat_gethistoryclan(int unknown)
+# 5011 chat_gethistoryclan(int unknown)
 
 ## Command Details
 
