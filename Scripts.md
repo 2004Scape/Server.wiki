@@ -50,6 +50,7 @@ All of these have ai_* versions from an NPC's perspective.
 |--------------|----------------------------------|------------------------------------------------|
 | weakqueue    |                                  |                                                |
 | queue        |                                  |                                                |
+| longqueue    | Special behavior on logout       |                                                |
 | ai_queue1-20 | Generically programmable trigger | Damage dealt, retaliation, bind effects, death |
 
 ### Timers
