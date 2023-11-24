@@ -97,6 +97,10 @@ Remaining:
 
 ## Skills
 
+Free to Play skills: 9 out of 15 (not counting hitpoints until combat is finished, nor magic)
+
+Members skills: 4 out of 4
+
 ### Agility
 
 * Barbarian Course
