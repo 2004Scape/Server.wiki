@@ -8,37 +8,75 @@ staus: work-in-progress
 
 ## Quests
 
-If you log in, quests that are greyed out are not complete. Red means playable not started. Yellow means in-progress. Green means done.
+When you log in, quests that are greyed out are not complete. Red means playable not started. Yellow means in-progress. Green means done.
 
-* Free-to-play:
-  * Done
-    * Black Knight's Fortress
-    * Cook's Assistant
-    * Demon Slayer
-    * Doric's Quest
-    * Ernest the Chicken
-    * Goblin Diplomacy
-    * The Knight's Sword
-    * Imp Catcher
-    * Pirate's Treasure
-    * Pirate Ali Rescue
-    * The Restless Ghost
-    * Romeo & Juliet
-    * Rune Mysteries Quest
-    * Sheep Shearer
-    * Vampire Slayer
-    * Witch's Potion
-  * To Do
-    * Dragon Slayer
-    * Shield of Arrav
-* Members Quests
-  * Done
-    * Druidic Ritual
-    * Fishing Contest
-    * Monk's Friend
-    * Tribal Totem
-  * To Do
-    * (Everything else...)
+### Free-to-Play Quests
+
+Complete:
+* Black Knight's Fortress
+* Cook's Assistant
+* Demon Slayer
+* Doric's Quest
+* Ernest the Chicken
+* Goblin Diplomacy
+* The Knight's Sword
+* Imp Catcher
+* Pirate's Treasure
+* Prince Ali Rescue
+* The Restless Ghost
+* Romeo & Juliet
+* Rune Mysteries Quest
+* Sheep Shearer
+* Vampyre Slayer
+* Witch's Potion
+
+Remaining:
+* Dragon Slayer
+* Shield of Arrav
+
+89% complete: 16 out of 18
+
+### Members Quests
+
+Complete:
+* Druidic Ritual
+* Fishing Contest
+* Monk's Friend
+* Tribal Totem
+
+Remaining:
+* Big Chompy Bird Hunting
+* Biohazard
+* Clock Tower
+* Digsite Quest
+* Dwarf Cannon
+* Family Crest
+* Fight Arena
+* Gertrude's Cat
+* The Grant Tree
+* Hazeel Cult
+* Hero's Quest
+* Holy Grail
+* Jungle Potion
+* Legends Quest
+* Lost City
+* Merlin's Crystal
+* Murder Mystery
+* Observatory Quest
+* Plague City
+* Scorpion Catcher
+* Sea Slug Quest
+* Sheep Herder
+* Shilo Village
+* Temple of Ikov
+* The Tourist Trap
+* Tree Gnome Village
+* Underground Pass
+* Watch Tower
+* Waterfall Quest
+* Witches House
+
+12% complete: 4 out of 34
 
 ## Skills
 
