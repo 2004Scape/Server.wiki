@@ -2,7 +2,7 @@
 
 ### Tutorial Island
 
-staus: work-in-progress
+Started, blocked by Firemaking and cleaning up combat.
 
 ## Minigames
 
@@ -146,13 +146,13 @@ status: not started
 
 ### Magic
 
-status: work-in-progress
+* Bones to Bananas
+* Teleports
 
 ### Mining
 
-* Copper, Tin, Iron, Coal, Silver, Gold, Mithril, Adamantite, Runite
+* Mining Copper, Tin, Clay, Iron, Coal, Silver, Gold, Mithril, Adamantite, Runite
 * Blurite
-* Clay
 * Rune Essence
 * Gem Rocks
 
