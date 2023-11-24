@@ -32,7 +32,7 @@
 ## Examples
 
 <details>
-<summary>General Example</summary>
+<summary>Catching protected access fail</summary>
 
 ```
 if (p_finduid($uid) = false) {
