@@ -8,7 +8,7 @@ staus: work-in-progress
 
 ## Quests
 
-When you log in, quests that are greyed out are not complete. Red means you can start it.
+When you log in, quests that are greyed out are not feature complete. Red means you can start it.
 
 ### Free-to-Play Quests
 
