@@ -35,6 +35,9 @@
 <summary>General Example</summary>
 
 ```
-def_int $history = chat_gethistoryclan(0);
+if (p_finduid($uid) = false) {
+    queue(runwhenever, 0);
+    return;
+}
 ```
 </details>
