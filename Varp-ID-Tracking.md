@@ -129,7 +129,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |107|priest_progress|yes|
 |108|attackstyle_magic|yes|
 |109|trawler|yes||Named leaked from screenshot. Related to the Fishing Trawler. [Here](https://chisel.weirdgloop.org/varbs/display?varbit=923)|
-|110|trawler_count|no||Name leaked from screenshot.|
+|110|trawler_catch|no||Name leaked from screenshot.|
 |111|tree_progress|yes|
 |112|itgronigen_progress|yes|
 |113|🟢|
