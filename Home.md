@@ -1,15 +1,26 @@
-### [BONES](https://github.com/2004scape/Server/wiki/BONES)
-### [Combat Interaction in RuneScript](https://github.com/2004scape/Server/wiki/Combat-Interaction-in-RuneScript)
-### [Configs](https://github.com/2004scape/Server/wiki/Configs)
 ### [Feature Complete Progress](https://github.com/2004scape/Server/wiki/Feature-Complete-Progress)
+
+## Developer Resources
+
 ### [Glossary](https://github.com/2004scape/Server/wiki/Glossary)
-### [Jordan Notes](https://github.com/2004scape/Server/wiki/Jordan-Notes)
-### [Maps](https://github.com/2004scape/Server/wiki/Maps)
-### [Movement Restrictions (moverestrict)](https://github.com/2004scape/Server/wiki/Movement-Restrictions-(moverestrict))
-### [Npc Modes](https://github.com/2004scape/Server/wiki/Npc-Modes)
-### [Organizing from Scratch](https://github.com/2004scape/Server/wiki/Organizing-from-Scratch)
+### [Configs](https://github.com/2004scape/Server/wiki/Configs)
+### [Scripts](https://github.com/2004scape/Server/wiki/Scripts)
+
+## History
+
 ### [Research Guide](https://github.com/2004scape/Server/wiki/Research-Guide)
 ### [RuneScript Feature History](https://github.com/2004scape/Server/wiki/RuneScript-Feature-History)
-### [Scripts](https://github.com/2004scape/Server/wiki/Scripts)
+
+## Data Organization
+
+### [BONES](https://github.com/2004scape/Server/wiki/BONES)
+### [Maps](https://github.com/2004scape/Server/wiki/Maps)
+### [Organizing from Scratch](https://github.com/2004scape/Server/wiki/Organizing-from-Scratch)
 ### [Varn ID Tracking](https://github.com/2004scape/Server/wiki/Varn-ID-Tracking)
 ### [Varp ID Tracking](https://github.com/2004scape/Server/wiki/Varp-ID-Tracking)
+
+## Breakdowns
+
+### [Combat Interaction in RuneScript](https://github.com/2004scape/Server/wiki/Combat-Interaction-in-RuneScript)
+### [Movement Restrictions (moverestrict)](https://github.com/2004scape/Server/wiki/Movement-Restrictions-(moverestrict))
+### [Npc Modes](https://github.com/2004scape/Server/wiki/Npc-Modes)
