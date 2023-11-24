@@ -2,13 +2,13 @@
 
 ## Command Details
 
-|Opcode|5011|Command|chat_gethistoryclan|
+|![#f03c15](https://placehold.it/15/f03c15/000000?text=) Opcode|5011|![#f03c15](https://placehold.it/15/f03c15/000000?text=) Command|chat_gethistoryclan|
 |-|-|-|-|
 
-|Script|rs2|
+|![#f03c15](https://placehold.it/15/f03c15/000000?text=) Script|rs2|
 |-|-|
 
-|Description|Receives an unknown int and returns an unknown int|
+|![#f03c15](https://placehold.it/15/f03c15/000000?text=) Description|Receives an unknown int and returns an unknown int|
 |-|-|
 
 ## Parameters
