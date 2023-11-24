@@ -6,6 +6,18 @@ Started, blocked by Firemaking and cleaning up combat.
 
 ## Minigames
 
+Complete:
+* Treasure Trails
+
+Remaining:
+* Duel Arena
+* Gnomeball
+* Party Room
+* Shooting Range
+* Fishing Trawler
+
+17% complete: 1 out of 6
+
 ## Quests
 
 When you log in, quests that are greyed out are not feature complete. Red means you can start it.
