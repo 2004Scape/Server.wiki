@@ -4,6 +4,10 @@
 
 Started, blocked by Firemaking and cleaning up combat.
 
+## Drop Tables
+
+(All)
+
 ## Minigames
 
 Complete:
