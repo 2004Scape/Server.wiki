@@ -9,6 +9,7 @@
 |-|-|
 
 |Description|Receives an unknown int and returns an unknown int|
+|-|-|
 
 ## Parameters
 
