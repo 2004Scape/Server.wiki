@@ -34,5 +34,5 @@
 ### General Example
 
 ```
-chat_gethistoryclan(0);
+def_int $history = chat_gethistoryclan(0);
 ```
