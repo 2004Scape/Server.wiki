@@ -12,7 +12,7 @@ ap: Approachable within 10 tiles, requires line of sight.
 |Name|Description|Subject|Allows Parameters|Allows Returns|Allow Global|Allow Category|
 |-|-|-|-|-|-|-|
 |proc|Routine to call and return from|Name|Yes|Yes|No|No|
-|label|Routine to jump to|Yes|No|No|No|
+|label|Routine to jump to|Name|Yes|No|No|No|
 |debugproc|Player cheat handler|Name|Yes|No|No|No|
 |apnpc1-5|Using npc option 1-5 from AP distance|NPC type|No|No|Yes|Yes|
 |apnpcu|Using obj on npc from AP distance|NPC type|No|No|Yes|Yes|
