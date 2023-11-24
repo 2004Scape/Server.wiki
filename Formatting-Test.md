@@ -15,7 +15,7 @@
 
 |Argument|Data type|Range|Default|Description|
 |-|-|-|-|-|
-|unknown|Int|||An unknown int|
+|*unknown*|Int|||An unknown int|
 
 ## Return Types
 
@@ -31,8 +31,10 @@
 
 ## Examples
 
-### General Example
+<details>
+<summary>General Example</summary>
 
 ```
 def_int $history = chat_gethistoryclan(0);
 ```
+</details>
