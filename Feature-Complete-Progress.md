@@ -235,5 +235,6 @@ status: not started
 Remaining:
 * Login Server (sharing saves across worlds)
 * Friend Server (PMing on same world / across worlds)
+* Hiscores
 * Protected player access
 * A few zone update details: projectiles, receiver-based obj drops, fixing bugs
