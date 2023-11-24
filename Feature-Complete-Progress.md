@@ -43,6 +43,7 @@ Complete:
 * Fishing Contest
 * Monk's Friend
 * Tribal Totem
+* Alfred Grimhand's Barcrawl (unlisted miniquest)
 
 Remaining:
 * Big Chompy Bird Hunting
@@ -76,7 +77,7 @@ Remaining:
 * Waterfall Quest
 * Witches House
 
-12% complete: 4 out of 34
+14% complete: 5 out of 35
 
 ## Skills
 
