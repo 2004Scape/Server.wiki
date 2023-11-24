@@ -194,40 +194,6 @@ def_string $str = "<var1> <tostring(var2)>";
 
 These can be found in their signature format as `data/src/scripts/engine.rs2`.
 
-### Core language
-
-| Name                          | Description                                                             | Example               |
-|-------------------------------|-------------------------------------------------------------------------|-----------------------|
-| push_constant_int             |                                                                         |                       |
-| push_constant_string          |                                                                         |                       |
-| push_varp                     |                                                                         |                       |
-| pop_varp                      |                                                                         |                       |
-| push_varbit                   |                                                                         |                       |
-| pop_varbit                    |                                                                         |                       |
-| push_int_local                |                                                                         |                       |
-| pop_int_local                 |                                                                         |                       |
-| push_string_local             |                                                                         |                       |
-| pop_string_local              |                                                                         |                       |
-| branch                        |                                                                         | if (), while ()       |
-| branch_not                    |                                                                         | if ($int1 ! $int2)    |
-| branch_equals                 |                                                                         | if ($int1 = $int2)    |
-| branch_less_than              |                                                                         | if ($int1 < $int2)    |
-| branch_greater_than           |                                                                         | if ($int1 > $int2)    |
-| branch_less_than_or_equals    |                                                                         | if ($int1 <= $int2)   |
-| branch_greater_than_or_equals |                                                                         | if ($int1 >= $int2)   |
-| pop_int_discard               |                                                                         |                       |
-| pop_string_discard            |                                                                         |                       |
-| return                        |                                                                         | if (1 > 0) return;    |
-| join_string                   |                                                                         |                       |
-| gosub                         | Call a subroutine and continue in the original function when it returns |                       |
-| gosub_with_params             |                                                                         |                       |
-| jump                          | Jump to a subroutine and continue the rest of the script from there     |                       |
-| jump_with_params              |                                                                         |                       |
-| define_array                  |                                                                         |                       |
-| push_array_int                |                                                                         |                       |
-| pop_array_int                 |                                                                         |                       |
-| switch                        |                                                                         | switch_int ($int1) {} |
-
 ### Server
 
 | Name            | Description                                                               | Example                                                            |
