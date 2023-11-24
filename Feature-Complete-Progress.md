@@ -197,3 +197,9 @@ status: not started
 
 * Cutting `Normal, Burnt, Achey, Oak, Willow, Maple, Yew, Magic` trees
 * Axe Level Requirements
+
+## Systems
+
+Remaining:
+* Login Server (sharing saves across worlds)
+* Friend Server (PMing on same world / across worlds)
