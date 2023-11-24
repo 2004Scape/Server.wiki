@@ -16,7 +16,7 @@ Remaining:
 * Shooting Range
 * Fishing Trawler
 
-17% complete: 1 out of 6
+**17% complete: 1 out of 6**
 
 ## Quests
 
@@ -46,7 +46,7 @@ Remaining:
 * Dragon Slayer
 * Shield of Arrav
 
-89% complete: 16 out of 18
+**89% complete: 16 out of 18**
 
 ### Members Quests
 
@@ -89,7 +89,7 @@ Remaining:
 * Waterfall Quest
 * Witches House
 
-14% complete: 5 out of 35
+**14% complete: 5 out of 35**
 
 ## Skills
 
