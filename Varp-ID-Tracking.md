@@ -15,7 +15,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 **If there is a specific piece of content that requires the use of a varp, freely use any of the ones **not** listed below. Let someone know so this document can stay updated** 👍 
 
 ---------------------------------
-**Number of Available Varps: 91**
+**Number of Available Varps: 92**
 
 |Varp|Name|Confirmed|Folder|Note|
 |-|-|-|-|-|
@@ -97,7 +97,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |75|boat_takeoff|yes|
 |76|scorpcatcher_progress|yes|
 |77|barcrawl_progress|yes||Only has 3 stages.|
-|78|barcrawl_card|no||To track the barcrawl bars.|
+|78|🟢|
 |79|xplamp|yes|
 |80|druid_progress|yes|
 |81|🟢|
