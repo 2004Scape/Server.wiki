@@ -1,6 +1,6 @@
 ## Areas
 
-To Be Organized
+To Be Organized [(skip to next complete section)](#Minigames)
 * Tutorial Island
 * Lumbridge
 * Draynor Village
