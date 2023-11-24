@@ -1,6 +1,6 @@
 ## Areas
 
-To Be Organized [(skip to next complete section)](#Minigames)
+To Be Organized [(skip to next complete section)](#Minigames). Need to cover npc/obj spawns, properties, and content
 * Tutorial Island
 * Lumbridge
 * Draynor Village
