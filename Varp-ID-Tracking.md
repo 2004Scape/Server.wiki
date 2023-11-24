@@ -128,8 +128,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |106|newcomers_pos|yes|
 |107|priest_progress|yes|
 |108|attackstyle_magic|yes|
-|109|trawler|yes||Named leaked from screenshot. Related to the Fishing Trawler. [Here](https://chisel.weirdgloop.org/varbs/display?varbit=923)|
-|110|trawler_catch|no||Name leaked from screenshot.|
+|109|trawler|yes||From a picture leak on RuneStar. Related to the Fishing Trawler. [Here](https://chisel.weirdgloop.org/varbs/display?varbit=923)|
+|110|trawler_catch|no||From a picture leak on RuneStar.|
 |111|tree_progress|yes|
 |112|itgronigen_progress|yes|
 |113|🟢|
@@ -372,4 +372,5 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 
 |Varp|Name|Confirmed|Folder|Note|
 |-|-|-|-|-|
+|300|sa_energy|yes||From a picture leak on RuneStar.|
 |561|jmod_attackable|yes||From a picture leak on RuneStar.|
