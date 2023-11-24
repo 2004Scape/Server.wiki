@@ -1,6 +1,71 @@
-# Developer Reference
-
 ## Script Triggers
+
+Scripts are organized by triggers, which describes how to execute functions.
+
+specific: `[trigger,subject]`  
+category: `[trigger,_category]`  
+global: `[trigger,_]`
+
+op: Operable within 1 tile, requires line of walk, restricted to cardinal directions.  
+ap: Approachable within 10 tiles, requires line of sight.
+
+|Name|Description|Subject|Allows Parameters|Allows Returns|Allow Global|Allow Category|
+|-|-|-|-|-|-|-|
+|proc|Routine to call and return from|Name|Yes|Yes|No|No|
+|label|Routine to jump to|Yes|No|No|No|
+|debugproc|Player cheat handler|Name|Yes|No|No|No|
+|apnpc1-5|Using npc option 1-5 from AP distance|NPC type|No|No|Yes|Yes|
+|apnpcu|Using obj on npc from AP distance|NPC type|No|No|Yes|Yes|
+|apnpct|Casting spell (targeting) on npc from AP distance|Component|No|No|No|No|
+|opnpc1-5|Using npc option 1-5 from OP distance|NPC type|No|No|Yes|Yes|
+|opnpcu|Using obj on npc from OP distance|NPC type|No|No|Yes|Yes|
+|opnpct|Casting spell (targeting) on npc from OP distance|Component|No|No|No|No|
+|ai_apnpc1-5|NPC using npc option 1-5 from AP distance|NPC type|No|No|Yes|Yes|
+|ai_opnpc1-5|NPC using npc option 1-5 from OP distance|NPC type|No|No|Yes|Yes|
+|apobj1-5|Using obj option 1-5 from AP distance|Object type|No|No|Yes|Yes|
+|apobju|Using obj on obj from AP distance|Object type|No|No|Yes|Yes|
+|apobjt|Casting spell (targeting) on obj from AP distance|Component|No|No|No|No|
+|opobj1-5|Using obj option 1-5 from OP distance|Object type|No|No|Yes|Yes|
+|opobju|Using obj on obj from OP distance|Object type|No|No|Yes|Yes|
+|opobjt|Casting spell (targeting) on obj from OP distance|Component|No|No|No|No|
+|ai_apobj1-5|NPC using obj option 1-5 from AP distance|Object type|No|No|Yes|Yes|
+|ai_opobj1-5|NPC using obj option 1-5 from OP distance|Object type|No|No|Yes|Yes|
+|aploc1-5|Using loc option 1-5 from AP distance|Location type|No|No|Yes|Yes|
+|aplocu|Using obj on loc from AP distance|Location type|No|No|Yes|Yes|
+|aploct|Casting spell (targeting) on loc from AP distance|Component|No|No|No|No|
+|oploc1-5|Using loc option 1-5 from OP distance|Location type|No|No|Yes|Yes|
+|oplocu|Using obj on loc from OP distance|Location type|No|No|Yes|Yes|
+|oploct|Casting spell (targeting) on loc from OP distance|Component|No|No|No|No|
+|ai_aploc1-5|NPC using loc option 1-5 from AP distance|Location type|No|No|Yes|Yes|
+|ai_oploc1-5|NPC using loc option 1-5 from OP distance|Location type|No|No|Yes|Yes|
+|applayer1-5|Using player option 1-5 from AP distance|Player type|No|No|Yes|Yes|
+|applayeru|Using obj on player from AP distance|Player type|No|No|Yes|Yes|
+|applayert|Casting spell (targeting) on player from AP distance|Component|No|No|No|No|
+|opplayer1-5|Using player option 1-5 from OP distance|Player type|No|No|Yes|Yes|
+|opplayeru|Using obj on player from OP distance|Player type|No|No|Yes|Yes|
+|opplayert|Casting spell (targeting) on player from OP distance|Component|No|No|No|No|
+|ai_applayer1-5|NPC using player option 1-5 from AP distance|Player type|No|No|Yes|Yes|
+|ai_opplayer1-5|NPC using player option 1-5 from OP distance|Player type|No|No|Yes|Yes|
+|weakqueue|Weakqueued script|Name|Yes|No|No|No|
+|queue|Queued script|Name|Yes|No|No|No|
+|ai_queue1-20|NPC queued script|NPC type|int only|No|Yes|Yes|
+|softtimer|Soft timer|Name|Yes|No|No|No|
+|timer|Timer|Name|Yes|No|No|No|
+|ai_timer|NPC timer|NPC type|No|No|Yes|Yes|
+|opheld1-5|Using obj option 1-5 from inv|Object type|No|No|Yes|Yes|
+|opheldu|Using obj on obj from inv|Object type|No|No|Yes|Yes|
+|opheldt|Casting spell (targeting) on obj from player inv|Component|No|No|No|No|
+|if_button|Button pressed|Component|No|No|No|No|
+|inv_button1-5|Using inv option 1-5 from inv|Component|No|No|Yes|Yes|
+|inv_buttond|Dragging inv item to new slot|Component|No|No|Yes|Yes|
+|if_close|On Close|Component|No|No|No|No|
+|login|On Login|None|No|No|Yes|No|
+|logout (add)|On Loguot Request|None|No|No|Yes|No|
+|mapenter (remove)|On Map Region Enter|None|No|No|Yes|No|
+|move (add)|On Move|None|No|No|Yes|No|
+|movecheck (add)|On Pre Move|Name|No|No|No|No|
+|ai_movecheck (add)|On Pre Move for NPCs|Name|No|No|No|No|
+|levelup|On Stat Change|Stat|No|No|Yes|No|
 
 ### Operable
 
