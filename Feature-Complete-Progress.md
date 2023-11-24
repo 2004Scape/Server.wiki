@@ -1,20 +1,32 @@
 ## Areas
 
-### Tutorial Island
-
-Started, blocked by Firemaking and cleaning up combat.
-
-### Misthalin
-
-### Asgarnia
-
-### Karamja
-
-### Wilderness
-
-### Kandarin
-
-### Desert
+To Be Organized
+* Tutorial Island
+* Lumbridge
+* Draynor Village
+* Al-Kharid
+* Desert
+* Varrock
+* Dig Site
+* Edgeville
+* Barbarian Village
+* Port Sarim
+* Rimmington
+* Falador
+* Taverly
+* Wilderness
+* Catherby
+* Entrana
+* Karamja
+* Seers' Village
+* East Ardougne
+* West Ardougne
+* Fishing Guild
+* Tree Gnome Stronghold
+* Barbarian Outpost
+* Tree Gnome Village
+* Yanille
+* Gu'Tanoth
 
 ## Drop Tables
 
