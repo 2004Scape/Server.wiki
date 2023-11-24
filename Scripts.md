@@ -67,6 +67,30 @@ ap: Approachable within 10 tiles, requires line of sight.
 |ai_movecheck (add)|On Pre Move for NPCs|Name|No|No|No|No|
 |levelup|On Stat Change|Stat|No|No|Yes|No|
 
+### proc
+
+A basic trigger type, this is used for defining functions that contain shared logic you want to reuse.  
+You can call these triggers using ~name or gosub(name). It will execute and return to the same place it was called from.
+
+### label
+
+Another basic trigger type, this is used for functions that take over the program's control flow.  
+You jump to these triggers using @name or jump(name). The program continues executing from the label and does not return to the original calling location.
+
+### debugproc
+
+### apnpc1-5
+
+### apnpcu
+
+### apnpct
+
+### opnpc1-5
+
+### opnpcu
+
+### opnpct
+
 ## Syntax
 
 ### Types
@@ -115,8 +139,6 @@ if ($var = null) {
     // do something
 }
 ```
-
-You don't compare strings.
 
 ### Math
 
