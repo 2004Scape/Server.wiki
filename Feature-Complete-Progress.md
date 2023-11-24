@@ -4,6 +4,18 @@
 
 Started, blocked by Firemaking and cleaning up combat.
 
+### Misthalin
+
+### Asgarnia
+
+### Karamja
+
+### Wilderness
+
+### Kandarin
+
+### Desert
+
 ## Drop Tables
 
 (All)
