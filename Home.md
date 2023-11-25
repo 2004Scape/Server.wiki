@@ -24,4 +24,5 @@
 ## Breakdowns
 
 ### [Combat Interaction in RuneScript](https://github.com/2004scape/Server/wiki/Combat-Interaction-in-RuneScript)
+### [World Processing Cycle](https://github.com/2004scape/Server/wiki/World-Processing-Cycle)
 ### [Jordan's Notes](https://github.com/2004scape/Server/wiki/Jordan-Notes)
