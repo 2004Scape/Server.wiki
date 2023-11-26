@@ -28,3 +28,5 @@
 - When attacking at range, you will walk + 2 tiles even if you technically only needed to walk + 1 tile to be within approach distance when running. (this is with Accurate selected)
 ![idk 50](https://github.com/2004scape/Server/assets/76214316/7f8b8630-02af-4d44-b34e-3277fb1e8e43)
 - You should be able to equip an item and the bonuses interface does not close.
+- Obj `levelrequire` param:
+![image](https://github.com/2004scape/Server/assets/76214316/9870868f-af72-4222-8da1-31785a660f51)
