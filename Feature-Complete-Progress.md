@@ -36,6 +36,10 @@ To Be Organized [(skip to next complete section)](#Minigames). Need to cover npc
 
 (All)
 
+* Chicken
+* Cow
+* Duck
+
 ## Minigames
 
 Complete:
