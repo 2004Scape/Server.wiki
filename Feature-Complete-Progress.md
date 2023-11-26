@@ -4,7 +4,7 @@ After combat skills and the last f2p quests we'll be moving into a beta phase to
 
 ## Areas
 
-To Be Organized [(skip to next complete section)](#Minigames). Need to cover npc/obj spawns, properties, and content
+To Be Organized (not completed) [(skip to next complete section)](#Minigames). Need to cover npc/obj spawns, properties, and content
 * Tutorial Island
 * Lumbridge
 * Draynor Village
