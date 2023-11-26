@@ -34,8 +34,6 @@ To Be Organized [(skip to next complete section)](#Minigames). Need to cover npc
 
 ## Drop Tables
 
-(All)
-
 * Chicken
 * Cow
 * Duck
