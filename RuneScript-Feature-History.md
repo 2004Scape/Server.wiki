@@ -62,6 +62,7 @@
 * obj type: [#13](#13)
 * namedobj type: [#13](#13)
 * buffer_full command: [#14](#14)
+* stat_random command: [#15](#15)
 
 ## References
 
@@ -146,3 +147,8 @@
 ### 14
 
 ![image](https://github.com/2004scape/Server/assets/5841704/77881138-ef95-4581-ace2-b556c9b5d4b7)
+
+### 15
+
+![image](https://github.com/2004scape/Server/assets/76214316/329fd961-08f9-472c-9e21-81b0d94c10c5)
+
