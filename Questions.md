@@ -7,3 +7,4 @@
 * What hunt properties/values are there? We know about `type`, `check_vis`, `check_nottoostring`, `check_notcombat`, `check_notcombat_self`, `check_notbusy`, `find_keephunting`, `find_newmode`, `nobodynear`, `rate`, `check_afk`. Any configs we could see would help get a closer feature-perfect aggression.
 * What command checks if multiple players are inside of an NPC's hero points list (like to disable Ironman dropping)?. We only know of `npc_findhero` and `npc_heropoints($damage)`. Is the loot_choosehero proc related to newer features around drop restrictions?
 * What command are used around a player's "hero points" in PKing scenarios?
+* What var properties are there? We know with varp, there's `clientcode`, `protect`, `scope`, `transmit`, and `type`. The client includes unused code for several more.
