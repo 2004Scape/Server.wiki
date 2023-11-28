@@ -17,6 +17,7 @@
 
 * region commands
 * p_loaddelay command (note: maybe 2004?)
+* local variables: [#16](#16)
 
 ## OSRS
 
@@ -152,3 +153,6 @@
 
 ![image](https://github.com/2004scape/Server/assets/76214316/329fd961-08f9-472c-9e21-81b0d94c10c5)
 
+### 16
+
+<img width="451" alt="image" src="https://github.com/2004scape/Server/assets/5841704/911dfa9e-0fb8-4293-b770-7463b08b3332">
