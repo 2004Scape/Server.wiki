@@ -9,4 +9,4 @@
 * What command are used around a player's "hero points" in PKing scenarios?
 * What var properties are there? We know with varp, there's `clientcode`, `protect`, `scope`, `transmit`, and `type`. The client includes unused code for several more.
 * Does mesanim have any more properties aside from `len` 1-4?
-* Does your interface editor allow you to edit old interfaces still ("if1")? They have a very simple way of conditionally switching activetext/text, activecolour/colour etc. We'd love to know what that looks like visually instead of a reverse-engineered understanding of packed output.
+* Does your interface editor allow you to edit old interfaces still ("if1")? They have a very simple way of conditionally switching activetext/text, activecolour/colour etc. We'd love to know what that looks like visually instead of a reverse-engineered understanding of packed output. ex: Testing a var, checking an inventory
