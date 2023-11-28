@@ -10,5 +10,5 @@
 * What var properties are there? We know with varp, there's `clientcode`, `protect`, `scope`, `transmit`, and `type`. The client includes unused code for several more.
 * Does mesanim have any more properties aside from `len` 1-4?
 * Does your interface editor allow you to edit old interfaces still ("if1")? They have a very simple way of conditionally switching activetext/text, activecolour/colour etc. We'd love to know what that looks like visually instead of a reverse-engineered understanding of packed output. ex: Testing a var, checking an inventory
-* How did music regions work in 2004 before there were .area configs?
+* How did music regions work in 2004 before there were .area configs? Was there a trigger that ran every tile you moved, or a trigger that ran 
 * How do bind effects/stuns work on players, what runs to check if a player can move?
