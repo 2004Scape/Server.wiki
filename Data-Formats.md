@@ -1,5 +1,7 @@
 This page serves to document more than 2004, should it help others in their own efforts.
 
+"game" documents what sources it was found from, not whether or not it exists in that game (some may not be included in the compiled output)
+
 ## Var
 
 |name|game|id|
