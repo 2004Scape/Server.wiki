@@ -42,7 +42,7 @@ This page serves to document more than 2004.
 
 ## Var Player
 
-|name|game|ordinal|
+|name|game|id|
 |-|-|-|
 |protectedaccessrequired|tfu|100|
 |setvarallowed|tfu|101|
