@@ -6,9 +6,9 @@ This page serves to document more than 2004.
 |-|-|-|
 |debugname|tfu|1|
 |domain|tfu|2|
-|type|tfu,osrs|3|
-|lifetime|tfu,osrs|4|
-|transmitlevel|tfu,osrs|5|
+|type|tfu,rs3|3|
+|lifetime|tfu,rs3|4|
+|transmitlevel|tfu,rs3|5|
 |varname_hash32|tfu|6|
 
 ### Domain Type
@@ -54,7 +54,7 @@ This page serves to document more than 2004.
 |clandata|tfu|107|
 |transmitlevelother|tfu|108|
 |generalpurpose|tfu|109|
-|clientcode|tfu,osrs|110|
+|clientcode|tfu,rs3|110|
 |masterquest|tfu|111|
 |questpoints|tfu|112|
 |legacyid|tfu|113|
