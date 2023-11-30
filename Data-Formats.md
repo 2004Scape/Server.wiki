@@ -1,3 +1,5 @@
+This page serves to document more than 2004.
+
 ## Var
 
 |name|game|
