@@ -1,4 +1,4 @@
-This page serves to document more than 2004.
+This page serves to document more than 2004, should it help others in their own efforts.
 
 ## Var
 
