@@ -14,7 +14,7 @@ This page serves to document more than 2004.
 ### Domain Type
 
 |name|game|ordinal|
-|-|-|
+|-|-|-|
 |player|tfu|0|
 |npc|tfu|1|
 |client|tfu|2|
@@ -28,14 +28,14 @@ This page serves to document more than 2004.
 ### Lifetime
 
 |name|game|ordinal|
-|-|-|
+|-|-|-|
 |temporary|tfu|0|
 |permanent|tfu|1|
 
 ### Transmit Level
 
 |name|game|ordinal|
-|-|-|
+|-|-|-|
 |never|tfu|0|
 |on_set_different|tfu|1|
 |on_set_permanent|tfu|2|
@@ -43,7 +43,7 @@ This page serves to document more than 2004.
 ## Var Player
 
 |name|game|ordinal|
-|-|-|
+|-|-|-|
 |protectedaccessrequired|tfu|100|
 |setvarallowed|tfu|101|
 |wealthequivalent|tfu|102|
