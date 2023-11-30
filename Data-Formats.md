@@ -2,57 +2,59 @@ This page serves to document more than 2004.
 
 ## Var
 
-|name|game|
-|-|-|
-|debugname|tfu|
-|type|tfu|
-|lifetime|tfu|
-|transmitlevel|tfu|
-|varname_hash32|tfu|
+|name|game|id|
+|-|-|-|
+|debugname|tfu|1|
+|domain|tfu|2|
+|type|tfu|3|
+|lifetime|tfu|4|
+|transmitlevel|tfu|5|
+|varname_hash32|tfu|6|
 
 ### Domain Type
 
-|name|game|
+|name|game|ordinal|
 |-|-|
-|player|tfu|
-|npc|tfu|
-|client|tfu|
-|world|tfu|
-|region|tfu|
-|object|tfu|
-|clan|tfu|
-|clan_setting|tfu|
-|campaign_var|tfu|
+|player|tfu|0|
+|npc|tfu|1|
+|client|tfu|2|
+|world|tfu|3|
+|region|tfu|4|
+|object|tfu|5|
+|clan|tfu|6|
+|clan_setting|tfu|7|
+|campaign_var|tfu|10|
 
 ### Lifetime
 
-|name|game|
+|name|game|ordinal|
 |-|-|
-|temporary|tfu|
-|permanent|tfu|
+|temporary|tfu|0|
+|permanent|tfu|1|
 
 ### Transmit Level
 
-|name|game|
+|name|game|ordinal|
 |-|-|
-|never|tfu|
-|on_set_different|tfu|
-|on_set_permanent|tfu|
+|never|tfu|0|
+|on_set_different|tfu|1|
+|on_set_permanent|tfu|2|
 
 ## Var Player
 
-|name|game|
+|name|game|ordinal|
 |-|-|
-|protectedaccessrequired|tfu|
-|setvarallowed|tfu|
-|wealthequivalent|tfu|
-|sendtogamelogworld|tfu|
-|warnondecrease|tfu|
-|hiscoredata|tfu|
-|plogdata|tfu|
-|clandata|tfu|
-|transmitlevelother|tfu|
-|generalpurpose|tfu|
-|clientcode|tfu|
-|questpoints|tfu|
-|legacyid|tfu|
+|protectedaccessrequired|tfu|100|
+|setvarallowed|tfu|101|
+|wealthequivalent|tfu|102|
+|sendtogamelogworld|tfu|103|
+|warnondecrease|tfu|104|
+|hiscoredata|tfu|105|
+|plogdata|tfu|106|
+|clandata|tfu|107|
+|transmitlevelother|tfu|108|
+|generalpurpose|tfu|109|
+|clientcode|tfu|110|
+|masterquest|tfu|111|
+|questpoints|tfu|112|
+|legacyid|tfu|113|
