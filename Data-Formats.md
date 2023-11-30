@@ -29,14 +29,15 @@ This page serves to document more than 2004.
 
 |name|game|ordinal|
 |-|-|-|
-|temporary|tfu|0|
-|permanent|tfu|1|
+|temporary|tfu,rs3|0|
+|permanent|tfu,rs3|1|
+|serverpermanent|rs3|2|
 
 ### Transmit Level
 
 |name|game|ordinal|
 |-|-|-|
-|never|tfu|0|
+|never|tfu,rs3|0|
 |on_set_different|tfu|1|
 |on_set_permanent|tfu|2|
 
