@@ -2,6 +2,8 @@ Status: Open to developers and alpha playtesting.
 
 After combat skills and the last f2p quests we'll be moving into a beta phase to attract more players who wish to participate in playtesting, some early polish will be necessary. We won't leave beta until members content is complete.
 
+Content is written to our best understanding of mechanics and we aim to implement all possible types of bugs as features. This means tick manipulation is possible, but does not mean we encourage it.
+
 ## Areas
 
 To Be Organized (not completed) [(skip to next complete section)](#Drop-Tables). Need to cover npc/obj spawns, properties, and content
@@ -171,7 +173,7 @@ Members skills: 4 out of 4
 
 ### Firemaking
 
-status: not started
+* Lighting logs, dropping ashes
 
 ### Fishing
 
