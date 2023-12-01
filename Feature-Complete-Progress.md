@@ -129,7 +129,7 @@ Remaining:
 
 ## Skills
 
-Free to Play skills: 9 out of 15 (not counting hitpoints until combat is finished, nor magic)
+Free to Play skills: 13 out of 15. Ranged and Magic need more combat work and projectiles.
 
 Members skills: 4 out of 4
 
@@ -199,7 +199,7 @@ Members skills: 4 out of 4
 
 ### Magic
 
-* Bones to Bananas
+* Utility spells
 * Teleports
 
 ### Mining
