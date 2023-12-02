@@ -27,6 +27,7 @@ Fan sites are extremely useful due to their skill, city, or area guides. These g
 * [Rune Village](https://web.archive.org/web/20230000000000*/http://runevillage.com/index.htm)
 * [Runecave](https://web.archive.org/web/20230000000000*/http://runecave.com/index.htm)
 * [RuneCrypt](https://web.archive.org/web/20230000000000*/http://www.runecrypt.com/index.php)
+* [RuneHints](https://web.archive.org/web/20230000000000*/http://runehints.com)
 * [Runescape Compendium](https://web.archive.org/web/20230000000000*/http://runecom.uni.cc/)
 * [Runescape Realm](https://web.archive.org/web/20230000000000*/http://www.runescaperealm.com/index.php)
 * [RunescapeHelp](https://web.archive.org/web/20230000000000*/http://www.runescapehelp.net/index.php)
