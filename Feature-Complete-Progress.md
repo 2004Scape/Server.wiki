@@ -90,6 +90,7 @@ Complete:
 * Druidic Ritual
 * Fishing Contest
 * Monk's Friend
+* Scorpion Catcher
 * Tribal Totem
 * Alfred Grimhand's Barcrawl (unlisted miniquest)
 
@@ -113,7 +114,6 @@ Remaining:
 * Murder Mystery
 * Observatory Quest
 * Plague City
-* Scorpion Catcher
 * Sea Slug Quest
 * Sheep Herder
 * Shilo Village
