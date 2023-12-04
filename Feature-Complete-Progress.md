@@ -125,7 +125,7 @@ Remaining:
 * Waterfall Quest
 * Witches House
 
-**14% complete: 5 out of 35**
+**17% complete: 6 out of 35**
 
 ## Skills
 
