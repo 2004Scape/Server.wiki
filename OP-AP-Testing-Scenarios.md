@@ -8,7 +8,7 @@
 * You will continue walking to your destination even though you no longer have an active interaction.
 
 ![idk 68](https://github.com/2004scape/Server/assets/76214316/da100b30-6550-45a6-9fe3-69961477da0b)
-
+![idk 78](https://github.com/2004scape/Server/assets/76214316/e96ad918-ecd4-41a9-ab38-31f7dfc7a604)
 
 # Unequipping an item
 * Does not cancel your interaction.
