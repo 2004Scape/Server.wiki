@@ -1,3 +1,7 @@
+Goals:
+* Remove the `p_aprange()` line for ranged/magic every time the trigger runs.
+* `resetInteraction()` no longer clears walking queue.
+
 # Equipping an item
 * Cancels your interaction.
 
