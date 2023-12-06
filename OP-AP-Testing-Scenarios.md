@@ -1,0 +1,39 @@
+# Equipping an item
+* Cancels your interaction.
+
+![idk 65](https://github.com/2004scape/Server/assets/76214316/485ee356-4bc9-48b3-bd5e-b2f396eee8d7)
+* As you can see, actually equipping or not will cancel the interaction.
+
+![idk 66](https://github.com/2004scape/Server/assets/76214316/a48793da-e6c4-4356-ab84-0b11c4a6178e)
+* You will continue walking to your destination even though you no longer have an active interaction.
+
+![idk 68](https://github.com/2004scape/Server/assets/76214316/da100b30-6550-45a6-9fe3-69961477da0b)
+
+
+# Unequipping an item
+* Does not cancel your interaction.
+* Converts your interaction from ap to op.
+
+![idk 67](https://github.com/2004scape/Server/assets/76214316/716dc7ab-d4d0-4a4f-901c-53d56cbda46d)
+* You keep your current interaction unlike equipping.
+
+![idk 69](https://github.com/2004scape/Server/assets/76214316/068a660e-507c-4c51-bd99-248222ddb05b)
+
+# Loc/Obj
+* If you are map blocked from a loc and do not reach your destination.
+* However if you are npc blocked and do not reach your destination, there is no message.
+
+![idk 70](https://github.com/2004scape/Server/assets/76214316/d00f4fe7-671b-49f7-869a-8dca8b61a84a)
+![idk 74](https://github.com/2004scape/Server/assets/76214316/aff9e369-e1e9-4ca5-ab57-cd6740d39eb4)
+
+* You will always turn to your clicked loc or obj even if you don't reach.
+
+![idk 71](https://github.com/2004scape/Server/assets/76214316/82f506a1-8901-4102-8abc-b928f02218dc)
+![idk 72](https://github.com/2004scape/Server/assets/76214316/a7847c8c-c824-4f02-b7e7-75b578d4eefe)
+* Even clicking a loc then clicking an npc.
+
+![idk 73](https://github.com/2004scape/Server/assets/76214316/7e1ae33e-53ad-401d-923a-a9e17744041f)
+![idk 75](https://github.com/2004scape/Server/assets/76214316/6370569e-77c0-414a-8bb3-df001cbb009c)
+![idk 76](https://github.com/2004scape/Server/assets/76214316/b5a5ba3f-ebf6-48ba-bdbd-514fdd6fec66)
+
+
