@@ -2,6 +2,14 @@ Goals:
 * Remove the `p_aprange()` line for ranged/magic every time the trigger runs.
 * `resetInteraction()` no longer clears walking queue.
 
+Questions:
+* When the fuck do you clear walking queue. (What are the conditions).
+
+Obervations:
+* `opheld` clears interactions.
+* `invbutton` does not clear interactions.
+* the draynor tree npc scenario, you still have walking queued.
+
 # Equipping an item
 * Cancels your interaction.
 
