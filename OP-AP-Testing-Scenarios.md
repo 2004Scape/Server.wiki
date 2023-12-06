@@ -18,6 +18,8 @@
 * You keep your current interaction unlike equipping.
 
 ![idk 69](https://github.com/2004scape/Server/assets/76214316/068a660e-507c-4c51-bd99-248222ddb05b)
+![idk 77](https://github.com/2004scape/Server/assets/76214316/c0eaf6a0-f9a0-4443-b2ff-5057508a92a3)
+
 
 # Loc/Obj
 * If you are map blocked from a loc and do not reach your destination.
