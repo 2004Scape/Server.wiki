@@ -31,3 +31,5 @@
 - Obj `levelrequire` param:
 ![image](https://github.com/2004scape/Server/assets/76214316/9870868f-af72-4222-8da1-31785a660f51)
 ![image](https://github.com/2004scape/Server/assets/76214316/28000243-e6e5-4176-82ae-e749209171be)
+- Accepting Genie lamp with a full inventory.
+![image](https://github.com/2004scape/Server/assets/76214316/6e7c2b47-984d-4e9a-8555-31ab1173dcae)
