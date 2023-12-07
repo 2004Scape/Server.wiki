@@ -55,3 +55,6 @@ Obervations:
 ![idk 83](https://github.com/2004scape/Server/assets/76214316/178076c7-4b1c-4404-a6bc-77812ba52b7a)
 ![idk 84](https://github.com/2004scape/Server/assets/76214316/b7cfb5d6-38e6-4a26-b33e-f8a72fcfd338)
 
+- When you are trying to walk the same time an npc hits you, you should not retaliate and you should
+move to your destination.
+![idk 86](https://github.com/2004scape/Server/assets/76214316/67cc9054-c8ed-49f3-8c8d-5e338e20f1e7)
