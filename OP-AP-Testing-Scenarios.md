@@ -52,4 +52,6 @@ Obervations:
 ![idk 76](https://github.com/2004scape/Server/assets/76214316/b5a5ba3f-ebf6-48ba-bdbd-514fdd6fec66)
 
 ![idk 80](https://github.com/2004scape/Server/assets/76214316/d946372e-0f63-4770-a144-02e8339aa002)
+![idk 83](https://github.com/2004scape/Server/assets/76214316/178076c7-4b1c-4404-a6bc-77812ba52b7a)
+![idk 84](https://github.com/2004scape/Server/assets/76214316/b7cfb5d6-38e6-4a26-b33e-f8a72fcfd338)
 
