@@ -89,6 +89,7 @@ Remaining:
 Complete:
 * Druidic Ritual
 * Fishing Contest
+* Lost City
 * Monk's Friend
 * Scorpion Catcher
 * Tribal Totem
@@ -109,7 +110,6 @@ Remaining:
 * Holy Grail
 * Jungle Potion
 * Legends Quest
-* Lost City
 * Merlin's Crystal
 * Murder Mystery
 * Observatory Quest
@@ -125,7 +125,7 @@ Remaining:
 * Waterfall Quest
 * Witches House
 
-**17% complete: 6 out of 35**
+**20% complete: 7 out of 35**
 
 ## Skills
 
