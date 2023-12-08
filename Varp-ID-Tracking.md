@@ -220,10 +220,10 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |198|🟢|
 |199|🟢|
 |200|totem_progress|yes|
-|201|handelmort_traps_disabled||Used for Tribal totem.|
-|202|tribal_door_lock1||Used for Tribal totem.|
-|203|tribal_door_lock2||Used for Tribal totem.|
-|204|tribal_door_lock3||Used for Tribal totem.|
+|201|handelmort_traps_disabled|no||Used for Tribal totem.|
+|202|tribal_door_lock1|no||Used for Tribal totem.|
+|203|tribal_door_lock2|no||Used for Tribal totem.|
+|204|tribal_door_lock3|no||Used for Tribal totem.|
 |205|tribal_door_lock4|no||Used for Tribal totem.|
 |206|🟢|
 |207|🟢|
