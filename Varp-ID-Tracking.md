@@ -31,14 +31,14 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |9|🟢|
 |10|cog_progress|yes|
 |11|fishingcompo_progress|yes|
-|12|🟢|
-|13|🟢|
+|12|hemenster_comp_stage|no||Used for Fishing contest.|
+|13|hemenster_pipe_stashed|no||Used for Fishing contest.|
 |14|arthur_progress|yes|
 |15|🟢|
 |16|🟢|
 |17|arena_progress|yes|
 |18|music_mode|yes|src/scripts/music/|
-|19|🟢|
+|19|music_mapsquare|no|
 |20|music1|yes|src/scripts/music/|
 |21|music2|yes|src/scripts/music/|
 |22|music3|yes|src/scripts/music/|
@@ -55,9 +55,9 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |33|gnome_course_progress|no||Gnome agility course.|
 |34|barbarian_course_progress|no||Barbarian Outpost agility course.|
 |35|wilderness_course_progress|no||Wilderness agility course.|
-|36|🟢|
-|37|🟢|
-|38|combat_logout_delay|no||Used for the combat logout timer.|
+|36|damagetype|no||Used for combat.|
+|37|damagestyle||Used for combat.|
+|38|lastcombat|no||Used for the combat logout timer.|
 |39|magic_utility_delay|no||Used for magic utility spells.|
 |40|eat_delay|no|
 |41|eat_delay2|no|
@@ -78,7 +78,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |56|com_attacksound|no|
 |57|com_maxhit|no|
 |58|action_delay|no||Name comes from leaked "%npc_action_delay"|
-|59|🟢|
+|59|attackrange|no||Used for combat.|
 |60|sheepherder_progress|yes|
 |61|🟢|
 |62|gobdip_progress|yes|
@@ -122,7 +122,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |100|prayer_drain_resistance|no||Name leaked from a Jagex powerpoint presentation.|
 |101|questpoints|yes|
 |102|poison|yes||Related to poison debuff timer. Leaked name.|
-|103|🟢|
+|103|stunned|no|
 |104|🟢|
 |105|🟢|
 |106|newcomers_pos|yes|
@@ -142,7 +142,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |120|🟢|
 |121|🟢|
 |122|squire_progress|yes|
-|123|skill_clock|no||Name is leaked.|
+|123|🟢|
 |124|skill_anim|no|
 |125|skill_sound|no|
 |126|shop|no|
@@ -220,11 +220,11 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |198|🟢|
 |199|🟢|
 |200|totem_progress|yes|
-|201|🟢|
-|202|🟢|
-|203|🟢|
-|204|🟢|
-|205|🟢|
+|201|handelmort_traps_disabled||Used for Tribal totem.|
+|202|tribal_door_lock1||Used for Tribal totem.|
+|203|tribal_door_lock2||Used for Tribal totem.|
+|204|tribal_door_lock3||Used for Tribal totem.|
+|205|tribal_door_lock4|no||Used for Tribal totem.|
 |206|🟢|
 |207|🟢|
 |208|🟢|
