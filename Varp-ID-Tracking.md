@@ -123,7 +123,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |101|questpoints|yes|
 |102|poison|yes||Related to poison debuff timer. Leaked name.|
 |103|stunned|no|
-|104|🟢|
+|104|multiway|no|
 |105|🟢|
 |106|newcomers_pos|yes|
 |107|priest_progress|yes|
@@ -276,8 +276,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |254|gnome_batta_ingredient5|no||For gnome cooking.|
 |255|gnome_batta_ingredient6|no||For gnome cooking.|
 |256|thread_used|no||For crafting.|
-|257|🟢|
-|258|🟢|
+|257|tradepartner|no||Used for player trading.|
+|258|tradestatus||Used for player trading.|
 |259|varp_259|yes||Used for multicannon world id and setup cycle varbits on osrs. Basevar 259. Name not confirmed.|
 |260|🟢|
 |261|temp_if1|yes||Thessalia makeover interface|
