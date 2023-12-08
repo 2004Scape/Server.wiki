@@ -6,9 +6,11 @@ Pathfinding needed to function in 2004 with the least amounts of server resource
 
 ## Setting Interactions
 
+For scripted setInteractions: if the target is a NPC/player, and the player still has steps, discard the new interaction (?) - allows the player to run away on retaliate
+
 ## Processing Interactions
 
-Kf the player can interact at the current distance, they will. The walking queue does not need to finish.
+If the player can interact at the current distance, they will. The walking queue does not need to finish.
 
 The cycle order is player/npc, movement, loc/obj.
 
