@@ -56,7 +56,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |34|barbarian_course_progress|no||Barbarian Outpost agility course.|
 |35|wilderness_course_progress|no||Wilderness agility course.|
 |36|damagetype|no||Used for combat.|
-|37|damagestyle||Used for combat.|
+|37|damagestyle|no||Used for combat.|
 |38|lastcombat|no||Used for the combat logout timer.|
 |39|magic_utility_delay|no||Used for magic utility spells.|
 |40|eat_delay|no|
