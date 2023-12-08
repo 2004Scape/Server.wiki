@@ -78,14 +78,14 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |56|com_attacksound|no|
 |57|com_maxhit|no|
 |58|action_delay|no||Name comes from leaked "%npc_action_delay"|
-|59|attackrange|no||Used for combat.|
+|59|autocast_spell|no||Used for magic combat.|
 |60|sheepherder_progress|yes|
-|61|🟢|
+|61|autocast_delay|no||Used for magic combat.|
 |62|gobdip_progress|yes|
 |63|runemysteries_progress|yes|
 |64|exit_essence_mine_coord|no||Used for when teleporting to the rune essence mine.|
 |65|waterfall_progress|yes|
-|66|🟢|
+|66|spell|no||Used for magic combat.|
 |67|hetty_progress|yes|
 |68|biohazard_progress|yes|
 |69|🟢|
