@@ -15,13 +15,13 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 **If there is a specific piece of content that requires the use of a varp, freely use any of the ones **not** listed below. Let someone know so this document can stay updated** 👍 
 
 ---------------------------------
-**Number of Available Varps: 92**
+**Number of Available Varps: 91**
 
 |Varp|Name|Confirmed|Folder|Note|
 |-|-|-|-|-|
 |0|mcannon_progress|yes|src/scripts/mcannon/|Has to be in top-level mcannon folder to appear first|
-|1|varp_1|yes||No idea what it's used for though.|
-|2|varp_2|yes|src/scripts/mcannon/|Related to cannon ammo and if (%var2 = 4 & calc(map_world % 128)). Not confirmed name.|
+|1|varp_1|yes||No idea what it's used for though. Name not confirmed.|
+|2|varp_2|yes|src/scripts/mcannon/|Related to cannon ammo and if (%var2 = 4 & calc(map_world % 128)). Not confirmed name. Related to setting up your cannon stages. 4 cannon parts.|
 |3|mcannon_ammo|yes|src/scripts/mcannon/|
 |4|🟢|
 |5|grail_progress|yes||Not sure how this is organizationally laid out, maybe not named after prefix, maybe named inside an area folder, etc|
@@ -278,7 +278,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |256|thread_used|no||For crafting.|
 |257|🟢|
 |258|🟢|
-|259|🟢|
+|259|varp_259|yes||Used for multicannon world id and setup cycle varbits on osrs. Basevar 259. Name not confirmed.|
 |260|🟢|
 |261|temp_if1|yes||Thessalia makeover interface|
 |262|temp_if2|yes||Thessalia makeover interface|
