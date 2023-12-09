@@ -58,3 +58,5 @@ Obervations:
 - When you are trying to walk the same time an npc hits you, you should not retaliate and you should
 move to your destination.
 ![idk 86](https://github.com/2004scape/Server/assets/76214316/67cc9054-c8ed-49f3-8c8d-5e338e20f1e7)
+
+![idk 34](https://github.com/2004scape/Server/assets/76214316/98ce4548-6362-448d-a5a1-1fe8b476ec2b)
