@@ -199,6 +199,8 @@ Members skills: 4 out of 4
 
 ### Magic
 
+* Combat
+* Autocasting
 * Utility spells
 * Teleports
 
