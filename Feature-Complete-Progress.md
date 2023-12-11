@@ -138,6 +138,8 @@ Remaining:
 Free to Play skills: 15 out of 15  
 Members skills: 4 out of 4
 
+Random events: 0 implemented
+
 ### Agility
 
 * Barbarian Course
