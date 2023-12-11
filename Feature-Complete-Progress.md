@@ -75,14 +75,14 @@ Complete:
 * Romeo & Juliet
 * Rune Mysteries Quest
 * Sheep Shearer
+* Shield of Arrav
 * Vampyre Slayer
 * Witch's Potion
 
 Remaining:
 * Dragon Slayer
-* Shield of Arrav
 
-**89% complete: 16 out of 18**
+**94% complete: 76 out of 18**
 
 ### Members Quests
 
