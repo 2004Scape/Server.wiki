@@ -6,7 +6,7 @@ Content is written to our best understanding of mechanics and we aim to implemen
 
 ## Areas
 
-Need to go through all of these and check for missing interactions + npc/obj spawns, and add map_members checks to all content to disable features on free worlds.
+Need to go through all of these and check for missing interactions + npc/obj spawns, and add map_members checks to all content to disable features on free worlds. As part of the area refinement the NPCs inside should also be given their appropriate hunt modes, so they can be aggressive towards players
 
 * Lumbridge
 * Draynor Village
