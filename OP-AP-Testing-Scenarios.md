@@ -60,3 +60,10 @@ move to your destination.
 ![idk 86](https://github.com/2004scape/Server/assets/76214316/67cc9054-c8ed-49f3-8c8d-5e338e20f1e7)
 
 ![idk 34](https://github.com/2004scape/Server/assets/76214316/98ce4548-6362-448d-a5a1-1fe8b476ec2b)
+
+- The area around the drawers is blocked.
+225:
+![image](https://github.com/2004scape/Server/assets/76214316/5ccf984e-2487-42d3-a855-2e22198d6caa)
+osrs:
+![image](https://github.com/2004scape/Server/assets/76214316/fb66b964-6030-4403-9ff6-398bc58b39cd)
+![idk 90](https://github.com/2004scape/Server/assets/76214316/b6ac1448-a43d-4c2c-913f-2d5e73804791)
