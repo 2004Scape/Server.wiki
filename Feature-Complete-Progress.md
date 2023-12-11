@@ -243,7 +243,6 @@ Members skills: 4 out of 4
 ### Woodcutting
 
 * Cutting `Normal, Burnt, Achey, Oak, Willow, Maple, Yew, Magic` trees
-* Axe Level Requirements
 
 ## Systems
 
