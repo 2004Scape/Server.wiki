@@ -82,7 +82,7 @@ Complete:
 Remaining:
 * Dragon Slayer
 
-**94% complete: 76 out of 18**
+**94% complete: 17 out of 18**
 
 ### Members Quests
 
