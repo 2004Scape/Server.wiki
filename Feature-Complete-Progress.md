@@ -6,8 +6,8 @@ Content is written to our best understanding of mechanics and we aim to implemen
 
 ## Areas
 
-To Be Organized (not completed) [(skip to next complete section)](#Drop-Tables). Need to cover npc/obj spawns, properties, and content
-* Tutorial Island
+Need to go through all of these and check for missing interactions + npc/obj spawns.
+
 * Lumbridge
 * Draynor Village
 * Al-Kharid
@@ -33,16 +33,22 @@ To Be Organized (not completed) [(skip to next complete section)](#Drop-Tables).
 * Tree Gnome Village
 * Yanille
 * Gu'Tanoth
+* Tutorial Island
 
 ## Drop Tables
+
+Working through some f2p tables;
 
 * Chicken
 * Cow
 * Duck
+* Man
+* Rat
+* Goblin
 
 ## Minigames
 
-Complete:
+Completed:
 * Treasure Trails
 
 Remaining:
@@ -129,8 +135,7 @@ Remaining:
 
 ## Skills
 
-Free to Play skills: 13 out of 15. Ranged and Magic need more combat work and projectiles.
-
+Free to Play skills: 15 out of 15  
 Members skills: 4 out of 4
 
 ### Agility
@@ -142,9 +147,9 @@ Members skills: 4 out of 4
 
 ### Combat
 
-* melee: work-in-progress
-* ranged: work-in-progress
-* magic: not started
+* melee: implemented
+* ranged: implemented - damage calculation TODO
+* magic: implemented
 
 ### Cooking
 
@@ -246,5 +251,4 @@ Remaining:
 * Login Server (sharing saves across worlds)
 * Friend Server (PMing on same world / across worlds)
 * Hiscores
-* Protected player access
-* A few zone update details: projectiles, receiver-based obj drops, fixing bugs
+* A few zone update details: receiver-based obj drops, fixing bugs
