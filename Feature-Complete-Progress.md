@@ -4,6 +4,44 @@ After combat skills and the last f2p quests we'll be moving into a beta phase to
 
 Content is written to our best understanding of mechanics and we aim to implement all possible types of bugs as features. This means tick manipulation is possible, but does not mean we encourage it.
 
+```
+TODO
+
+Engine
+- Zone loc bug
+- Zone obj receivers
+- Player interaction refactor: rare goblin ap bug, east fm easter egg mechanic
+- Friend server
+- Remove inv shop items over time
+- Obj respawn bug
+- Hunt afk timer (deaggro)
+- Hunt rate limit
+- Hunt loc/obj/npc support
+- NPC mode refactor
+- Differentiate modal vs overlay for protection
+- Run energy
+
+Client
+* Multiple sound effects can play at once currently
+- Touch controls/input
+
+Content for F2P-complete
+- Multicombat
+- Defining and setting hunt modes on NPCs
+- NPCs ranged/magic combat
+- Player ranged combat calculations
+- Tutorial island (WIP)
+- Dragon slayer (WIP)
+- map_members checks
+- Triple checking rates and drop tables, misc interactions, current quests code
+- Random events
+
+Content for P2P-complete
+- Duel arena, minigames etc
+- Quests
+- Drop tables misc interactions etc same type of effort as F2P
+```
+
 ## Areas
 
 Need to go through all of these and check for missing interactions + npc/obj spawns, and add map_members checks to all content to disable features on free worlds. As part of the area refinement the NPCs inside should also be given their appropriate hunt modes, so they can be aggressive towards players
