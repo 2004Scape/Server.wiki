@@ -20,6 +20,7 @@ Engine
 - NPC mode refactor
 - Differentiate modal vs overlay for protection
 - Run energy
+- Player following (content or engine?)
 
 Client
 * Multiple sound effects can play at once currently
