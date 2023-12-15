@@ -36,3 +36,4 @@
 
 - When the Axe head flys off you have this category:
 ![image](https://github.com/2004scape/Server/assets/76214316/c391b472-ee23-47dc-923a-d95c886534a0)
+![image](https://github.com/2004scape/Server/assets/76214316/af7c4d5e-b342-4563-acad-dcdf6fd04212)
