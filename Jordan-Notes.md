@@ -33,3 +33,6 @@
 ![image](https://github.com/2004scape/Server/assets/76214316/28000243-e6e5-4176-82ae-e749209171be)
 - Accepting Genie lamp with a full inventory.
 ![image](https://github.com/2004scape/Server/assets/76214316/6e7c2b47-984d-4e9a-8555-31ab1173dcae)
+
+- When the Axe head flys off you have this category:
+![image](https://github.com/2004scape/Server/assets/76214316/c391b472-ee23-47dc-923a-d95c886534a0)
