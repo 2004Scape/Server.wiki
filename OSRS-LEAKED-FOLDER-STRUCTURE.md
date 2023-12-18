@@ -6,7 +6,7 @@
   * /areas
     * /kebos
       * /brimstone
-        * brimstone.obj
+        * `brimstone.obj`
     * /hellhound_lair
     * /monastery
     * /Morytania
@@ -19,8 +19,8 @@
   * /doors
   * /drop tables
   * /floors
-    * overlay.flo
-    * underlay.flu
+    * `overlay.flo`
+    * `underlay.flu`
   * /follower_cat
   * /general_follower
   * /general_use
@@ -93,15 +93,15 @@
   * /skill_slayer
     * /gargoyle_boss
       * /config
-        * garg_boss.constant
-        * garg_boss.controller
-        * garg_boss.npc
-        * garg_boss.obj
-        * garg_boss.varbit
-        * garg_boss.varp
-        * garg_boss.vars
-        * grotesque_guardians.seq
-        * slayer_tower_roof.loc
+        * `garg_boss.constant`
+        * `garg_boss.controller`
+        * `garg_boss.npc`
+        * `garg_boss.obj`
+        * `garg_boss.varbit`
+        * `garg_boss.varp`
+        * `garg_boss.vars`
+        * `grotesque_guardians.seq`
+        * `slayer_tower_roof.loc`
       * /script
     * /location scripts
     * /monster scripts
@@ -109,9 +109,9 @@
     * /rewards
     * /superior_slayer_encounters
     * /Zygomites
-    * kill_log.if3
-    * slayer.area
-    * slayer.constant
+    * `kill_log.if3`
+    * `slayer.area`
+    * `slayer.constant`
   * /skill_smithing
   * /skill_thieving
   * /skill_woodcutting
@@ -119,10 +119,10 @@
   * /transportation
   * /tutorial
   * /warning_system
-  * allowlogin.rs2
-  * calcgp.rs2
-  * drop.rs2
+  * `allowlogin.rs2`
+  * `calcgp.rs2`
+  * `drop.rs2`
 * /sounds
 * /sprites
 * /webscripts
-* rs2_v4.engine
+* `rs2_v4.engine`
