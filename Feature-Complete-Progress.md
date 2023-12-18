@@ -136,6 +136,7 @@ Complete:
 * Fishing Contest
 * Lost City
 * Monk's Friend
+* Plague City
 * Scorpion Catcher
 * Tribal Totem
 * Alfred Grimhand's Barcrawl (unlisted miniquest)
@@ -158,7 +159,6 @@ Remaining:
 * Merlin's Crystal
 * Murder Mystery
 * Observatory Quest
-* Plague City
 * Sea Slug Quest
 * Sheep Herder
 * Shilo Village
@@ -170,7 +170,7 @@ Remaining:
 * Waterfall Quest
 * Witches House
 
-**20% complete: 7 out of 35**
+**23% complete: 8 out of 35**
 
 ## Skills
 
