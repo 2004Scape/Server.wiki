@@ -1,0 +1,128 @@
+* /binary
+* /interfaces
+* /maps
+* /models
+* /scripts
+  * /areas
+    * /kebos
+      * /brimstone
+        * brimstone.obj
+    * /hellhound_lair
+    * /monastery
+    * /Morytania
+    * /morytania_vampires
+    * /Werewolf_Village
+    * /zeah
+  * /bonds
+  * /clanchat (possibly moved or removed)
+  * /deadman
+  * /doors
+  * /drop tables
+  * /floors
+    * overlay.flo
+    * underlay.flu
+  * /follower_cat
+  * /general_follower
+  * /general_use
+  * /grand_exchange
+  * /holiday_events
+  * /interface_banks
+  * /interface_boat
+  * /interface_chat
+  * /interface_chatsystem
+  * /interface_map
+  * /interface_options
+  * /interface_polls
+  * /interface_quest_journal
+  * /interface_reportabuse
+  * /interface_reusable_components
+  * /interface_shops
+  * /interface_skill_advance_guide_v2
+  * /interface_skills
+  * /interface_toplevel
+  * /interface_trade
+  * /interface_wear
+  * /interface_welcomescreen
+  * /interface_worldmap
+  * /interface_worldswitcher
+  * /ladders+stairs
+  * /levelrequire
+  * /macro events
+  * /minigames
+    * /game_nzone
+    * /game_osman-sorceress
+    * /game_partyroom
+    * /game_pest
+    * /game_pest
+    * /game_pyramid_plunder
+    * /game_tears_of_guthix
+    * /game_temple_trek
+    * /game_trail
+    * /game_trawler
+    * /grouping
+    * /livestreams
+    * /game_clanwars
+  * /music
+  * /npc
+  * /objects
+  * /player
+  * /quests
+    * /quest_upass
+      * /upass_traps
+  * /scenary
+  * /skill_agility
+  * /skill_brutal
+  * /skill_combat
+  * /skill_construction
+  * /skill_cooking
+  * /skill_crafting
+  * /skill_farming
+  * /skill_firemaking
+  * /skill_fishing
+  * /skill_fletching
+  * /skill_general
+  * /skill_herblore
+  * /skill_hunting
+  * /skill_magic
+    * /Lunar Spells
+    * /spell list
+    * /Zaros Spells
+  * /skill_mining
+  * /skill_prayer
+  * /skill_runecraft
+  * /skill_slayer
+    * /gargoyle_boss
+      * /config
+        * garg_boss.constant
+        * garg_boss.controller
+        * garg_boss.npc
+        * garg_boss.obj
+        * garg_boss.varbit
+        * garg_boss.varp
+        * garg_boss.vars
+        * grotesque_guardians.seq
+        * slayer_tower_roof.loc
+      * /script
+    * /location scripts
+    * /monster scripts
+    * /npcs
+    * /rewards
+    * /superior_slayer_encounters
+    * /Zygomites
+    * kill_log.if3
+    * slayer.area
+    * slayer.constant
+  * /skill_smithing
+  * /skill_thieving
+  * /skill_woodcutting
+  * /test_connor
+  * /transportation
+  * /tutorial
+  * /warning_system
+  * allowlogin.rs2
+  * calcgp.rs2
+  * drop.rs2
+* /sounds
+* /sprites
+* /webscripts
+* rs2_v4.engine
