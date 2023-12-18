@@ -29,7 +29,7 @@
   * /interface_banks
   * /interface_boat
   * /interface_chat
-  * /interface_chatsystem
+  * /interface_chatsystem (probably last known as `/clanchat`)
   * /interface_map
   * /interface_options
   * /interface_polls
