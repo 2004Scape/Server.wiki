@@ -32,7 +32,6 @@ Content for F2P-complete
 - NPCs ranged/magic combat
 - Player ranged combat calculations
 - Tutorial island (WIP)
-- Dragon slayer (WIP)
 - map_members checks
 - Triple checking rates and drop tables, misc interactions, current quests code
 - Random events
@@ -110,6 +109,7 @@ Complete:
 * Cook's Assistant
 * Demon Slayer
 * Doric's Quest
+* Dragon Slayer
 * Ernest the Chicken
 * Goblin Diplomacy
 * The Knight's Sword
@@ -125,9 +125,9 @@ Complete:
 * Witch's Potion
 
 Remaining:
-* Dragon Slayer
+None
 
-**94% complete: 17 out of 18**
+**100% complete: 18 out of 18**
 
 ### Members Quests
 
