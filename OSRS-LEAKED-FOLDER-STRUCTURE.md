@@ -57,6 +57,8 @@
     * /game_pyramid_plunder
     * /game_tears_of_guthix
     * /game_temple_trek
+    * /game_tob
+       */_core
     * /game_trail
     * /game_trawler
     * /grouping
