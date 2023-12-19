@@ -140,6 +140,7 @@ Complete:
 * Scorpion Catcher
 * Tribal Totem
 * Alfred Grimhand's Barcrawl (unlisted miniquest)
+* Sea Slug Quest
 
 Remaining:
 * Big Chompy Bird Hunting
@@ -159,7 +160,6 @@ Remaining:
 * Merlin's Crystal
 * Murder Mystery
 * Observatory Quest
-* Sea Slug Quest
 * Sheep Herder
 * Shilo Village
 * Temple of Ikov
@@ -170,7 +170,7 @@ Remaining:
 * Waterfall Quest
 * Witches House
 
-**23% complete: 8 out of 35**
+**26% complete: 9 out of 35**
 
 ## Skills
 
