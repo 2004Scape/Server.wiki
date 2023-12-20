@@ -67,3 +67,5 @@ move to your destination.
 osrs:
 ![image](https://github.com/2004scape/Server/assets/76214316/fb66b964-6030-4403-9ff6-398bc58b39cd)
 ![idk 90](https://github.com/2004scape/Server/assets/76214316/b6ac1448-a43d-4c2c-913f-2d5e73804791)
+![idk 100](https://github.com/2004scape/Server/assets/76214316/33beece3-5a70-465a-8bcd-2362c1bb1742)
+![idk 101](https://github.com/2004scape/Server/assets/76214316/7b906557-7ea1-46cd-b887-835c88d25d79)
