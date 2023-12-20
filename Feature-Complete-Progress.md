@@ -28,8 +28,7 @@ Client
 Content for F2P-complete
 - Multicombat
 - Defining and setting hunt modes on NPCs
-- NPCs ranged/magic combat
-- Player ranged combat calculations
+- NPCs ranged combat
 - Tutorial island (WIP)
 - map_members checks
 - Triple checking rates and drop tables, misc interactions, current quests code
