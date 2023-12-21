@@ -164,11 +164,11 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |142|gnome_restaurant_progress|no||For gnome cooking.|
 |143|gnomeball|yes|
 |144|romeojuliet_progress|yes|
-|145|vm_kudos_get_quest_status1|yes||No clue what it's used for though.|
-|146|vm_kudos_get_quest_status2|yes||No clue what it's used for though.|
+|145|blackarmgang_progress|yes||Also has relation to vm_kudos_get_quest_status1 on osrs. Used for Shield of Arrav.|
+|146|phoenixgang_progress|yes||Also has relation to vm_kudos_get_quest_status2 on osrs. Used for Shield of Arrav.|
 |147|zanaris_progress|yes|
 |148|crest_progress|yes|
-|149|🟢|
+|149|open_book|no|
 |150|grandtree_progress|yes|
 |151|🟢|
 |152|🟢|
@@ -196,17 +196,17 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |174|temp_run|yes|
 |175|junglepotion_progress|yes|
 |176|dragon_progress|yes|
-|177|🟢|
+|177|dragon_planks|no||Used for Dragon Slayer quest.|
 |178|vampire_progress|yes|
 |179|sheep_progress|yes|
 |180|fluffs_progress|yes|
 |181|🟢|
 |182|🟢|
-|183|🟢|
-|184|🟢|
-|185|🟢|
-|186|🟢|
-|187|🟢|
+|183|dragon_ned_hired|no||Used for Dragon Slayer quest.|
+|184|dragon_oracle|no||Used for Dragon Slayer quest.|
+|185|dragon_wall|no||Used for Dragon Slayer quest.|
+|186|dragon_shield|no||Used for Dragon Slayer quest.|
+|187|dragon_goblin|no||Used for Dragon Slayer quest.|
 |188|hero_progress|yes|
 |189|🟢|
 |190|🟢|
@@ -278,7 +278,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |256|thread_used|no||For crafting.|
 |257|tradepartner|no||Used for player trading.|
 |258|tradestatus|no||Used for player trading.|
-|259|mcannon_world|yes||Used for multicannon world id and setup cycle varbits on osrs. Basevar 259. Name not confirmed.|
+|259|mcannon_world|kinda||Used for multicannon world id and setup cycle varbits on osrs. Basevar 259. Name not confirmed.|
 |260|🟢|
 |261|temp_if1|yes||Thessalia makeover interface|
 |262|temp_if2|yes||Thessalia makeover interface|
@@ -296,7 +296,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |274|🟢|
 |275|🟢|
 |276|🟢|
-|277|🟢|
+|277|antifire|kinda|
 |278|🟢|
 |279|🟢|
 |280|🟢|
