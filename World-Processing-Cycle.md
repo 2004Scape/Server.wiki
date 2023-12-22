@@ -24,7 +24,7 @@ note: if using clientside pathfinding, the server still has to validate the inpu
 ## NPC processing
 
 - if not busy:
-  - resume suspended script if it was delayed
+  - resume suspended script
   - stat regen
   - timer
   - queue
@@ -43,7 +43,7 @@ note: controllers do not exist in these early years. Included for completeness.
 
 ## Player processing
 
-- resume suspended script
+- resume suspended script if it was delayed
 - primary queue: normal, strong (late 2004+), soft (osrs?)
   - if strong is in the queue at all, close interface
   - running strong closes interface
