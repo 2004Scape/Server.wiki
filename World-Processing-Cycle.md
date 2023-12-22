@@ -15,6 +15,7 @@ Some unknowns...
 ## Client input
 
 - read packets
+  - may resume suspended script (pausebutton, countdialog)
 - calculate pathfinding request (if not using clientside pathfinding)
 
 note: pathfinding calculates *once* at the end to save processing time! do not do it for every move packet  
@@ -23,7 +24,7 @@ note: if using clientside pathfinding, the server still has to validate the inpu
 ## NPC processing
 
 - if not busy:
-  - resume suspended script
+  - resume suspended script if it was delayed
   - stat regen
   - timer
   - queue
