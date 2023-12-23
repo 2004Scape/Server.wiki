@@ -55,10 +55,13 @@
     * /game_pest
     * /game_pest
     * /game_pyramid_plunder
+    * /game_soul_wars
+      * /script
+      * /tutorial
     * /game_tears_of_guthix
     * /game_temple_trek
     * /game_tob
-       */_core
+      * /_core
     * /game_trail
     * /game_trawler
     * /grouping
