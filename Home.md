@@ -21,6 +21,7 @@
 ### [Organizing from Scratch](https://github.com/2004scape/Server/wiki/Organizing-from-Scratch)
 ### [Varn ID Tracking](https://github.com/2004scape/Server/wiki/Varn-ID-Tracking)
 ### [Varp ID Tracking](https://github.com/2004scape/Server/wiki/Varp-ID-Tracking)
+### [Item Spawns](https://github.com/2004scape/Server/wiki/Item-Spawns)
 
 ## Breakdowns
 
