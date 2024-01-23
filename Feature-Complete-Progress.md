@@ -33,6 +33,7 @@ Content for F2P-complete
 - map_members checks
 - Triple checking rates and drop tables, misc interactions, current quests code
 - Random events
+- Npc retreating
 
 Content for P2P-complete
 - Duel arena, minigames etc
