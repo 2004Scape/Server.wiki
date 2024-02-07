@@ -12,13 +12,10 @@ Engine
 - Zone obj receivers
 - Player interaction refactor: rare goblin ap bug, east fm easter egg mechanic
 - Friend server
-- Remove inv shop items over time
-- Obj respawn bug
 - Hunt afk timer (deaggro)
 - Hunt rate limit
 - Hunt loc/obj/npc support
 - NPC mode refactor
-- Differentiate modal vs overlay for protection
 - Player following (content or engine?)
 
 Client
