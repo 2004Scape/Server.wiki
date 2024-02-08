@@ -15,7 +15,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 **If there is a specific piece of content that requires the use of a varp, freely use any of the ones **not** listed below. Let someone know so this document can stay updated** 👍 
 
 ---------------------------------
-**Number of Available Varps: 66**
+**Number of Available Varps: 56**
 
 |Varp|Name|Confirmed|Folder|Note|
 |-|-|-|-|-|
@@ -28,14 +28,14 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |6|🟢|
 |7|🟢|
 |8|🟢|
-|9|🟢|
+|9|beehive_free|no||Merlins crystal|
 |10|cog_progress|yes|
 |11|fishingcompo_progress|yes|
 |12|hemenster_comp_stage|no||Used for Fishing contest.|
 |13|hemenster_pipe_stashed|no||Used for Fishing contest.|
 |14|arthur_progress|yes|
-|15|🟢|
-|16|🟢|
+|15|excalibur_components_progress|no||Merlins crystal|
+|16|arhein_crate_coord|no||Merlins crystal|
 |17|arena_progress|yes|
 |18|music_mode|yes|src/scripts/music/|
 |19|music_mapsquare|no|
@@ -60,8 +60,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |38|lastcombat|no||Used for the combat logout timer.|
 |39|magic_utility_delay|no||Used for magic utility spells.|
 |40|eat_delay|no|
-|41|eat_delay2|no|
-|42|drink_delay|no|
+|41|🟢|
+|42|🟢|
 |43|attackstyle|yes|
 |44|com_stabattack|no|
 |45|com_stabdef|no|
@@ -97,7 +97,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |75|boat_takeoff|yes|
 |76|scorpcatcher_progress|yes|
 |77|barcrawl_progress|yes||Only has 3 stages.|
-|78|🟢|
+|78|spell|no|||
 |79|xplamp|yes|
 |80|druid_progress|yes|
 |81|🟢|
@@ -151,13 +151,13 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |129|shop_haggle|no|
 |130|blackknight_progress|yes|
 |131|itexam_progress|yes|
-|132|🟢|
-|133|🟢|
-|134|🟢|
-|135|🟢|
-|136|🟢|
-|137|🟢|
-|138|🟢|
+|132|last_stolen_from_stall_baker|no||Thieving|
+|133|last_stolen_from_stall_tea|no||Thieving|
+|134|last_stolen_from_stall_silk|no||Thieving|
+|135|last_stolen_from_stall_fur|no||Thieving|
+|136|last_stolen_from_stall_silver|no||Thieving|
+|137|last_stolen_from_stall_spice|no||Thieving|
+|138|last_stolen_from_stall_gem|no||Thieving|
 |139|legends_progress|yes|
 |140|book_page|no||For gnome cooking.|
 |141|gnome_bar_progress|no||For gnome cooking.|
@@ -173,7 +173,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |151|🟢|
 |152|🟢|
 |153|glider_takeoff|yes|
-|154|🟢|
+|154|shantay_jail_progress|no||Shantay pass|
 |155|🟢|
 |156|target1|yes||Ranging minigame interface|
 |157|target2|yes||Ranging minigame interface|
@@ -280,9 +280,9 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |258|tradestatus|no||Used for player trading.|
 |259|mcannon_world|kinda||Used for multicannon world id and setup cycle varbits on osrs. Basevar 259. Name not confirmed.|
 |260|🟢|
-|261|temp_if1|yes||Thessalia makeover interface|
-|262|temp_if2|yes||Thessalia makeover interface|
-|263|temp_if3|yes||Thessalia makeover interface|
+|261|option1|yes||Thessalia makeover interface|
+|262|option2|yes||Thessalia makeover interface|
+|263|option3|yes||Thessalia makeover interface|
 |264|varp_264|yes||Related to god books/statue/mage arena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
 |265|varp_265|yes||Related to god books/statue/mage arena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
 |266|varp_266|yes||Related to god books/statue/mage arena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
