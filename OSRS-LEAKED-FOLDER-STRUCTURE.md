@@ -13,6 +13,9 @@
     * /morytania_vampires
     * /Werewolf_Village
     * /zeah
+      * /arceuus
+        * /script
+          * `arceuus_characters.rs2`
   * /bonds
   * /clanchat (possibly moved or removed)
   * /deadman
