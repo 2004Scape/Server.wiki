@@ -58,7 +58,7 @@ After 80 ticks, he will teleport the player to a random location: [Video](https:
 
 When the Mysterious Old Man is lost, he says "I lose more friends that way." *Cry emote*: [Video](https://youtu.be/HwGAzcmvF9k?list=PLn23LiLYLb1Y3P9S9qZbijcJihiD416jT)
 
-## Fansite Guides of random events
+# Fansite Guides of random events
 - https://web.archive.org/web/20040713074721/http://runehq.com/viewguidedb.php?id=00206
 - https://web.archive.org/web/20040606142810/http://www.tip.it/runescape/index.php?page=rs2randon.htm
 - https://web.archive.org/web/20041118174023/http://megars.illusionfxnet.com/modules.php?name=guide&pa=showpage&pid=18
