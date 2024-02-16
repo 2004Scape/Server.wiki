@@ -1,4 +1,3 @@
-# Breakdown of Random Events: Unknowns and Confirmations
 There are 18 different random events for this revision. The next random events to be added to the game would be on Aug 2, 2004: The strange box, maze, and mime random events. Based on forum posts such as [this](https://web.archive.org/web/20041026163949/http://www.runescapecommunity.com:80/index.php?showtopic=104849), it seems like random events spawn every 30 minutes to 1 hour. A **normal timer** is set every 5 minutes to check if the player is eligible for a random event. Additionally, random events can spawn from various actions through out the game:
 - alching. [Confirmed](https://youtu.be/2nqpZoHUjSc?list=PLn23LiLYLb1Y3P9S9qZbijcJihiD416jT)
 - teleporting. [Confirmed (probably every spell)](https://youtu.be/ZtnrEwb0n48?list=PLn23LiLYLb1Y3P9S9qZbijcJihiD416jT&t=51)
@@ -12,6 +11,7 @@ There are 18 different random events for this revision. The next random events t
 
 Random events are currently implemented to trigger during these actions. Notice, in the links above, how they all spawn on the very first tick of interacting with it, with the exception of alching. This is consistent with early osrs mechanics, and pretty much every random event video ever has them spawning on the first interaction. For every non-p_delay (can freely move during it) spell, I've made it so they don't interrupt your action (just like alching).
 
+# General Random Events
 For this revision, we have 5 general random events. These random events are the Drunken Dwarf, Genie, Mysterious Old Man, Swarm, and Strange Plant (members only). General random events pretty much always have a chance to spawn. They can spawn from the random event timer, and from actions. The Drunken Dwarf, Genie, and Mysterious Old Man all have messages above their head signifying their patience. In osrs these messages are random, but for us they're in the same order every time. The timings depend on the random event.
 
 ## Random Event Failure Teleports
@@ -22,9 +22,8 @@ Confirmed failure teleports:
 ![image](https://github.com/2004scape/Server/assets/61213166/afaa2463-48e5-4198-8eab-2db225a5f7cc)
 ![image](https://github.com/2004scape/Server/assets/61213166/084314c1-8f16-4ed9-995b-a6956ed45e69)
 
-
 ## Drunken Dwarf
-A general random event. When the Drunken Dwarf spawns, there is no smoke puff effect like in osrs: [Here](https://youtu.be/R9eKmC7oLy0?t=122). Neither does he say goodbye after he's talked to. When he's talked to he gives the same reward as osrs, kebab and beer.
+When the Drunken Dwarf spawns, there is no smoke puff effect like in osrs: [Here](https://youtu.be/R9eKmC7oLy0?t=122). Neither does he say goodbye after he's talked to. When he's talked to he gives the same reward as osrs, kebab and beer.
 
 The dwarf's patience lasts for 60 ticks, every 10 ticks he says something to you: [Video](https://youtu.be/Ww-PkAr4vt4?list=PLn23LiLYLb1Y3P9S9qZbijcJihiD416jT&t=96)
 - "Aww comeon, talk to ikle me (displayname)!" *Emotes*
