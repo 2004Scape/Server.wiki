@@ -375,3 +375,5 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |300|sa_energy|yes||From a picture leak on RuneStar.|
 |512|farming_cactus_varbit (bit)|yes||From a picture leak on RuneStar.|
 |561|jmod_attackable (bit)|yes||From a picture leak on RuneStar.|
+|?|wom_bankjob|yes||From a secret leak.|
+|?|wom_task|yes||From a secret leak.|
