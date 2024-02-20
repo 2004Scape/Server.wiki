@@ -80,7 +80,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |58|action_delay|no||Name comes from leaked "%npc_action_delay"|
 |59|autocast_spell|no||Used for magic combat.|
 |60|sheepherder_progress|yes|
-|61|autocast_delay|no||Used for magic combat.|
+|61|🟢|
 |62|gobdip_progress|yes|
 |63|runemysteries_progress|yes|
 |64|exit_essence_mine_coord|no||Used for when teleporting to the rune essence mine.|
@@ -97,10 +97,10 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |75|boat_takeoff|yes|
 |76|scorpcatcher_progress|yes|
 |77|barcrawl_progress|yes||Only has 3 stages.|
-|78|spell|no|||
+|78|🟢|
 |79|xplamp|yes|
 |80|druid_progress|yes|
-|81|🟢|
+|81|macro_event|no||Used for random events.|
 |82|prayer_guild|no||Prayer guild joined.|
 |83|prayer_thickskin|yes||Name is not confirmed.|
 |84|prayer_strengthburst|yes||Name is not confirmed.|
@@ -124,7 +124,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |102|poison|yes||Related to poison debuff timer. Leaked name.|
 |103|stunned|no|
 |104|multiway|no|
-|105|🟢|
+|105|chest_macro_gas_coord|no||Used for mining random event.|
 |106|newcomers_pos|yes|
 |107|priest_progress|yes|
 |108|attackstyle_magic|yes|
@@ -297,7 +297,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |275|🟢|
 |276|🟢|
 |277|antifire|kinda|
-|278|🟢|
+|278|antipoison|no|
 |279|🟢|
 |280|🟢|
 
