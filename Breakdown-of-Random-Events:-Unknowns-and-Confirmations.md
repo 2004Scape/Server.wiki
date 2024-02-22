@@ -37,7 +37,7 @@ After the 60 ticks are up, he starts throwing little rocks at you: [Video](https
 When the dwarf can't find the player he says "Aww me is all alone." and gets deleted: [Video](https://youtu.be/PhAjUCWSoOI?list=PLn23LiLYLb1bQ7Hwp77KoNBjKvpZQTfJT&t=79).
 
 ## Genie
-A general random event. When a genie spawns, he does have a smoke puff unlike the dwarf random. When you talk to him, he gives you a genie lamp (same as osrs), waves, and smoke puffs away: [Video](https://youtu.be/EN4c2hV65Qk?list=PLn23LiLYLb1Y3P9S9qZbijcJihiD416jT).
+When a genie spawns, he does have a smoke puff unlike the dwarf random. When you talk to him, he gives you a genie lamp (same as osrs), waves, and smoke puffs away: [Video](https://youtu.be/EN4c2hV65Qk?list=PLn23LiLYLb1Y3P9S9qZbijcJihiD416jT).
 
 Genie's patience lasts for 80 ticks, every 20 ticks he says something to you: [Video 1](https://youtu.be/g5k3XuXxyYQ?list=PLn23LiLYLb1Y3P9S9qZbijcJihiD416jT), [Video 2](https://youtu.be/TCQl_9PALag?list=PLn23LiLYLb1Y3P9S9qZbijcJihiD416jT&t=395).
 - "Ehem... master (displayname)?" *Wave emote*
@@ -47,7 +47,7 @@ Genie's patience lasts for 80 ticks, every 20 ticks he says something to you: [V
 After 80 ticks, he can teleport you to a random location, or scatter your whole inventory on the ground. Plenty of the fansite random event guides linked at the bottom mention he can teleport or scatter your inventory. "If you ignore him he will scatter your items on the ground or teleport you.": [Link](https://web.archive.org/web/20040713074721/http://runehq.com/viewguidedb.php?id=00206). Genie teleporting the player: [Video](https://youtu.be/MS7ADB-hh18?t=6).
 
 ## Mysterious Old Man
-A general random event. When the Mysterious Old Man spawns, like the genie, he does have a smoke puff but also bows to the player: [Video](https://youtu.be/HpmsgVshwxg?t=263). When you talk to him, he can either give you a kebab, spinach roll, 240 coins, or a casket. On F2P worlds he doesn't give you a casket, only the kebab, spinach roll, and 240 coins.
+When the Mysterious Old Man spawns, like the genie, he does have a smoke puff but also bows to the player: [Video](https://youtu.be/HpmsgVshwxg?t=263). When you talk to him, he can either give you a kebab, spinach roll, 240 coins, or a casket. On F2P worlds he doesn't give you a casket, only the kebab, spinach roll, and 240 coins.
 
 His patience is very similar to the Genie. He lasts for 80 ticks, saying something to you every 20 ticks:
 - "ehem... Hello (displayname)!" *Wave emote*
@@ -57,6 +57,12 @@ His patience is very similar to the Genie. He lasts for 80 ticks, saying somethi
 After 80 ticks, he will teleport the player to a random location: [Video](https://youtu.be/Ai89wqupYqA?t=45).
 
 When the Mysterious Old Man is lost, he says "I lose more friends that way." *Cry emote*: [Video](https://youtu.be/HwGAzcmvF9k?list=PLn23LiLYLb1Y3P9S9qZbijcJihiD416jT)
+
+## Swarm
+The swarm attacks the player the moment it spawns. It can hit up to 2, with an attack rate of 7 ticks: [Video](https://youtu.be/5NgTccJZh1o). The `maxrange` is approximated to be around 3: [Video](https://www.youtube.com/watch?v=ohRbhtCRL2c&list=PLn23LiLYLb1bhaCSJgRd1zQet3DFcY0yG&index=4). When you attack the swarm back, you always deal 0 damage. The only way to escape the swarm is to run outside it's `maxrange`.
+
+## Strange Plant (members)
+When a Strange plant spawns in, it takes approximately 44 ticks for it to fully grow into its interactable state. After these 44 ticks, the player has another 50 ticks to pick the fruit from it: [Video](https://youtu.be/94bDnUMTMXQ?t=394). If the player doesn't pick the fruit in time, the plant becomes hostile and attacks. The Strange plant can poison with a severity of 10, and reduces the players max hit to 3: [Video](https://youtu.be/mah2N7nznSk?list=PLn23LiLYLb1aLE-R7X4IV6D0Jl-m2el9i). Strange plant is still killable, in this [video](https://youtu.be/8GERe1S_4lM) he does 209 damage to it in about 9 minutes of footage, and receives nothing as a drop.
 
 # Fansite Guides of random events
 - https://web.archive.org/web/20040713074721/http://runehq.com/viewguidedb.php?id=00206
