@@ -8,7 +8,6 @@ Content is written to our best understanding of mechanics and we aim to implemen
 TODO
 
 Engine
-- Zone loc bug
 - Zone obj receivers
 - Player interaction refactor: rare goblin ap bug, east fm easter egg mechanic
 - Friend server
@@ -20,19 +19,17 @@ Engine
 
 Client
 - Multiple sound effects can play at once currently
-- Touch controls/input
+- Touch controls/input (iOS good, android WIP)
 
-Content for F2P-complete
-- Multicombat
+Content remaining for F2P-complete
 - Defining and setting hunt modes on NPCs
 - NPCs ranged combat
 - Tutorial island (WIP)
 - map_members checks
 - Triple checking rates and drop tables, misc interactions, current quests code
-- Random events
 - Npc retreating
 
-Content for P2P-complete
+Content remaining for P2P-complete
 - Duel arena, minigames etc
 - Quests
 - Drop tables misc interactions etc same type of effort as F2P
