@@ -18,7 +18,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 **Number of Available Varps: 55**
 
 |Varp|Name|Confirmed|RS3 Scope|Folder|Note|
-|-|-|-|-|-|
+|-|-|-|-|-|-|
 |0|mcannon_progress|yes|perm|src/scripts/mcannon/|Has to be in top-level mcannon folder to appear first|
 |1|mcannon_railings|yes|perm||Used for tracking the fixed railings. Name not confirmed.|
 |2|mcannon_clock|yes|perm|src/scripts/mcannon/|Related to cannon ammo and if (%var2 = 4 & calc(map_world % 128)). Not confirmed name. Related to setting up your cannon stages. 4 cannon parts.|
