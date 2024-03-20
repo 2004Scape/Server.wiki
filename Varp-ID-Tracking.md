@@ -17,214 +17,214 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 ---------------------------------
 **Number of Available Varps: 55**
 
-|Varp|Name|Confirmed|Folder|Note|
+|Varp|Name|Confirmed|RS3 Scope|Folder|Note|
 |-|-|-|-|-|
-|0|mcannon_progress|yes|src/scripts/mcannon/|Has to be in top-level mcannon folder to appear first|
-|1|mcannon_railings|yes||Used for tracking the fixed railings. Name not confirmed.|
-|2|mcannon_clock|yes|src/scripts/mcannon/|Related to cannon ammo and if (%var2 = 4 & calc(map_world % 128)). Not confirmed name. Related to setting up your cannon stages. 4 cannon parts.|
-|3|mcannon_ammo|yes|src/scripts/mcannon/|
-|4|mcannon_coord|no||Used for the multicannon.|
-|5|grail_progress|yes||Not sure how this is organizationally laid out, maybe not named after prefix, maybe named inside an area folder, etc|
-|6|🟢|
-|7|🟢|
-|8|🟢|
-|9|beehive_free|no||Merlins crystal|
-|10|cog_progress|yes|
-|11|fishingcompo_progress|yes|
-|12|hemenster_comp_stage|no||Used for Fishing contest.|
-|13|hemenster_pipe_stashed|no||Used for Fishing contest.|
-|14|arthur_progress|yes|
-|15|excalibur_components_progress|no||Merlins crystal|
-|16|arhein_crate_coord|no||Merlins crystal|
-|17|arena_progress|yes|
-|18|music_mode|yes|src/scripts/music/|
-|19|music_mapsquare|no|
-|20|music1|yes|src/scripts/music/|
-|21|music2|yes|src/scripts/music/|
-|22|music3|yes|src/scripts/music/|
-|23|music4|yes|src/scripts/music/|
-|24|music5|yes|src/scripts/music/|
-|25|music6|yes|src/scripts/music/|
-|26|ikov_progress|yes|
-|27|haunted_lever|no||For Ernest the Chicken quest.|
-|28|manor_fountain_poisoned|no||For Ernest the Chicken quest.|
-|29|cook_progress|yes|
-|30|drunkmonk_progress|yes|
-|31|doric_progress|yes|
-|32|haunted_progress|yes|
-|33|gnome_course_progress|no||Gnome agility course.|
-|34|barbarian_course_progress|no||Barbarian Outpost agility course.|
-|35|wilderness_course_progress|no||Wilderness agility course.|
-|36|damagetype|no||Used for combat.|
-|37|damagestyle|no||Used for combat.|
-|38|lastcombat|no||Used for the combat logout timer.|
-|39|magic_utility_delay|no||Used for magic utility spells.|
-|40|eat_delay|no|
-|41|🟢|
-|42|🟢|
-|43|attackstyle|yes|
-|44|com_stabattack|no|
-|45|com_stabdef|no|
-|46|com_slashattack|no|
-|47|com_slashdef|no||The name is leaked from runescript.|
-|48|com_crushattack|no|
-|49|com_crushdef|no|
-|50|com_magicattack|no||The name is leaked from runescript.|
-|51|com_magicdef|no|
-|52|com_rangeattack|no|
-|53|com_rangedef|no|
-|54|com_attackanim|no|
-|55|com_defendanim|no||The name is leaked from runescript.|
-|56|com_attacksound|no|
-|57|com_maxhit|no|
-|58|action_delay|no||Name comes from leaked "%npc_action_delay"|
-|59|autocast_spell|no||Used for magic combat.|
-|60|sheepherder_progress|yes|
-|61|🟢|
-|62|gobdip_progress|yes|
-|63|runemysteries_progress|yes|
-|64|exit_essence_mine_coord|no||Used for when teleporting to the rune essence mine.|
-|65|waterfall_progress|yes|
-|66|spell|no||Used for magic combat.|
-|67|hetty_progress|yes|
-|68|biohazard_progress|yes|
-|69|🟢|
-|70|plantation_employed|no|
-|71|hunt_progress|yes|
-|72|food_store_employed|no|
-|73|crate_bananas|no|
-|74|crate_rum|no|
-|75|boat_takeoff|yes|
-|76|scorpcatcher_progress|yes|
-|77|barcrawl_progress|yes||Only has 3 stages.|
-|78|🟢|
-|79|xplamp|yes|
-|80|druid_progress|yes|
-|81|macro_event|no||Used for random events.|
-|82|prayer_guild|no||Prayer guild joined.|
-|83|prayer_thickskin|yes||Name is not confirmed.|
-|84|prayer_strengthburst|yes||Name is not confirmed.|
-|85|prayer_clarity|yes||Name is not confirmed.|
-|86|prayer_rockskin|yes||Name is not confirmed.|
-|87|prayer_superhumanstrength|yes||Name is not confirmed.|
-|88|prayer_improvedreflexes|yes||Name is not confirmed.|
-|89|prayer_rapidrestore|yes||Name is not confirmed.|
-|90|prayer_rapidheal|yes||Name is not confirmed.|
-|91|prayer_protectitems|yes||Name is not confirmed.|
-|92|prayer_steelskin|yes||Name is not confirmed.|
-|93|prayer_ultimatestrength|yes||Name is not confirmed.|
-|94|prayer_incrediblereflexes|yes||Name is not confirmed.|
-|95|prayer_protectfrommagic|yes||Leaked.|
-|96|prayer_protectfrommissiles|yes||Name is not confirmed.|
-|97|prayer_protectfrommelee|yes||Leaked.|
-|98|prayer_drain_counter|no||Name leaked from a Jagex powerpoint presentation.|
-|99|prayer_drain_effect|no||Name leaked from a Jagex powerpoint presentation.|
-|100|prayer_drain_resistance|no||Name leaked from a Jagex powerpoint presentation.|
-|101|questpoints|yes|
-|102|poison|yes||Related to poison debuff timer. Leaked name.|
-|103|stunned|no|
-|104|multiway|no|
-|105|chest_macro_gas_coord|no||Used for mining random event.|
-|106|newcomers_pos|yes|
-|107|priest_progress|yes|
-|108|attackstyle_magic|yes|
-|109|trawler|yes||From a picture leak on RuneStar. Related to the Fishing Trawler. [Here](https://chisel.weirdgloop.org/varbs/display?varbit=923)|
-|110|trawler_catch|no||From a picture leak on RuneStar.|
-|111|tree_progress|yes|
+|0|mcannon_progress|yes|perm|src/scripts/mcannon/|Has to be in top-level mcannon folder to appear first|
+|1|mcannon_railings|yes|perm||Used for tracking the fixed railings. Name not confirmed.|
+|2|mcannon_clock|yes|perm|src/scripts/mcannon/|Related to cannon ammo and if (%var2 = 4 & calc(map_world % 128)). Not confirmed name. Related to setting up your cannon stages. 4 cannon parts.|
+|3|mcannon_ammo|yes|perm|src/scripts/mcannon/|
+|4|mcannon_coord|no|perm||Used for the multicannon.|
+|5|grail_progress|yes|perm||Not sure how this is organizationally laid out, maybe not named after prefix, maybe named inside an area folder, etc|
+|6|🟢||temp|
+|7|🟢||temp|
+|8|🟢||temp|
+|9|beehive_free|no|temp||Merlins crystal|
+|10|cog_progress|yes|perm|
+|11|fishingcompo_progress|yes|perm|
+|12|hemenster_comp_stage|no|perm||Used for Fishing contest.|
+|13|hemenster_pipe_stashed|no|perm||Used for Fishing contest.|
+|14|arthur_progress|yes|perm|
+|15|excalibur_components_progress|no|perm||Merlins crystal|
+|16|arhein_crate_coord|no|perm||Merlins crystal|
+|17|arena_progress|yes|perm|
+|18|music_mode|yes|perm|src/scripts/music/|
+|19|music_mapsquare|no|perm|
+|20|music1|yes|perm|src/scripts/music/|
+|21|music2|yes|perm|src/scripts/music/|
+|22|music3|yes|perm|src/scripts/music/|
+|23|music4|yes|perm|src/scripts/music/|
+|24|music5|yes|perm|src/scripts/music/|
+|25|music6|yes|perm|src/scripts/music/|
+|26|ikov_progress|yes|perm|
+|27|haunted_lever|no|perm||For Ernest the Chicken quest.|
+|28|manor_fountain_poisoned|no|perm||For Ernest the Chicken quest.|
+|29|cook_progress|yes|perm|
+|30|drunkmonk_progress|yes|temp|
+|31|doric_progress|yes||temp|
+|32|haunted_progress|yes|perm|
+|33|gnome_course_progress|no|perm||Gnome agility course.|
+|34|barbarian_course_progress|no|temp||Barbarian Outpost agility course.|
+|35|wilderness_course_progress|no|temp||Wilderness agility course.|
+|36|damagetype|no|temp||Used for combat.|
+|37|damagestyle|no|perm||Used for combat.|
+|38|lastcombat|no|perm||Used for the combat logout timer.|
+|39|magic_utility_delay|no|perm||Used for magic utility spells.|
+|40|eat_delay|no|perm|
+|41|🟢||perm|
+|42|🟢||perm|
+|43|attackstyle|yes|perm|
+|44|com_stabattack|no|perm|
+|45|com_stabdef|no|perm|
+|46|com_slashattack|no|perm|
+|47|com_slashdef|no|perm||The name is leaked from runescript.|
+|48|com_crushattack|no|perm|
+|49|com_crushdef|no|perm|
+|50|com_magicattack|no|perm||The name is leaked from runescript.|
+|51|com_magicdef|no|perm|
+|52|com_rangeattack|no|perm|
+|53|com_rangedef|no|perm|
+|54|com_attackanim|no|perm|
+|55|com_defendanim|no|perm||The name is leaked from runescript.|
+|56|com_attacksound|no|perm|
+|57|com_maxhit|no|perm|
+|58|action_delay|no|perm||Name comes from leaked "%npc_action_delay"|
+|59|autocast_spell|no|perm||Used for magic combat.|
+|60|sheepherder_progress|yes|perm|
+|61|🟢||perm|
+|62|gobdip_progress|yes|perm|
+|63|runemysteries_progress|yes|perm|
+|64|exit_essence_mine_coord|no|perm||Used for when teleporting to the rune essence mine.|
+|65|waterfall_progress|yes|perm|
+|66|spell|no|perm||Used for magic combat.|
+|67|hetty_progress|yes|perm|
+|68|biohazard_progress|yes|perm|
+|69|🟢||perm|
+|70|plantation_employed|no|perm|
+|71|hunt_progress|yes|perm|
+|72|food_store_employed|no|temp|
+|73|crate_bananas|no|temp|
+|74|crate_rum|no|temp|
+|75|boat_takeoff|yes|temp|
+|76|scorpcatcher_progress|yes|perm|
+|77|barcrawl_progress|yes|perm||Only has 3 stages.|
+|78|🟢||perm|
+|79|xplamp|yes|perm|
+|80|druid_progress|yes|perm|
+|81|macro_event|no|perm||Used for random events.|
+|82|prayer_guild|no|temp||Prayer guild joined.|
+|83|prayer_thickskin|yes|temp||Name is not confirmed.|
+|84|prayer_strengthburst|yes|perm||Name is not confirmed.|
+|85|prayer_clarity|yes|temp||Name is not confirmed.|
+|86|prayer_rockskin|yes|perm||Name is not confirmed.|
+|87|prayer_superhumanstrength|yes|temp||Name is not confirmed.|
+|88|prayer_improvedreflexes|yes|temp||Name is not confirmed.|
+|89|prayer_rapidrestore|yes|perm||Name is not confirmed.|
+|90|prayer_rapidheal|yes|temp||Name is not confirmed.|
+|91|prayer_protectitems|yes|perm||Name is not confirmed.|
+|92|prayer_steelskin|yes|perm||Name is not confirmed.|
+|93|prayer_ultimatestrength|yes|perm||Name is not confirmed.|
+|94|prayer_incrediblereflexes|yes|perm||Name is not confirmed.|
+|95|prayer_protectfrommagic|yes|temp||Leaked.|
+|96|prayer_protectfrommissiles|yes|temp||Name is not confirmed.|
+|97|prayer_protectfrommelee|yes|temp||Leaked.|
+|98|prayer_drain_counter|no|temp||Name leaked from a Jagex powerpoint presentation.|
+|99|prayer_drain_effect|no|perm||Name leaked from a Jagex powerpoint presentation.|
+|100|prayer_drain_resistance|no|perm||Name leaked from a Jagex powerpoint presentation.|
+|101|questpoints|yes|temp|
+|102|poison|yes|temp||Related to poison debuff timer. Leaked name.|
+|103|stunned|no|temp|
+|104|multiway|no|temp|
+|105|chest_macro_gas_coord|no|temp||Used for mining random event.|
+|106|newcomers_pos|yes|temp|
+|107|priest_progress|yes|temp|
+|108|attackstyle_magic|yes|perm|
+|109|trawler|yes|perm||From a picture leak on RuneStar. Related to the Fishing Trawler. [Here](https://chisel.weirdgloop.org/varbs/display?varbit=923)|
+|110|trawler_catch|no|perm||From a picture leak on RuneStar.|
+|111|tree_progress|yes|perm|
 |112|itgronigen_progress|yes|
 |113|🟢|
 |114|🟢|
-|115|bank_noted|yes|
-|116|zombiequeen_progress|yes|
-|117|🟢|
-|118|🟢|
-|119|🟢|
-|120|🟢|
-|121|🟢|
-|122|squire_progress|yes|
-|123|🟢|
-|124|skill_anim|no|
-|125|skill_sound|no|
-|126|shop|no|
-|127|shop_buy|no|
-|128|shop_sell|no|
-|129|shop_haggle|no|
-|130|blackknight_progress|yes|
-|131|itexam_progress|yes|
-|132|last_stolen_from_stall_baker|no||Thieving|
-|133|last_stolen_from_stall_tea|no||Thieving|
-|134|last_stolen_from_stall_silk|no||Thieving|
-|135|last_stolen_from_stall_fur|no||Thieving|
-|136|last_stolen_from_stall_silver|no||Thieving|
-|137|last_stolen_from_stall_spice|no||Thieving|
-|138|last_stolen_from_stall_gem|no||Thieving|
-|139|legends_progress|yes|
-|140|book_page|no||For gnome cooking.|
-|141|gnome_bar_progress|no||For gnome cooking.|
-|142|gnome_restaurant_progress|no||For gnome cooking.|
-|143|gnomeball|yes|
-|144|romeojuliet_progress|yes|
-|145|blackarmgang_progress|yes||Also has relation to vm_kudos_get_quest_status1 on osrs. Used for Shield of Arrav.|
-|146|phoenixgang_progress|yes||Also has relation to vm_kudos_get_quest_status2 on osrs. Used for Shield of Arrav.|
-|147|zanaris_progress|yes|
-|148|crest_progress|yes|
-|149|open_book|no|
-|150|grandtree_progress|yes|
-|151|🟢|
-|152|🟢|
-|153|glider_takeoff|yes|
-|154|shantay_jail_progress|no||Shantay pass|
-|155|🟢|
-|156|target1|yes||Ranging minigame interface|
-|157|target2|yes||Ranging minigame interface|
-|158|target3|yes||Ranging minigame interface|
-|159|seaslug_progress|yes|
-|160|imp_progress|yes|
-|161|upass_progress|yes|
-|162|🟢|
-|163|🟢|
-|164|🟢|
-|165|elena_progress|yes|
-|166|game_brightness|yes|
-|167|🟢|
-|168|music_volume|yes|
-|169|sound_volume|yes|
-|170|mouse_buttons|yes|
-|171|chat_effects|yes|
-|172|auto_retaliate|yes|
-|173|player_run|yes|
-|174|temp_run|yes|
-|175|junglepotion_progress|yes|
-|176|dragon_progress|yes|
-|177|dragon_planks|no||Used for Dragon Slayer quest.|
-|178|vampire_progress|yes|
-|179|sheep_progress|yes|
-|180|fluffs_progress|yes|
-|181|🟢|
-|182|🟢|
-|183|dragon_ned_hired|no||Used for Dragon Slayer quest.|
-|184|dragon_oracle|no||Used for Dragon Slayer quest.|
-|185|dragon_wall|no||Used for Dragon Slayer quest.|
-|186|dragon_shield|no||Used for Dragon Slayer quest.|
-|187|dragon_goblin|no||Used for Dragon Slayer quest.|
-|188|hero_progress|yes|
-|189|🟢|
-|190|🟢|
-|191|🟢|
-|192|murder_progress|yes|
-|193|🟢|
-|194|🟢|
-|195|murder_murderer_id|yes
-|196|🟢|
-|197|desertrescue_progress|yes|
-|198|🟢|
-|199|🟢|
-|200|totem_progress|yes|
-|201|handelmort_traps_disabled|no||Used for Tribal totem.|
-|202|tribal_door_lock1|no||Used for Tribal totem.|
-|203|tribal_door_lock2|no||Used for Tribal totem.|
-|204|tribal_door_lock3|no||Used for Tribal totem.|
-|205|tribal_door_lock4|no||Used for Tribal totem.|
+|115|bank_noted|yes|perm|
+|116|zombiequeen_progress|yes|temp|
+|117|🟢||temp|
+|118|🟢||temp|
+|119|🟢||temp|
+|120|🟢||temp|
+|121|🟢||perm|
+|122|squire_progress|yes|temp|
+|123|🟢||perm|
+|124|skill_anim|no|perm|
+|125|skill_sound|no|perm|
+|126|shop|no|perm|
+|127|shop_buy|no|perm|
+|128|shop_sell|no|perm|
+|129|shop_haggle|no|temp|
+|130|blackknight_progress|yes|temp|
+|131|itexam_progress|yes|temp|
+|132|last_stolen_from_stall_baker|no|temp||Thieving|
+|133|last_stolen_from_stall_tea|no|temp||Thieving|
+|134|last_stolen_from_stall_silk|no|temp||Thieving|
+|135|last_stolen_from_stall_fur|no|temp||Thieving|
+|136|last_stolen_from_stall_silver|no|temp||Thieving|
+|137|last_stolen_from_stall_spice|no|temp||Thieving|
+|138|last_stolen_from_stall_gem|no|temp||Thieving|
+|139|legends_progress|yes|temp|
+|140|book_page|no||For gnome cooking.|temp|
+|141|gnome_bar_progress|no||For gnome cooking.|temp|
+|142|gnome_restaurant_progress|no|temp||For gnome cooking.|
+|143|gnomeball|yes|temp|
+|144|romeojuliet_progress|yes|perm|
+|145|blackarmgang_progress|yes|perm||Also has relation to vm_kudos_get_quest_status1 on osrs. Used for Shield of Arrav.|
+|146|phoenixgang_progress|yes|perm||Also has relation to vm_kudos_get_quest_status2 on osrs. Used for Shield of Arrav.|
+|147|zanaris_progress|yes|perm|
+|148|crest_progress|yes|perm|
+|149|open_book|no|perm|
+|150|grandtree_progress|yes|perm|
+|151|🟢||perm|
+|152|🟢||perm|
+|153|glider_takeoff|yes|perm|
+|154|shantay_jail_progress|no|perm||Shantay pass|
+|155|🟢||perm|
+|156|target1|yes|perm||Ranging minigame interface|
+|157|target2|yes|perm||Ranging minigame interface|
+|158|target3|yes|perm||Ranging minigame interface|
+|159|seaslug_progress|yes|perm|
+|160|imp_progress|yes|temp|
+|161|upass_progress|yes|perm|
+|162|🟢||temp|
+|163|🟢||temp|
+|164|🟢||perm|
+|165|elena_progress|yes|perm|
+|166|game_brightness|yes|perm|
+|167|🟢||perm|
+|168|music_volume|yes|perm|
+|169|sound_volume|yes|perm|
+|170|mouse_buttons|yes|perm|
+|171|chat_effects|yes|perm|
+|172|auto_retaliate|yes|temp|
+|173|player_run|yes|temp|
+|174|temp_run|yes|perm|
+|175|junglepotion_progress|yes|temp|
+|176|dragon_progress|yes|temp|
+|177|dragon_planks|no|temp||Used for Dragon Slayer quest.|
+|178|vampire_progress|yes|perm|
+|179|sheep_progress|yes|temp|
+|180|fluffs_progress|yes|perm|
+|181|🟢||perm|
+|182|🟢||perm|
+|183|dragon_ned_hired|no|perm||Used for Dragon Slayer quest.|
+|184|dragon_oracle|no|temp||Used for Dragon Slayer quest.|
+|185|dragon_wall|no|perm||Used for Dragon Slayer quest.|
+|186|dragon_shield|no|tenp||Used for Dragon Slayer quest.|
+|187|dragon_goblin|no|temp||Used for Dragon Slayer quest.|
+|188|hero_progress|yes|temp|
+|189|🟢||perm|
+|190|🟢||perm|
+|191|🟢||temp|
+|192|murder_progress|yes|temp|
+|193|🟢||temp|
+|194|🟢||temp|
+|195|murder_murderer_id|yes|perm|
+|196|🟢||perm|
+|197|desertrescue_progress|yes|perm|
+|198|🟢||perm|
+|199|🟢||perm|
+|200|totem_progress|yes|perm|
+|201|handelmort_traps_disabled|no|temp||Used for Tribal totem.|
+|202|🟢|
+|203|🟢|
+|204|🟢|
+|205|🟢|
 |206|🟢|
 |207|🟢|
 |208|🟢|
@@ -246,52 +246,52 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |224|🟢|
 |225|🟢|
 |226|ball_progress|yes|
-|227|gnome_drink_ingredient1|no||For gnome cooking.|
-|228|gnome_drink_ingredient2|no||For gnome cooking.|
-|229|gnome_drink_ingredient3|no||For gnome cooking.|
-|230|gnome_drink_ingredient4|no||For gnome cooking.|
-|231|gnome_drink_ingredient5|no||For gnome cooking.|
-|232|gnome_drink_ingredient6|no||For gnome cooking.|
-|233|gnome_drink_ingredient7|no||For gnome cooking.|
-|234|gnome_bowl_ingredient1|no||For gnome cooking.|
-|235|gnome_bowl_ingredient2|no||For gnome cooking.|
-|236|gnome_bowl_ingredient3|no||For gnome cooking.|
-|237|gnome_bowl_ingredient4|no||For gnome cooking.|
-|238|gnome_bowl_ingredient5|no||For gnome cooking.|
-|239|gnome_bowl_ingredient6|no||For gnome cooking.|
-|240|gnome_bowl_ingredient7|no||For gnome cooking.|
-|241|gnome_bowl_ingredient8|no||For gnome cooking.|
-|242|gnome_bowl_ingredient9|no||For gnome cooking.|
-|243|gnome_bowl_ingredient10|no||For gnome cooking.|
-|244|gnome_bowl_ingredient11|no||For gnome cooking.|
-|245|gnome_crunchies_ingredient1|no||For gnome cooking.|
-|246|gnome_crunchies_ingredient2|no||For gnome cooking.|
-|247|gnome_crunchies_ingredient3|no||For gnome cooking.|
-|248|gnome_crunchies_ingredient4|no||For gnome cooking.|
-|249|gnome_crunchies_ingredient5|no||For gnome cooking.|
-|250|gnome_batta_ingredient1|no||For gnome cooking.|
-|251|gnome_batta_ingredient2|no||For gnome cooking.|
-|252|gnome_batta_ingredient3|no||For gnome cooking.|
-|253|gnome_batta_ingredient4|no||For gnome cooking.|
-|254|gnome_batta_ingredient5|no||For gnome cooking.|
-|255|gnome_batta_ingredient6|no||For gnome cooking.|
-|256|thread_used|no||For crafting.|
-|257|tradepartner|no||Used for player trading.|
-|258|tradestatus|no||Used for player trading.|
-|259|mcannon_world|kinda||Used for multicannon world id and setup cycle varbits on osrs. Basevar 259. Name not confirmed.|
+|227|gnome_drink_ingredient1|no|||For gnome cooking.|
+|228|gnome_drink_ingredient2|no|||For gnome cooking.|
+|229|gnome_drink_ingredient3|no|||For gnome cooking.|
+|230|gnome_drink_ingredient4|no|||For gnome cooking.|
+|231|gnome_drink_ingredient5|no|||For gnome cooking.|
+|232|gnome_drink_ingredient6|no|||For gnome cooking.|
+|233|gnome_drink_ingredient7|no|||For gnome cooking.|
+|234|gnome_bowl_ingredient1|no|||For gnome cooking.|
+|235|gnome_bowl_ingredient2|no|||For gnome cooking.|
+|236|gnome_bowl_ingredient3|no|||For gnome cooking.|
+|237|gnome_bowl_ingredient4|no|||For gnome cooking.|
+|238|gnome_bowl_ingredient5|no|||For gnome cooking.|
+|239|gnome_bowl_ingredient6|no|||For gnome cooking.|
+|240|gnome_bowl_ingredient7|no|||For gnome cooking.|
+|241|gnome_bowl_ingredient8|no|||For gnome cooking.|
+|242|gnome_bowl_ingredient9|no|||For gnome cooking.|
+|243|gnome_bowl_ingredient10|no|||For gnome cooking.|
+|244|gnome_bowl_ingredient11|no|||For gnome cooking.|
+|245|gnome_crunchies_ingredient1|no|||For gnome cooking.|
+|246|gnome_crunchies_ingredient2|no|||For gnome cooking.|
+|247|gnome_crunchies_ingredient3|no|||For gnome cooking.|
+|248|gnome_crunchies_ingredient4|no|||For gnome cooking.|
+|249|gnome_crunchies_ingredient5|no|||For gnome cooking.|
+|250|gnome_batta_ingredient1|no|||For gnome cooking.|
+|251|gnome_batta_ingredient2|no|||For gnome cooking.|
+|252|gnome_batta_ingredient3|no|||For gnome cooking.|
+|253|gnome_batta_ingredient4|no|||For gnome cooking.|
+|254|gnome_batta_ingredient5|no|||For gnome cooking.|
+|255|gnome_batta_ingredient6|no|||For gnome cooking.|
+|256|thread_used|no|||For crafting.|
+|257|tradepartner|no|||Used for player trading.|
+|258|tradestatus|no|||Used for player trading.|
+|259|mcannon_world|kinda|||Used for multicannon world id and setup cycle varbits on osrs. Basevar 259. Name not confirmed.|
 |260|🟢|
-|261|option1|yes||Thessalia makeover interface|
-|262|option2|yes||Thessalia makeover interface|
-|263|option3|yes||Thessalia makeover interface|
-|264|varp_264|yes||Related to god books/statue/mage arena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
-|265|varp_265|yes||Related to god books/statue/mage arena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
-|266|varp_266|yes||Related to god books/statue/mage arena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
+|261|option1|yes|||Thessalia makeover interface|
+|262|option2|yes|||Thessalia makeover interface|
+|263|option3|yes|||Thessalia makeover interface|
+|264|varp_264|yes|||Related to god books/statue/mage arena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
+|265|varp_265|yes|||Related to god books/statue/mage arena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
+|266|varp_266|yes|||Related to god books/statue/mage arena. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[clientscript,script1251].cs2) and [here](https://github.com/Joshua-F/cs2-scripts/blob/839013bd0e6444a73e26350c600d7eae9e32446d/scripts/%5Bclientscript%2Cscript1252%5D.cs2)|
 |267|magearena_progress|yes|
-|268|varp_268|yes||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
-|269|varp_269|yes||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
-|270|varp_270|yes||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
+|268|varp_268|yes|||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
+|269|varp_269|yes|||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
+|270|varp_270|yes|||Related to mage arena quest. [Here](https://github.com/Joshua-F/cs2-scripts/blob/master/scripts/[proc,quest_requirement_check_misc].cs2#L72)|
 |271|🟢|
-|272|varp_272|yes||Related to the Magic spell Charge buff timer.|
+|272|varp_272|yes|||Related to the Magic spell Charge buff timer.|
 |273|prince_progress|yes|
 |274|🟢|
 |275|🟢|
