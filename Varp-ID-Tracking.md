@@ -50,7 +50,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |28|manor_fountain_poisoned|no|perm||For Ernest the Chicken quest.|
 |29|cook_progress|yes|perm|
 |30|drunkmonk_progress|yes|temp|
-|31|doric_progress|yes||temp|
+|31|doric_progress|yes|temp|
 |32|haunted_progress|yes|perm|
 |33|gnome_course_progress|no|perm||Gnome agility course.|
 |34|barbarian_course_progress|no|temp||Barbarian Outpost agility course.|
@@ -159,8 +159,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |137|last_stolen_from_stall_spice|no|temp||Thieving|
 |138|last_stolen_from_stall_gem|no|temp||Thieving|
 |139|legends_progress|yes|temp|
-|140|book_page|no||For gnome cooking.|temp|
-|141|gnome_bar_progress|no||For gnome cooking.|temp|
+|140|book_page|no|temp||For gnome cooking.|
+|141|gnome_bar_progress|no|temp||For gnome cooking.|
 |142|gnome_restaurant_progress|no|temp||For gnome cooking.|
 |143|gnomeball|yes|temp|
 |144|romeojuliet_progress|yes|perm|
