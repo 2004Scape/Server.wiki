@@ -375,6 +375,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |300|sa_energy|yes||From a picture leak on RuneStar.|
 |512|farming_cactus_varbit (bit)|yes||From a picture leak on RuneStar.|
 |561|jmod_attackable (bit)|yes||From a picture leak on RuneStar.|
+|864|poh_menagerie_overview (bit)|yes||[From a dev q&a video.](https://youtu.be/daJRuoOI2lY?t=2700)|
 |890|god (bit)|yes||From a bot busting Twitch livestream.|
 |?|wom_bankjob|yes||From a secret leak. (Wise Old Man / Swan Song)|
 |?|wom_task|yes||From a secret leak. (Wise Old Man / Swan Song)|
