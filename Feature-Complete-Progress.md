@@ -23,8 +23,6 @@ Client
 
 Content remaining for F2P-complete
 - Defining and setting hunt modes on NPCs
-- NPCs ranged combat
-- Tutorial island (WIP)
 - map_members checks
 - Triple checking rates and drop tables, misc interactions, current quests code
 - Npc retreating
