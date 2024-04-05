@@ -10,6 +10,8 @@ This is a guide for figuring out how old content worked via a multitude of sourc
 * **Dialogue:** Dialogue changes all the time. This is from typo fixes, quest reworks, or graphical reworks. Early RS2 had a habit of using line breaks, when it wasn't exactly necessary.
 * **Interfaces:** Although interfaces exist in our cache, Jagex can edit certain parts of the interface with runescript. So screenshots can help verify how they handle them.
 
+[**RS2 Images archive**](https://tannerdino.github.io/RS2_Images/index.html)
+
 ## 2. Fan  Sites
 Fan sites are extremely useful due to their skill, city, or area guides. These guides can provide screenshots, and descriptions of how content worked. Archive.org has very useful tools like the sitemap, and url tab, so you can see whats accessible.
 
