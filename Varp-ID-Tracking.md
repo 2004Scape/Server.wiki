@@ -25,7 +25,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |3|mcannon_ammo|yes|perm|src/scripts/mcannon/|
 |4|mcannon_coord|no|perm||Used for the multicannon.|
 |5|grail_progress|yes|perm||Not sure how this is organizationally laid out, maybe not named after prefix, maybe named inside an area folder, etc|
-|6|🟢||temp|
+|6|coal_truck|no|temp|
 |7|🟢||temp|
 |8|🟢||temp|
 |9|beehive_free|no|temp||Merlins crystal|
@@ -58,7 +58,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |36|damagetype|no|temp||Used for combat.|
 |37|damagestyle|no|perm||Used for combat.|
 |38|lastcombat|no|perm||Used for the combat logout timer.|
-|39|magic_utility_delay|no|perm||Used for magic utility spells.|
+|39|🟢||perm|
 |40|eat_delay|no|perm|
 |41|🟢||perm|
 |42|🟢||perm|
@@ -83,12 +83,12 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |61|🟢||perm|
 |62|gobdip_progress|yes|perm|
 |63|runemysteries_progress|yes|perm|
-|64|exit_essence_mine_coord|no|perm||Used for when teleporting to the rune essence mine.|
+|64|warning_wilderness_teleport_lever|no|perm||
 |65|waterfall_progress|yes|perm|
 |66|spell|no|perm||Used for magic combat.|
 |67|hetty_progress|yes|perm|
 |68|biohazard_progress|yes|perm|
-|69|🟢||perm|
+|69|exit_essence_mine_coord|no|perm||Used for when teleporting to the rune essence mine.|
 |70|plantation_employed|no|perm|
 |71|hunt_progress|yes|perm|
 |72|food_store_employed|no|temp|
@@ -100,7 +100,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |78|🟢||perm|
 |79|xplamp|yes|perm|
 |80|druid_progress|yes|perm|
-|81|macro_event|no|perm||Used for random events.|
+|81|🟢||perm|
 |82|prayer_guild|no|temp||Prayer guild joined.|
 |83|prayer_thickskin|yes|temp||Name is not confirmed.|
 |84|prayer_strengthburst|yes|perm||Name is not confirmed.|
@@ -222,10 +222,10 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |200|totem_progress|yes|perm|
 |201|handelmort_traps_disabled|no|temp||Used for Tribal totem.|
 |202|🟢|
-|203|🟢|
-|204|🟢|
-|205|🟢|
-|206|🟢|
+|203|mill_flour|no|
+|204|macro_event|no|||Used for random events.|
+|205|macro_event_uid|no|
+|206|macro_whirlpool_counter|no|
 |207|🟢|
 |208|🟢|
 |209|🟢|
@@ -243,8 +243,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |221|🟢|
 |222|demon_progress|yes|
 |223|hazeelcult_progess|yes|
-|224|🟢|
-|225|🟢|
+|224|hazeelcult_valves|no|
+|225|hazeelcult_side|no|
 |226|ball_progress|yes|
 |227|gnome_drink_ingredient1|no|||For gnome cooking.|
 |228|gnome_drink_ingredient2|no|||For gnome cooking.|
@@ -308,6 +308,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |Varp|Name|Confirmed|Folder|Note|
 |-|-|-|-|-|
 |281|tutorial_progress|yes|src/scripts/tutorial/|
+|282|rotten_tomato_delay|no|
+|283|🟢|
 
 ## March 25 2004
 
@@ -315,6 +317,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 
 |Varp|Name|Confirmed|Folder|Note|
 |-|-|-|-|-|
+|284|duelpartner|no|
+|285|duelstatus|no|
 |286|duel_settings|yes|
 
 ## April 1 2004
