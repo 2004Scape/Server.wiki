@@ -60,7 +60,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |38|lastcombat|no|perm||Used for the combat logout timer.|
 |39|🟢||perm|
 |40|eat_delay|no|perm|
-|41|🟢||perm|
+|41|aggressive_npc|no|perm|
 |42|🟢||perm|
 |43|attackstyle|yes|perm|
 |44|com_stabattack|no|perm|
@@ -136,11 +136,11 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |114|🟢|
 |115|bank_noted|yes|perm|
 |116|zombiequeen_progress|yes|temp|
-|117|🟢||temp|
-|118|🟢||temp|
-|119|🟢||temp|
-|120|🟢||temp|
-|121|🟢||perm|
+|117|pk_prey1|no|temp|
+|118|pk_prey2|no|temp|
+|119|pk_predator1|no|temp|
+|120|pk_predator2|no|temp|
+|121|pk_predator3|no|perm|
 |122|squire_progress|yes|temp|
 |123|🟢||perm|
 |124|skill_anim|no|perm|
@@ -212,8 +212,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |190|🟢||perm|
 |191|🟢||temp|
 |192|murder_progress|yes|temp|
-|193|🟢||temp|
-|194|🟢||temp|
+|193|murder_poisonproof_progress|no|temp|
+|194|murder_evidence|no|temp|
 |195|murder_murderer_id|yes|perm|
 |196|🟢||perm|
 |197|desertrescue_progress|yes|perm|
