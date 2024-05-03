@@ -15,7 +15,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 **If there is a specific piece of content that requires the use of a varp, freely use any of the ones **not** listed below. Let someone know so this document can stay updated** 👍 
 
 ---------------------------------
-**Number of Available Varps: 54**
+**Number of Available Varps: 46**
 
 |Varp|Name|Confirmed|RS3 Scope|Folder|Note|
 |-|-|-|-|-|-|
