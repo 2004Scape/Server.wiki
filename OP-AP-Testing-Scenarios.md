@@ -1,7 +1,7 @@
 NEW LINK: https://github.com/ultraviolet-jordan/testing-scenarios
 THE REST OF THIS PAGE IS DEPRECATED INFORMATION
 
-=====================================================================================================================
+==================================================================================================================================================================
 
 Goals:
 * Remove the `p_aprange()` line for ranged/magic every time the trigger runs.
