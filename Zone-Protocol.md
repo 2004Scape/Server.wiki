@@ -5,7 +5,7 @@ Under each UPDATE_ZONE line is the build area-relative coordinate.
 
 ### Logging in
 
-Loading `3206, 3224, 2`. There are normal log spawns nearby
+Loading `3206, 3224, 2`. This is right by lumbridge bank booths. There are normal log spawns nearby
 ```
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Zone base: 24, 24, 0
@@ -111,6 +111,83 @@ Packet received: LOC_ADD_CHANGE
 Loading `3217, 3276, 0`. This is in between both lumbridge farms
 ```
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 24, 24, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 24, 32, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 24, 40, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 24, 48, 0
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 24, 48, 0
+Packet received: OBJ_ADD
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 24, 56, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 24, 64, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 24, 72, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 32, 24, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 32, 32, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 32, 40, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 32, 48, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 32, 56, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 32, 64, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 32, 72, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 40, 24, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 40, 32, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 40, 40, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 40, 48, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 40, 56, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 40, 64, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 40, 72, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 24, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 32, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 40, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 48, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 56, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 64, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 72, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 24, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 32, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 40, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 48, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 56, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 64, 0
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 56, 64, 0
+Packet received: OBJ_ADD
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 56, 64, 0
+Packet received: OBJ_ADD
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Zone base: 56, 72, 0
 Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
 Zone base: 56, 72, 0
@@ -121,12 +198,37 @@ Packet received: OBJ_ADD
 Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
 Zone base: 56, 72, 0
 Packet received: OBJ_ADD
-...
-Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
-Zone base: 56, 72, 0
-Partial zone update: OBJ_DEL
-Partial zone update: OBJ_DEL
-Partial zone update: OBJ_DEL
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 24, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 32, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 40, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 48, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 56, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 64, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 72, 0
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 64, 72, 0
+Packet received: OBJ_ADD
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 24, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 32, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 40, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 48, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 56, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 64, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 72, 0
 ```
 
 ### Dropping item
