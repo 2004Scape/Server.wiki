@@ -334,4 +334,4 @@ Dynamic means "changed at runtime"
 6. Static items do not combine with dynamic items, new stacks are always created. Attempting to pick up one will take the dynamic item first.  
 ![image](https://github.com/2004scape/Server/assets/5841704/eb5f7b82-6bb1-46cb-a348-2d3cb6744d4d "Native client")
 7. Teleporting to another floor (i.e. taking stairs) will clear zones and send FULL_FOLLOWS for the current level.
-8. Tracks 3x3 area of zones around the player. With 48 as the center zone start, 24 is -3*8, 72 is +3*8.
+8. Tracks 3x3 area of zones around the player. With 48 as the center zone start, 24 is -3\*8, 72 is +3\*8.
