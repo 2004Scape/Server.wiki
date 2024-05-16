@@ -166,6 +166,6 @@ Partial zone update: LOC_MERGE
 ## Observations
 
 1. `PARTIAL_ENCLOSED` is used to send *this* tick's changes. A new buffer must be created each tick there are changes.
-2. `FULL_FOLLOWS` clears the zone of changes and is sent while loading. Static map changes are sent here while loading.
+2. `FULL_FOLLOWS` clears the zone of changes and is sent while loading. Static map changes that happened in the past are sent here while loading.
 3. `OBJ` packets are not enclosed and always individually with `PARTIAL_FOLLOWS`.
-4. Map changes are sent with `PARTIAL_ENCLOSED`. Transient packets (projanim, locmerge) are sent with `PARTIAL_ENCLOSED`.
+4. Map changes and transient events (projanim, locmerge) are sent with `PARTIAL_ENCLOSED`.
