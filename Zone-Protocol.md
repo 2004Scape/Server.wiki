@@ -5,8 +5,7 @@ Under each UPDATE_ZONE line is the build area-relative coordinate.
 
 ### Logging in
 
-Loading `3206, 3224, 2`. There are normal log spawns nearby.
-
+Loading `3206, 3224, 2`. There are normal log spawns nearby
 ```
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Zone base: 24, 56, 2
@@ -92,6 +91,13 @@ Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Zone base: 72, 72, 2
 ```
 
+Logging in after someone has lit the normal logs
+```
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Packet received: LOC_ADD_CHANGE
+Packet received: LOC_ADD_CHANGE
+```
+
 ### Dropping item
 
 ```
@@ -111,4 +117,12 @@ Packet received: OBJ_DEL
 ```
 Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
 Packet received: OBJ_COUNT
+```
+
+### Lighting logs
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: OBJ_DEL
+Partial zone update: LOC_ADD_CHANGE
 ```
