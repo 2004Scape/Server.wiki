@@ -252,7 +252,7 @@ Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
 Packet received: OBJ_COUNT
 ```
 
-### Lighting logs
+### Lighting static logs
 
 ```
 Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
