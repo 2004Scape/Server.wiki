@@ -98,6 +98,26 @@ Packet received: LOC_ADD_CHANGE
 Packet received: LOC_ADD_CHANGE
 ```
 
+Logging in near lumbridge farms
+```
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 72, 0
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 56, 72, 0
+Packet received: OBJ_ADD
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 56, 72, 0
+Packet received: OBJ_ADD
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 56, 72, 0
+Packet received: OBJ_ADD
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Zone base: 56, 72, 0
+Partial zone update: OBJ_DEL
+Partial zone update: OBJ_DEL
+Partial zone update: OBJ_DEL
+```
+
 ### Dropping item
 
 ```
