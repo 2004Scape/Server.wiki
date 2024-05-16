@@ -146,6 +146,14 @@ Packet received: OBJ_ADD
 ```
 Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
 Partial zone update: MAP_PROJANIM
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Packet received: OBJ_ADD
+```
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: MAP_PROJANIM
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Packet received: OBJ_COUNT
 ```
 
 ## Observations
