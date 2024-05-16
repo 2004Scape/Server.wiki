@@ -320,7 +320,7 @@ Dynamic means "changed at runtime"
 3. Static `OBJ` events are enclosed with `PARTIAL_ENCLOSED`.
 4. Dynamic `OBJ` events are not enclosed and get sent individually with `PARTIAL_FOLLOWS`.
 5. Static changes and transient events (projanim, locmerge) are sent with `PARTIAL_ENCLOSED`.
-6. When a static item combines with a dynamic item, it gets added to the scene again. Yes, this results in two stacks on the client. Attempting to pick up one will take the dynamic stack first.
+6. Static items do not combine with dynamic items, it gets added to the scene again. Yes, this results in two stacks on the client. Attempting to pick up one will take the dynamic item first.
 
 ![image](https://github.com/2004scape/Server/assets/5841704/93161146-8a34-4308-9324-6d5929fc3df9 "Debug client")  
 ![image](https://github.com/2004scape/Server/assets/5841704/eb5f7b82-6bb1-46cb-a348-2d3cb6744d4d "Native client")
