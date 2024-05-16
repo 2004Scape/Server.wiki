@@ -1,0 +1,112 @@
+## Network Traffic
+
+note: live game may send zone updates for different levels. UPDATE_ZONE packets accept level, x, and z.
+
+### Logging in
+
+Loading `3206, 3224, 2` - near Lumbridge bank booths:
+```
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 24, 56, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 24, 64, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 32, 56, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 32, 64, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 24, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 32, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 40, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 48, 2
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 48, 48, 2
+Packet received: OBJ_ADD
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 48, 48, 2
+Packet received: OBJ_ADD
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 56, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 64, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 48, 72, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 24, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 32, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 40, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 48, 2
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 56, 48, 2
+Packet received: OBJ_ADD
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 56, 48, 2
+Packet received: OBJ_ADD
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 56, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 64, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 56, 72, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 24, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 32, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 40, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 48, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 56, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 64, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 64, 72, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 24, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 32, 2
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 72, 32, 2
+Packet received: OBJ_ADD
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 40, 2
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 72, 40, 2
+Packet received: OBJ_ADD
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 48, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 56, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 64, 2
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 72, 72, 2
+```
+
+### Dropping item
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Packet received: OBJ_ADD
+```
+
+### Picking up dropped item
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Packet received: OBJ_DEL
+```
+
+### Dropping a stackable item on the same item
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Packet received: OBJ_COUNT
+```
