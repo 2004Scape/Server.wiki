@@ -1,10 +1,12 @@
 ## Network Traffic
 
-note: live game may send zone updates for different levels. UPDATE_ZONE packets accept x, z, and level.
+Under each UPDATE_ZONE line is the build area-relative coordinate.  
+`Zone base: build area x, build area z, level`
 
 ### Logging in
 
 Loading `3206, 3224, 2` - near Lumbridge bank booths:
+
 ```
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Zone base: 24, 56, 2
