@@ -231,6 +231,28 @@ Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Zone base: 72, 72, 0
 ```
 
+### Ranged attack
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: MAP_PROJANIM
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Packet received: OBJ_ADD
+```
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: MAP_PROJANIM
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Packet received: OBJ_COUNT
+```
+
+### Agility shortcut
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: LOC_MERGE
+```
+
 ### Dropping item
 
 ```
@@ -265,35 +287,6 @@ Partial zone update: LOC_ADD_CHANGE
 ```
 Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
 Partial zone update: LOC_DEL
-```
-
-### Static item respawning
-
-```
-Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
-Packet received: OBJ_ADD
-```
-
-### Ranged attack
-
-```
-Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
-Partial zone update: MAP_PROJANIM
-Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
-Packet received: OBJ_ADD
-```
-```
-Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
-Partial zone update: MAP_PROJANIM
-Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
-Packet received: OBJ_COUNT
-```
-
-### Agility shortcut
-
-```
-Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
-Partial zone update: LOC_MERGE
 ```
 
 ### Picking up static item spawn
