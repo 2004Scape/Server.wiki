@@ -274,6 +274,20 @@ Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
 Packet received: OBJ_COUNT
 ```
 
+### Picking up static item spawn
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: OBJ_DEL
+```
+
+### Static item respawning
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: OBJ_ADD
+```
+
 ### Lighting static logs
 
 ```
@@ -287,20 +301,6 @@ Partial zone update: LOC_ADD_CHANGE
 ```
 Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
 Partial zone update: LOC_DEL
-```
-
-### Picking up static item spawn
-
-```
-Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
-Partial zone update: OBJ_DEL
-```
-
-### Static item respawning
-
-```
-Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
-Partial zone update: OBJ_ADD
 ```
 
 ## Observations
