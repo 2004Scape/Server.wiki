@@ -156,8 +156,16 @@ Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
 Packet received: OBJ_COUNT
 ```
 
+### Agility shortcut
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: LOC_MERGE
+```
+
 ## Observations
 
 1. `PARTIAL_ENCLOSED` is used to send *this* tick's changes. A new buffer must be created each tick there are changes.
 2. `FULL_FOLLOWS` clears the zone of changes and is sent while loading. Static map changes are sent here while loading.
-3. `OBJ` packets are not enclosed and always individually sent after `PARTIAL_FOLLOWS`.
+3. `OBJ` packets are not enclosed and always individually with `PARTIAL_FOLLOWS`.
+4. Map changes are sent with `PARTIAL_ENCLOSED`. Transient packets (projanim, locmerge) are sent with `PARTIAL_ENCLOSED`.
