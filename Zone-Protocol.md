@@ -5,7 +5,7 @@ Under each UPDATE_ZONE line is the build area-relative coordinate.
 
 ### Logging in
 
-Loading `3206, 3224, 2` - near Lumbridge bank booths:
+Loading `3206, 3224, 2`. There are normal log spawns nearby.
 
 ```
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
