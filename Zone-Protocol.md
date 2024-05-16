@@ -91,7 +91,7 @@ Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Zone base: 72, 72, 2
 ```
 
-Logging in after someone has lit the normal logs
+Logging in after someone has lit 2 normal logs
 ```
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Packet received: LOC_ADD_CHANGE
@@ -126,3 +126,10 @@ Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
 Partial zone update: OBJ_DEL
 Partial zone update: LOC_ADD_CHANGE
 ```
+
+## Observations
+
+1. `PARTIAL_ENCLOSED` is used to send *this* tick's changes. A new buffer must be created each tick there are changes.
+2. `OBJ` packets are always individually sent following `PARTIAL_FOLLOWS`.
+3. `FULL_FOLLOWS` clears the zone of changes and is always sent after loading.
+4. `PARTIAL_FOLLOWS` may be sent in addition to FULL_FOLLOWS.
