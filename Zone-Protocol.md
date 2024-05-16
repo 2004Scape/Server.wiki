@@ -296,6 +296,18 @@ Partial zone update: OBJ_DEL
 Partial zone update: LOC_ADD_CHANGE
 ```
 
+### Lighting dynamic logs
+```
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Packet received: OBJ_ADD
+...
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Packet received: OBJ_DEL
+...
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: LOC_ADD_CHANGE
+```
+
 ### Lit logs disappearing
 
 ```
