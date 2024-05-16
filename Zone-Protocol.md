@@ -141,6 +141,13 @@ Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
 Packet received: OBJ_ADD
 ```
 
+### Ranged attack
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: MAP_PROJANIM
+```
+
 ## Observations
 
 1. `PARTIAL_ENCLOSED` is used to send *this* tick's changes. A new buffer must be created each tick there are changes.
