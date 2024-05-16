@@ -318,5 +318,5 @@ Partial zone update: OBJ_ADD
 4. Dynamic `OBJ` events are not enclosed and get sent individually with `PARTIAL_FOLLOWS`.
 5. Static changes and transient events (projanim, locmerge) are sent with `PARTIAL_ENCLOSED`.
 
-Static means "in the map data at startup"
+Static means "in the map data at startup"  
 Dynamic means "changed at runtime"
