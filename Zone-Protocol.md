@@ -1,6 +1,6 @@
 ## Network Traffic
 
-note: live game may send zone updates for different levels. UPDATE_ZONE packets accept level, x, and z.
+note: live game may send zone updates for different levels. UPDATE_ZONE packets accept x, z, and level.
 
 ### Logging in
 
