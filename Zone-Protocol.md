@@ -296,9 +296,27 @@ Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
 Partial zone update: LOC_MERGE
 ```
 
+### Picking up static item spawn
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: OBJ_DEL
+```
+
+### Static item respawning
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: OBJ_ADD
+```
+
 ## Observations
 
 1. `PARTIAL_ENCLOSED` is used to send *this* tick's changes. A new shared buffer must be created each tick there are changes.
 2. `FULL_FOLLOWS` clears the zone of changes and is sent while loading. Static map changes that happened in the past are sent here while loading.
-3. `OBJ` packets are not enclosed and get sent individually with `PARTIAL_FOLLOWS`.
-4. Map changes and transient events (projanim, locmerge) are sent with `PARTIAL_ENCLOSED`.
+3. Static `OBJ` events are enclosed with `PARTIAL_ENCLOSED`.
+4. Dynamic `OBJ` events are not enclosed and get sent individually with `PARTIAL_FOLLOWS`.
+5. Static changes and transient events (projanim, locmerge) are sent with `PARTIAL_ENCLOSED`.
+
+Static means "in the map data at startup"
+Dynamic means "changed at runtime"
