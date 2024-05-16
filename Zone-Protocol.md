@@ -127,9 +127,22 @@ Partial zone update: OBJ_DEL
 Partial zone update: LOC_ADD_CHANGE
 ```
 
+### Lit logs disappearing
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: LOC_DEL
+```
+
+### Static item respawning
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Packet received: OBJ_ADD
+```
+
 ## Observations
 
 1. `PARTIAL_ENCLOSED` is used to send *this* tick's changes. A new buffer must be created each tick there are changes.
-2. `OBJ` packets are always individually sent following `PARTIAL_FOLLOWS`.
-3. `FULL_FOLLOWS` clears the zone of changes and is always sent after loading.
-4. `PARTIAL_FOLLOWS` may be sent in addition to FULL_FOLLOWS.
+2. `FULL_FOLLOWS` clears the zone of changes and is sent while loading. Static map changes are sent here while loading.
+3. `OBJ` packets are always individually sent after `PARTIAL_FOLLOWS`.
