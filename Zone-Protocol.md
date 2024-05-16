@@ -8,15 +8,15 @@ Under each UPDATE_ZONE line is the build area-relative coordinate.
 Loading `3206, 3224, 2`. This is right by lumbridge bank booths. There are normal log spawns nearby
 ```
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
-Zone base: 24, 24, 0
+Zone base: 24, 24, 2
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
-Zone base: 24, 32, 0
+Zone base: 24, 32, 2
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
-Zone base: 24, 40, 0
+Zone base: 24, 40, 2
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
-Zone base: 24, 48, 0
+Zone base: 24, 48, 2
 Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
-Zone base: 24, 48, 0
+Zone base: 24, 48, 2
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Zone base: 24, 56, 2
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
