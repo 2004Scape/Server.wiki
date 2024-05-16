@@ -8,6 +8,16 @@ Under each UPDATE_ZONE line is the build area-relative coordinate.
 Loading `3206, 3224, 2`. There are normal log spawns nearby
 ```
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 24, 24, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 24, 32, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 24, 40, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
+Zone base: 24, 48, 0
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Zone base: 24, 48, 0
+Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Zone base: 24, 56, 2
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Zone base: 24, 64, 2
@@ -91,14 +101,14 @@ Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Zone base: 72, 72, 2
 ```
 
-Logging in after someone has lit 2 normal logs
+Logging in after someone has lit 2 normal logs (same location)
 ```
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Packet received: LOC_ADD_CHANGE
 Packet received: LOC_ADD_CHANGE
 ```
 
-Logging in near lumbridge farms
+Loading `3217, 3276, 0`. This is in between both lumbridge farms
 ```
 Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Zone base: 56, 72, 0
@@ -111,6 +121,7 @@ Packet received: OBJ_ADD
 Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
 Zone base: 56, 72, 0
 Packet received: OBJ_ADD
+...
 Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
 Zone base: 56, 72, 0
 Partial zone update: OBJ_DEL
