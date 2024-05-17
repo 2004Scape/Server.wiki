@@ -53,7 +53,7 @@ https://media.itspazaz.com/2024/05/Darkan_KaHNg8KVz1.mp4
 
 Not blocking Npcs when logged in without moving - Fail: #1 needs to pass for this to be valid
 
-Npc Modes in action - Fail  
+Npc Modes in action - Fail: faces the player yes, but does not actually enter a playerface mode. Wanders right after  
 https://media.itspazaz.com/2024/05/Darkan_IkBZTnELKO.mp4
 
 Telegrab on top of an Obj - Pass  
