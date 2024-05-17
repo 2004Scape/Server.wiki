@@ -336,6 +336,18 @@ Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
 Partial zone update: LOC_ANIM
 ```
 
+### Casting telegrab
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: MAP_PROJANIM
+Partial zone update: MAP_ANIM
+Partial zone update: SOUND_AREA
+...
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: OBJ_DEL
+```
+
 ## Observations
 
 Static means "in the map data at startup"  
