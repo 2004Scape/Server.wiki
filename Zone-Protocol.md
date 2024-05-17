@@ -1,3 +1,5 @@
+[Jump down to Observations.](#observations)
+
 ## Network Traffic
 
 Under each UPDATE_ZONE line is the build area-relative coordinate.  
