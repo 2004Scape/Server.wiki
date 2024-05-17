@@ -45,7 +45,7 @@ https://media.itspazaz.com/2024/05/Darkan_LmVd3E8FtL.mp4
 Equipping an Obj while in combat - Pass  
 https://media.itspazaz.com/2024/05/Darkan_pFdYUnz6E5.mp4
 
-Clicking an Npc while underneath it - Fail  
+Clicking an Npc while underneath it - Fail: needs to face away after  
 https://media.itspazaz.com/2024/05/Darkan_FqJhk2tokm.mp4
 
 Magic Fire Bolt while underneath the Npc - TODO: need true tile overlay due to seq differences  
