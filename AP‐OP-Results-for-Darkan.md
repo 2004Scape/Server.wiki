@@ -1,5 +1,3 @@
-# AP-OP testing scenarios results
-
 https://github.com/ultraviolet-jordan/testing-scenarios  
 26 tests: 8 pass, 2 todo, 16 fail  
 **30% success**
