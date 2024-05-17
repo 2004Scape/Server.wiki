@@ -1,11 +1,24 @@
-[Jump down to Observations.](#observations)
+## Observations
+
+Static means "in the map data at startup"  
+Dynamic means "changed at runtime"
+
+1. `PARTIAL_ENCLOSED` is used to send *this* tick's changes. A new shared buffer must be created each tick there are changes.
+2. `FULL_FOLLOWS` clears the zone of changes and is sent while loading. Static map changes that happened in the past are sent here while loading.
+3. Static `OBJ` events are sent individually with `PARTIAL_FOLLOWS` while loading. `FULL_FOLLOWS` is still sent, right before this.
+4. Dynamic `OBJ` events are not enclosed and get sent individually with `PARTIAL_FOLLOWS`.
+5. Static changes (`OBJ`/`LOC`) and transient events (projanim, locmerge) are sent with `PARTIAL_ENCLOSED`.
+6. Static items do not combine with dynamic items, new stacks are always created. Attempting to pick up one will take the dynamic item first.  
+![image](https://github.com/2004scape/Server/assets/5841704/eb5f7b82-6bb1-46cb-a348-2d3cb6744d4d "Native client")
+7. Teleporting to another floor (i.e. taking stairs) will clear zones and send FULL_FOLLOWS for the current level.
+8. Tracks 3x3 area of zones around the player. With 48 as the center zone start, 24 is -3\*8, 72 is +3\*8.
 
 ## Network Traffic
 
+### Logging in
+
 Under each UPDATE_ZONE line is the build area-relative coordinate.  
 `Zone base: build area x, build area z, level`
-
-### Logging in
 
 Loading `3206, 3224, 2`. This is right by lumbridge bank booths. There are normal log spawns nearby
 ```
@@ -233,26 +246,29 @@ Packet received: UPDATE_ZONE_FULL_FOLLOWS
 Zone base: 72, 72, 0
 ```
 
-### Ranged attack
+### Chopping a tree down
 
 ```
 Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
-Partial zone update: MAP_PROJANIM
-Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
-Packet received: OBJ_ADD
-```
-```
-Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
-Partial zone update: MAP_PROJANIM
-Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
-Packet received: OBJ_COUNT
+Partial zone update: LOC_ADD_CHANGE
 ```
 
-### Agility shortcut
+### Opening a door
 
 ```
 Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
-Partial zone update: LOC_MERGE
+Partial zone update: LOC_DEL
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: LOC_ADD_CHANGE
+```
+
+### Closing a door
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: LOC_ADD_CHANGE
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: LOC_DEL
 ```
 
 ### Dropping item
@@ -323,6 +339,28 @@ Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
 Packet received: OBJ_ADD
 ```
 
+### Ranged attack
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: MAP_PROJANIM
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Packet received: OBJ_ADD
+```
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: MAP_PROJANIM
+Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
+Packet received: OBJ_COUNT
+```
+
+### Agility shortcut
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: LOC_MERGE
+```
+
 ### Area sound effect
 
 ```
@@ -349,18 +387,3 @@ Partial zone update: SOUND_AREA
 Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
 Partial zone update: OBJ_DEL
 ```
-
-## Observations
-
-Static means "in the map data at startup"  
-Dynamic means "changed at runtime"
-
-1. `PARTIAL_ENCLOSED` is used to send *this* tick's changes. A new shared buffer must be created each tick there are changes.
-2. `FULL_FOLLOWS` clears the zone of changes and is sent while loading. Static map changes that happened in the past are sent here while loading.
-3. Static `OBJ` events are sent individually with `PARTIAL_FOLLOWS` while loading. `FULL_FOLLOWS` is still sent, right before this.
-4. Dynamic `OBJ` events are not enclosed and get sent individually with `PARTIAL_FOLLOWS`.
-5. Static changes (`OBJ`/`LOC`) and transient events (projanim, locmerge) are sent with `PARTIAL_ENCLOSED`.
-6. Static items do not combine with dynamic items, new stacks are always created. Attempting to pick up one will take the dynamic item first.  
-![image](https://github.com/2004scape/Server/assets/5841704/eb5f7b82-6bb1-46cb-a348-2d3cb6744d4d "Native client")
-7. Teleporting to another floor (i.e. taking stairs) will clear zones and send FULL_FOLLOWS for the current level.
-8. Tracks 3x3 area of zones around the player. With 48 as the center zone start, 24 is -3\*8, 72 is +3\*8.
