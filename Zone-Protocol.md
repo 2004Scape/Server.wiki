@@ -321,6 +321,21 @@ Packet received: UPDATE_ZONE_PARTIAL_FOLLOWS
 Packet received: OBJ_ADD
 ```
 
+### Area sound effect
+
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: SOUND_AREA
+```
+
+### Loc animation
+
+Operating the spinning wheel in lumbridge castle
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: LOC_ANIM
+```
+
 ## Observations
 
 Static means "in the map data at startup"  
