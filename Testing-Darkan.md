@@ -48,7 +48,7 @@ https://media.itspazaz.com/2024/05/Darkan_pFdYUnz6E5.mp4
 Clicking an Npc while underneath it - Fail
 https://media.itspazaz.com/2024/05/Darkan_FqJhk2tokm.mp4
 
-Magic Fire Bolt while underneath the Npc - TODO: need true tile overlay due to seq differencse
+Magic Fire Bolt while underneath the Npc - TODO: need true tile overlay due to seq differences
 https://media.itspazaz.com/2024/05/Darkan_KaHNg8KVz1.mp4
 
 Not blocking Npcs when logged in without moving - Fail: #1 needs to pass for this to be valid
