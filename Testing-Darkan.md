@@ -1,6 +1,6 @@
 https://github.com/ultraviolet-jordan/testing-scenarios  
-26 tests: 8 pass, 2 todo, 16 fail  
-**30% success**
+26 tests: 7 pass, 2 todo, 17 fail  
+**26% success**
 
 ----
 
@@ -76,5 +76,5 @@ https://media.itspazaz.com/2024/05/Darkan_R2j1VNSO88.mp4
 
 Forceapproach in action - TODO: new test case since area has changed
 
-apnpct on Draynor tree npc - Pass
+apnpct on Draynor tree npc - Fail: not turning when casting
 https://media.itspazaz.com/2024/05/Darkan_wtNZ4zDdI7.mp4
