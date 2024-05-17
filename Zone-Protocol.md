@@ -255,6 +255,13 @@ Partial zone update: LOC_ADD_CHANGE
 
 ### Opening a door
 
+Normally
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: LOC_DEL
+Partial zone update: LOC_ADD_CHANGE
+```
+In between two zones
 ```
 Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
 Partial zone update: LOC_DEL
@@ -264,6 +271,13 @@ Partial zone update: LOC_ADD_CHANGE
 
 ### Closing a door
 
+Normally
+```
+Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
+Partial zone update: LOC_DEL
+Partial zone update: LOC_ADD_CHANGE
+```
+In between two zones
 ```
 Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
 Partial zone update: LOC_ADD_CHANGE
