@@ -4,7 +4,7 @@ https://github.com/ultraviolet-jordan/testing-scenarios
 
 ----
 
-AP to OP Switching - Fail: script needs to run "twice," indicator the server isn't handling interactions processing correct  
+AP to OP Switching - Fail: script needs to run "twice," indicator the server isn't handling interaction processing correctly  
 https://media.itspazaz.com/2024/05/Darkan_sIz9pRtVRg.mp4
 
 Blocking an Npc then unblocking - Fail: NPCs walk through players  
