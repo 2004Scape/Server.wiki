@@ -69,7 +69,10 @@ note: while movecheck is just a theory, we are able to override freezes with oth
 
 - remove player if they have nothing in their queue
 
-## Loc/obj despawn/respawn
+## Zone processing
+
+- Loc/obj despawn/respawn
+- Compute shared event buffers
 
 ## Client output
 
