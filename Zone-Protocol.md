@@ -13,6 +13,8 @@ Dynamic means "changed at runtime"
 7. Teleporting to another floor (i.e. taking stairs) will clear zones and send FULL_FOLLOWS for the current level.
 8. Tracks 3x3 area of zones around the player. With 48 as the center zone start, 24 is -3\*8, 72 is +3\*8.
 
+OSRS: logging into an area does not show items that were previously dropped by players.
+
 ## Network Traffic
 
 ### Logging in
