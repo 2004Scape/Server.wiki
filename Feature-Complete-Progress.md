@@ -9,7 +9,7 @@ TODO
 
 Engine
 - Zone obj receivers
-- Player interaction refactor: rare goblin ap bug, east fm easter egg mechanic
+- Player interaction: east fm mechanic
 - Friend server
 - Hunt afk timer (deaggro)
 - Hunt rate limit
