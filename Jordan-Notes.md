@@ -50,3 +50,5 @@
 ![image](https://github.com/2004scape/Server/assets/76214316/45b5b6ca-2f95-467a-972a-b92dfe47c1c4)
 
 ![image](https://github.com/2004scape/Server/assets/76214316/75f6d493-4e02-4e6e-bc05-7b25a12bf4b2)
+
+![image](https://github.com/2004scape/Server/assets/76214316/fa5dc4b1-d86b-4ce3-b66d-0910c5de4982)
