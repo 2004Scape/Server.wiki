@@ -415,3 +415,53 @@ Partial zone update: SOUND_AREA
 Packet received: UPDATE_ZONE_PARTIAL_ENCLOSED
 Partial zone update: OBJ_DEL
 ```
+
+## Kris' Notes
+
+The way I see it, it should really just be... and this is some kotlin pseudocode, but that's irrelevant:
+```kt
+class Zone {
+    private val enclosedEvents: List<ZoneEvent>
+    private val followsEvents: List<ZoneEvent>
+
+    fun addEvent(event: ZoneEvent) {
+        // determine the collection based on the event
+        // e.g. map anim would go in enclosed, but obj add prob in follows
+        collection.add(event)
+    }
+}
+
+interface ZoneEvent : OutgoingPacket
+
+class LocAddEvent(packet_properties) : ZoneEvent // packet impl etc
+```
+
+Zone would furthermore have another collection to actually store information of every loc _that exists_. Don't mix the visual representation of packets w/ the underlying data.
+Whenever you add a new loc to the collection, you also add a locadd event to the zone events. Same with deletion, etc.
+
+(The below is regarding syncing old changes done to zones in the past, e.g. a tree that spawned 30 seconds ago)
+This other collection needs to contain information of two types - the original loc(or lack of) and the currently-visible loc, so that you can determine/on-demand build a list of old events that happened in the past by comparing the original loc and the currently visible loc, e.g:
+- If original loc exists, and current loc != original, LocAdd(currently_visible_loc)
+- If original loc does not exist, and current loc exists, LocAdd(currently_visible_loc)
+- If original loc exists, and current loc does not exist, LocDel(original_loc)
+- Otherwise, do nothing - only if both are the same (either both nulls, or both equal in value)
+
+
+So whenever you actually spawn a loc, you'd be doing something like....
+```kt
+
+class Zone {
+    // other shit above
+
+    fun addLoc(loc: Loc) {
+        val existing = locCollection.add(loc)
+        if (existing == loc) return // no need to change anything if equal
+        events += LocAdd(loc)
+        if (existing != null) {
+            removeClipping(existing)
+        }
+        addClipping(loc)
+    }
+}
+```
+... etc
