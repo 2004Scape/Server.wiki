@@ -10,7 +10,6 @@ TODO
 Engine
 - Friend server
 - Hunt afk timer (deaggro)
-- Hunt rate limit
 - Player following
 
 Client
