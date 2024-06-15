@@ -8,27 +8,20 @@ Content is written to our best understanding of mechanics and we aim to implemen
 TODO
 
 Engine
-- Zone obj receivers
-- Player interaction: east fm mechanic
 - Friend server
 - Hunt afk timer (deaggro)
 - Hunt rate limit
-- Hunt loc/obj/npc support
-- NPC mode refactor
-- Player following (content or engine?)
+- Player following
 
 Client
 - Multiple sound effects can play at once currently
-- Touch controls/input (iOS good, android WIP)
 
 Content remaining for F2P-complete
 - Defining and setting hunt modes on NPCs
-- map_members checks
-- Triple checking rates and drop tables, misc interactions, current quests code
-- Npc retreating
+- Triple checking rates and drop tables, misc interactions, current quests code, map_members checks
 
 Content remaining for P2P-complete
-- Duel arena, minigames etc
+- Minigames
 - Quests
 - Drop tables misc interactions etc same type of effort as F2P
 ```
@@ -64,30 +57,19 @@ Need to go through all of these and check for missing interactions + npc/obj spa
 * Gu'Tanoth
 * Tutorial Island
 
-## Drop Tables
-
-Working through some f2p tables;
-
-* Chicken
-* Cow
-* Duck
-* Man
-* Rat
-* Goblin
-
 ## Minigames
 
 Completed:
 * Treasure Trails
+* Duel Arena
 
 Remaining:
-* Duel Arena
 * Gnomeball
 * Party Room
 * Shooting Range
 * Fishing Trawler
 
-**17% complete: 1 out of 6**
+**2 out of 6**
 
 ## Quests
 
@@ -161,14 +143,14 @@ Remaining:
 * Waterfall Quest
 * Witches House
 
-**26% complete: 9 out of 35**
+**17 out of 35**
 
 ## Skills
 
 Free to Play skills: 15 out of 15  
 Members skills: 4 out of 4
 
-Random events: 0 implemented
+Random events: all implemented
 
 ### Agility
 
@@ -180,7 +162,7 @@ Random events: 0 implemented
 ### Combat
 
 * melee: implemented
-* ranged: implemented - damage calculation TODO
+* ranged: implemented
 * magic: implemented
 
 ### Cooking
@@ -275,11 +257,3 @@ Random events: 0 implemented
 ### Woodcutting
 
 * Cutting `Normal, Burnt, Achey, Oak, Willow, Maple, Yew, Magic` trees
-
-## Systems
-
-Remaining:
-* Login Server (sharing saves across worlds)
-* Friend Server (PMing on same world / across worlds)
-* Hiscores
-* A few zone update details: receiver-based obj drops, fixing bugs
