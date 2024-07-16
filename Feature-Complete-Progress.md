@@ -59,14 +59,15 @@ Need to go through all of these and check for missing interactions + npc/obj spa
 Completed:
 * Treasure Trails
 * Duel Arena
-
-Remaining:
 * Gnomeball
 * Party Room
 * Shooting Range
 * Fishing Trawler
 
-**2 out of 6**
+Remaining:
+None!
+
+**6 out of 6**
 
 ## Quests
 
