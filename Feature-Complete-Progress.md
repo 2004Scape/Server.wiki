@@ -9,8 +9,6 @@ TODO
 
 Engine
 - Friend server
-- Hunt afk timer (deaggro)
-- Player following
 
 Client
 - Multiple sound effects can play at once currently
