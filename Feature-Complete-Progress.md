@@ -57,7 +57,6 @@ Need to go through all of these and check for missing interactions + npc/obj spa
 ## Minigames
 
 Completed:
-* Treasure Trails
 * Duel Arena
 * Gnomeball
 * Party Room
@@ -65,9 +64,9 @@ Completed:
 * Fishing Trawler
 
 Remaining:
-None!
+* Treasure Trails (WIP)
 
-**6 out of 6**
+**5 out of 6**
 
 ## Quests
 
