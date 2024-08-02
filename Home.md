@@ -3,6 +3,7 @@
 
 ## Developer Resources
 
+### [RuneLite Developer Mode](https://github.com/2004Scape/Server/wiki/Using-RuneLite-For-Development-Purposes)
 ### [Glossary](https://github.com/2004scape/Server/wiki/Glossary)
 ### [Configs](https://github.com/2004scape/Server/wiki/Configs)
 ### [Scripts](https://github.com/2004scape/Server/wiki/Scripts)
