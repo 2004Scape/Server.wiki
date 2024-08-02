@@ -70,6 +70,7 @@ Run RuneLite:
 
 
 ***
+If you are using a Jagex Account: https://github.com/runelite/runelite/wiki/Using-Jagex-Accounts
 ![image](https://github.com/user-attachments/assets/5cbef13a-11a8-4679-8b93-0c6f035dd936)
 
 
