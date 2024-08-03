@@ -3,7 +3,8 @@
 
 ## Developer Resources
 
-### [RuneLite Developer Mode](https://github.com/2004Scape/Server/wiki/Using-RuneLite-For-Development-Purposes)
+### [Using RuneLite For Development Purposes](https://github.com/2004Scape/Server/wiki/Using-RuneLite-For-Development-Purposes)
+### [Using rsprox For Development Purposes](https://github.com/2004Scape/Server/wiki/Using-rsprox-for-Development-Purposes)
 ### [Glossary](https://github.com/2004scape/Server/wiki/Glossary)
 ### [Configs](https://github.com/2004scape/Server/wiki/Configs)
 ### [Scripts](https://github.com/2004scape/Server/wiki/Scripts)
