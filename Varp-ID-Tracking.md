@@ -83,7 +83,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |61|sheepherder_disposal||perm|
 |62|gobdip_progress|yes|perm|
 |63|runemysteries_progress|yes|perm|
-|64|exit_essence_mine_coord|no|perm|Used for when teleporting to the rune essence mine.|
+|64|exit_essence_mine_coord|no|perm||Used for when teleporting to the rune essence mine.|
 |65|waterfall_progress|yes|perm|
 |66|spell|no|perm||Used for magic combat.|
 |67|hetty_progress|yes|perm|
