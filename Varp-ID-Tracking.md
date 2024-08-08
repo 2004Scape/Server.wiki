@@ -46,15 +46,15 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |24|music5|yes|perm|src/scripts/music/|
 |25|music6|yes|perm|src/scripts/music/|
 |26|ikov_progress|yes|perm|
-|27|haunted_lever|no|perm||For Ernest the Chicken quest.|
-|28|manor_fountain_poisoned|no|perm||For Ernest the Chicken quest.|
+|27|ikov_lever|no|perm|
+|28|ikov_icearrowchest_coord|no|perm|
 |29|cook_progress|yes|perm|
 |30|drunkmonk_progress|yes|temp|
 |31|doric_progress|yes|temp|
 |32|haunted_progress|yes|perm|
-|33|gnome_course_progress|no|perm||Gnome agility course.|
-|34|barbarian_course_progress|no|temp||Barbarian Outpost agility course.|
-|35|wilderness_course_progress|no|temp||Wilderness agility course.|
+|33|haunted_lever|no|perm||For Ernest the Chicken quest.|
+|34|haunted_manor_fountain_poisoned|no|perm||For Ernest the Chicken quest.|
+|35|🟢||temp|
 |36|damagetype|no|temp||Used for combat.|
 |37|damagestyle|no|perm||Used for combat.|
 |38|lastcombat|no|perm||Used for the combat logout timer.|
@@ -80,18 +80,19 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |58|action_delay|no|perm||Name comes from leaked "%npc_action_delay"|
 |59|autocast_spell|no|perm||Used for magic combat.|
 |60|sheepherder_progress|yes|perm|
-|61|🟢||perm|
+|61|sheepherder_disposal||perm|
 |62|gobdip_progress|yes|perm|
 |63|runemysteries_progress|yes|perm|
-|64|warning_wilderness_teleport_lever|no|perm||
+|64|exit_essence_mine_coord|no|perm|Used for when teleporting to the rune essence mine.|
 |65|waterfall_progress|yes|perm|
 |66|spell|no|perm||Used for magic combat.|
 |67|hetty_progress|yes|perm|
 |68|biohazard_progress|yes|perm|
-|69|exit_essence_mine_coord|no|perm||Used for when teleporting to the rune essence mine.|
+|69|bioerrand|no|perm|
+|70|biodummy|no|perm|
 |70|plantation_employed|no|perm|
 |71|hunt_progress|yes|perm|
-|72|food_store_employed|no|temp|
+|72|hunt_store_employed|no|temp|
 |73|crate_bananas|no|temp|
 |74|crate_rum|no|temp|
 |75|boat_takeoff|yes|temp|
@@ -100,7 +101,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |78|pk_skull|no|perm|
 |79|xplamp|yes|perm|
 |80|druid_progress|yes|perm|
-|81|🟢||perm|
+|81|warning_wilderness_teleport_lever|no|perm|
 |82|prayer_guild|no|temp||Prayer guild joined.|
 |83|prayer_thickskin|yes|temp||Name is not confirmed.|
 |84|prayer_strengthburst|yes|perm||Name is not confirmed.|
@@ -124,7 +125,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |102|poison|yes|temp||Related to poison debuff timer. Leaked name.|
 |103|stunned|no|temp|
 |104|multiway|no|temp|
-|105|chest_macro_gas_coord|no|temp||Used for mining random event.|
+|105|🟢|no|temp||Used for mining random event.|
 |106|newcomers_pos|yes|temp|
 |107|priest_progress|yes|temp|
 |108|attackstyle_magic|yes|perm|
@@ -132,8 +133,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |110|trawler_catch|no|perm||From a picture leak on RuneStar.|
 |111|tree_progress|yes|perm|
 |112|itgronigen_progress|yes|
-|113|🟢|
-|114|🟢|
+|113|keepdoor_unlocked|no|
+|114|scorpius_given_symbol|no|
 |115|bank_noted|yes|perm|
 |116|zombiequeen_progress|yes|temp|
 |117|pk_prey1|no|temp|
@@ -170,11 +171,11 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |148|crest_progress|yes|perm|
 |149|open_book|no|perm|
 |150|grandtree_progress|yes|perm|
-|151|🟢||perm|
-|152|🟢||perm|
+|151|daconia_rock_root||perm|
+|152|femi_help||perm|
 |153|glider_takeoff|yes|perm|
 |154|shantay_jail_progress|no|perm||Shantay pass|
-|155|🟢||perm|
+|155|gnomeball_progress||perm|
 |156|target1|yes|perm||Ranging minigame interface|
 |157|target2|yes|perm||Ranging minigame interface|
 |158|target3|yes|perm||Ranging minigame interface|
@@ -200,8 +201,8 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |178|vampire_progress|yes|perm|
 |179|sheep_progress|yes|temp|
 |180|fluffs_progress|yes|perm|
-|181|🟢||perm|
-|182|🟢||perm|
+|181|fluffs_crate||perm|
+|182|cat_growth||perm|
 |183|dragon_ned_hired|no|perm||Used for Dragon Slayer quest.|
 |184|dragon_oracle|no|temp||Used for Dragon Slayer quest.|
 |185|dragon_wall|no|perm||Used for Dragon Slayer quest.|
@@ -224,11 +225,11 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |202|🟢|
 |203|mill_flour|no|
 |204|macro_event|no|||Used for random events.|
-|205|macro_event_uid|no|
+|205|macro_event_uid|
 |206|macro_whirlpool_counter|no|
-|207|🟢|
-|208|🟢|
-|209|🟢|
+|207|macro_gas_counter|no|
+|208|macro_ent_counter|no|
+|209|macro_chest_gas_coord|no|||Used for mining random event.|
 |210|smithing_bars|yes|
 |211|smithing_level|yes|
 |212|itwatchtower_progress|yes|
@@ -279,7 +280,7 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |257|tradepartner|no|||Used for player trading.|
 |258|tradestatus|no|||Used for player trading.|
 |259|mcannon_world|kinda|||Used for multicannon world id and setup cycle varbits on osrs. Basevar 259. Name not confirmed.|
-|260|🟢|
+|260|temp|no|
 |261|option1|yes|||Thessalia makeover interface|
 |262|option2|yes|||Thessalia makeover interface|
 |263|option3|yes|||Thessalia makeover interface|
@@ -293,9 +294,9 @@ Use [weirdgloop](https://chisel.weirdgloop.org/varbs/index#VarplayersHeader) to 
 |271|🟢|
 |272|varp_272|yes|||Related to the Magic spell Charge buff timer.|
 |273|prince_progress|yes|
-|274|🟢|
-|275|🟢|
-|276|🟢|
+|274|prince_keystatus|no|
+|275|follower_obj|
+|276|follower_uid|
 |277|antifire|kinda|
 |278|antipoison|no|
 |279|🟢|
