@@ -107,5 +107,9 @@ https://oldschool.runescape.wiki/w/Death#Changes
 ## No quest or skill guides / interfaces?
 * Correct.
 
+***
+
 ## No item select white outlines?
 * Correct.
+
+***
