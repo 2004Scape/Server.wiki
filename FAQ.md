@@ -7,11 +7,15 @@ https://oldschool.runescape.wiki/w/Death#Changes
 * If you died to a player, your items are visible to the killer for 1 minute. (Excluding the 3+1 protected items).
 * Untradable items (such as quest items) will be deleted forever. (Excluding the 3+1 protected items).
 
+***
+
 # Cutting Trees Through Fences?
 ![image](https://github.com/user-attachments/assets/a9c0de36-3ab8-4a1b-86a3-8fa86d5c9981)
 
 * Yes. See: https://youtu.be/BkxyTqejJ58?t=34
 * If you check on OSRS, these kind of spots were slightly changed later on.
+
+***
 
 # Some of my game settings are not saving?
 * Many options are temporary in 2004. This includes but not limited to:
@@ -20,54 +24,82 @@ https://oldschool.runescape.wiki/w/Death#Changes
 * Autocasting choice
 * Bank "Withdraw as item/note" toggle
 
+***
+
 # How long until beta?
 * Yes
 
+***
+
 # Mining sounds get out of sync with bronze pickaxe?
 * Does it match up with this video? https://youtu.be/SDSF7PAwP5E
+
+***
 
 # Ardougne wall collision issue?
 ![image](https://github.com/user-attachments/assets/e31920b5-f3f7-43d1-9de7-c8fad6bcde8b)
 * Yep authentic. Even OSRS has this problem in some areas:
 * ![image](https://github.com/user-attachments/assets/33757662-8229-46c2-9a4e-d794f0c66c5e)
 
+***
+
 # Can't cut dead tree by lumbridge church?
 ![image](https://github.com/user-attachments/assets/f68f6a57-a32b-466f-a6a9-75f9f97fd74b)
 * We aren't sure what it should do either. If you have proof let us know. (It's not a normal tree.) (It's not a demon tree.)
+
+***
 
 # Right-click Walk Here Goes to Wrong Tile?
 ![image](https://github.com/user-attachments/assets/9f759a1a-5a49-49ba-88bc-d705becc2e81)
 * This is authentic client behavior and yes it's a little annoying.
 
+***
+
 # If you drop an item on these tiles in Catherby you can not pick them up again?
 ![image](https://github.com/user-attachments/assets/87b8c390-ff96-47ac-bbc1-d54c7069774c)
 * This is authentic client behavior. **DO NOT DROP YOUR ITEMS HERE!!**
 
-# Fred the Farmer in Sheep Sheerer only takes one wool at a time?
+***
+
+# Fred the Farmer in Sheep Shearer only takes one wool at a time?
 * See: https://youtu.be/eQEYx8hwA_I?t=565
+
+***
 
 # HELP IM FREAKING STUCK IN THE FLAX FIELD???
 * This is authentic. Drop some flax and pick some to escape them!!!
 * Also check this out: https://oldschool.runescape.wiki/w/Update:Santa,_Flax_and_Castlewars
+
+***
 
 # Unable to interrupt Make 10 sets while smithing?
 * Is indeed authentic. See: https://youtu.be/Xud7h207rZc?t=286
 * https://youtu.be/vQixsBb7wPQ?t=80
 * https://oldschool.runescape.wiki/w/Update:Dev_Blog:_Third_Old_School_RuneScape_Content_Poll
 
+***
+
 # Stuck in run-mode?
 * This happens when you held down *CTRL* key and clicked outside of the client window. Press the key again to unstuck it.
 * Common with *CTRL* and *ALT* keys.
 * Yes this is authentic client behavior.
 
+***
+
 # I can use any tier axe to chop trees?
 * No woodcutting requirements for axes in 2004 only attack.
 * https://web.archive.org/web/20040622013913/http://runehq.com/viewguidedb.php?id=00330
 
+***
+
 # My accuracy amulet isn't accurately rendered?
 * We can't control how the client renders the models. This is real.
+
+***
 
 # Close window no close fletching?
 ![image](https://github.com/user-attachments/assets/098f1a13-33b0-4bbe-a57c-537762571aba)
 * It does work but the clicking box for it is off center.
 * I agree it is annoying too.
+
+***
