@@ -1,3 +1,4 @@
+### [FAQ](https://github.com/2004Scape/Server/wiki/FAQ)
 ### [Feature Complete Progress](https://github.com/2004scape/Server/wiki/Feature-Complete-Progress)
 ### [Questions](https://github.com/2004scape/Server/wiki/Questions)
 
