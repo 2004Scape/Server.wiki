@@ -103,3 +103,9 @@ https://oldschool.runescape.wiki/w/Death#Changes
 * I agree it is annoying too.
 
 ***
+
+## No quest or skill guides / interfaces?
+* Correct.
+
+## No item select white outlines?
+* Correct.
