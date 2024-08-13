@@ -127,3 +127,16 @@ https://oldschool.runescape.wiki/w/Death#Changes
 * Also see the fishing mention above ^
 
 ***
+
+## Some item chat boxes are off center?
+![image](https://github.com/user-attachments/assets/8c7ad2b5-7574-4b12-99c3-7483058c372a)
+* Off-center item chat boxes are era authentic.
+* However we do not have every single proof of every single item.
+* We cannot confirm nor deny if some of these are authentic because of lack of evidence.
+* Here is an example from 2004 where it is centered...
+* ![you can now make mithril plate bodies (2004)](https://github.com/user-attachments/assets/6beb6be5-bc67-4759-9e65-f47799986d8b)
+* Here is another example where it is not centered...
+* ![you've found some gloves](https://github.com/user-attachments/assets/e9ae1231-e01c-4c14-b427-872f8464e4c4)
+* We have a collection of images here: https://github.com/ultraviolet-jordan/noneofyourbusiness but we need to find more.
+
+***
