@@ -4,7 +4,7 @@ _***All information is subject for change if anyone has evidence/proof to backup
 ## Dropped items on death show immediately for others?
 https://oldschool.runescape.wiki/w/Death#Changes
 * If you died to a npc, your items appear instantly to other players for 2 minutes. (Excluding the 3+1 protected items).
-* If you died to a player, your items are visible to the killer for 1 minute. (Excluding the 3+1 protected items).
+* If you died to a player, your items are visible to the killer for 1 minute then goes public. (Excluding the 3+1 protected items).
 * Untradable items (such as quest items) will be deleted forever. (Excluding the 3+1 protected items).
 
 ***
