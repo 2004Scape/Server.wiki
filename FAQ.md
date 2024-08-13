@@ -123,7 +123,7 @@ https://oldschool.runescape.wiki/w/Death#Changes
 ***
 
 ## Combat animations stall movement?
-* This is also authentic. Most animations during this time stall you (same with npc animations).
+* This is also authentic. Most animations during this time stall you (same with npc animations) (client-sided stall).
 * Also see the fishing spot mention above ^
 
 ***
