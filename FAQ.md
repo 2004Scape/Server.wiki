@@ -117,7 +117,7 @@ https://oldschool.runescape.wiki/w/Death#Changes
 ## I am able to fish not standing next to the spot?
 ![image](https://github.com/user-attachments/assets/6cac04a6-80f7-40c8-af14-af818d8541e2)
 * This is authentic. If you do `::debug` you can see your true tile.
-* Here is an original pic of someone catching lobbies in the sand:
+* Here is an original pic of players catching lobbies in the sand:
 * ![image](https://github.com/user-attachments/assets/fe3bd979-1136-4692-84ab-3e03adb95665)
 
 ***
