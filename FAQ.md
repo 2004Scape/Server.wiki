@@ -113,3 +113,17 @@ https://oldschool.runescape.wiki/w/Death#Changes
 * Correct.
 
 ***
+
+## I am able to fish not standing next to the spot?
+![image](https://github.com/user-attachments/assets/6cac04a6-80f7-40c8-af14-af818d8541e2)
+* This is authentic. If you do `::debug` you can see your true tile.
+* Here is an original pic of someone catching lobbies in the sand:
+* ![image](https://github.com/user-attachments/assets/fe3bd979-1136-4692-84ab-3e03adb95665)
+
+***
+
+## Combat animations stall movement?
+* This is also authentic. Most animations during this time stall you (same with npc animations).
+* Also see the fishing spot mention above ^
+
+***
