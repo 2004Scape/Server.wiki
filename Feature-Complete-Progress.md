@@ -19,7 +19,7 @@ Content remaining for F2P-complete
 
 Content remaining for P2P-complete
 - Quests
-- Drop tables misc interactions etc same type of effort as F2P
+- Drop tables, misc interactions, etc same type of effort as F2P
 ```
 
 ## Areas
@@ -61,11 +61,9 @@ Completed:
 * Party Room
 * Shooting Range
 * Fishing Trawler
+* Treasure Trails
 
-Remaining:
-* Treasure Trails (WIP)
-
-**5 out of 6**
+**6 out of 6**
 
 ## Quests
 
