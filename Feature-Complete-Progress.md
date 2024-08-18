@@ -99,45 +99,45 @@ None
 ### Members Quests
 
 Complete:
-* Druidic Ritual
-* Fishing Contest
-* Lost City
-* Monk's Friend
-* Plague City
-* Scorpion Catcher
-* Tribal Totem
 * Alfred Grimhand's Barcrawl (unlisted miniquest)
-* Sea Slug Quest
-
-Remaining:
 * Big Chompy Bird Hunting
 * Biohazard
 * Clock Tower
-* Digsite Quest
+* Druidic Ritual
 * Dwarf Cannon
-* Family Crest
 * Fight Arena
+* Fishing Contest
 * Gertrude's Cat
-* The Grant Tree
+* The Grand Tree
 * Hazeel Cult
-* Hero's Quest
 * Holy Grail
 * Jungle Potion
-* Legends Quest
+* Lost City
 * Merlin's Crystal
+* Monk's Friend
 * Murder Mystery
 * Observatory Quest
+* Plague City
+* Scorpion Catcher
+* Sea Slug Quest
 * Sheep Herder
-* Shilo Village
 * Temple of Ikov
-* The Tourist Trap
 * Tree Gnome Village
-* Underground Pass
-* Watch Tower
+* Tribal Totem
 * Waterfall Quest
 * Witches House
 
-**17 out of 35**
+Remaining:
+* Digsite Quest
+* Family Crest
+* Hero's Quest
+* Legends Quest
+* Shilo Village
+* The Tourist Trap
+* Underground Pass
+* Watch Tower
+
+**27 out of 35**
 
 ## Skills
 
