@@ -18,7 +18,6 @@ Content remaining for F2P-complete
 - Triple checking rates and drop tables, misc interactions, current quests code, map_members checks
 
 Content remaining for P2P-complete
-- Minigames
 - Quests
 - Drop tables misc interactions etc same type of effort as F2P
 ```
