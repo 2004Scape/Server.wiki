@@ -142,7 +142,7 @@ https://oldschool.runescape.wiki/w/Death#Changes
 ***
 
 ## Did you know?
-* If 200 or more unique repositories on GitHub use RuneScript, we can actually PR to Github Linguist to add RuneScript language syntax support on GitHub itself.
+* If 200 or more unique repositories on GitHub use RuneScript (non-forks), we can actually PR to Github Linguist to add RuneScript language syntax support on GitHub itself.
 * The Syntax support is already developed here: https://github.com/2004Scape/RuneScriptLanguage
 
 ***
