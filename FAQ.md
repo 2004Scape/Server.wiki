@@ -140,3 +140,7 @@ https://oldschool.runescape.wiki/w/Death#Changes
 * We have a collection of images here: https://github.com/ultraviolet-jordan/noneofyourbusiness but we need to find more.
 
 ***
+
+## Did you know?
+* If 200 or more repositories on GitHub use RuneScript, we can actually PR to Github Linguist to add RuneScript syntax support on GitHub itself.
+* The Syntax support is already developed here: https://github.com/2004Scape/RuneScriptLanguage
