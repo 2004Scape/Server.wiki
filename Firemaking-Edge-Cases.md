@@ -41,7 +41,7 @@ https://github.com/user-attachments/assets/32456377-b201-40c1-8b31-c065a10bfb13
 
 
 ## Double firemaking trick
-When `p_opobj()` is called, the player will move to and interact with the current active OBJ of the scrip. In the logic that pushes the player, if the player interacted with the OBJ in the previous tick, the movement towards the OBJ is preserved (i have no idea why its coded this way). This creates some interesting scenarios where if you instant firemake whilst lighting a log normally, you're delayed an extra tick and you move east instead of west.
+When `p_opobj()` is called, the player will move to and interact with the current active OBJ of the script. In the logic that pushes the player, if the player interacted with the OBJ in the previous tick, the movement towards the OBJ is preserved (i have no idea why its coded this way). This creates some interesting scenarios where if you instant firemake whilst lighting a log normally, you're delayed an extra tick and you move east instead of west.
 
 https://github.com/user-attachments/assets/95fd918b-dfad-48ff-a44b-62157062f1e7
 
