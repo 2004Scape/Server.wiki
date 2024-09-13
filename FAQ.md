@@ -9,6 +9,12 @@ https://oldschool.runescape.wiki/w/Death#Changes
 
 ***
 
+## My PK skull disappeared mid-fight?
+https://oldschool.runescape.wiki/w/Update:Grand_Exchange_Tax_%26_Item_Sink
+For those unfamiliar with PvP, when attacking another player you receive a PK Skull marker which lasts for 30 minutes. In this time, it’s possible to get into a fight with someone with 29 minutes and 30 seconds left, causing the marker to disappear during combat. This means that in addition to losing your Skull, there’s a chance your opponent will receive a Skull from hitting you – negating your own risk and adding to theirs. To fix this, we’ve made it so that PvP Skulls no longer time out while in PvP combat.
+
+***
+
 ## Cutting Trees Through Fences?
 ![image](https://github.com/user-attachments/assets/a9c0de36-3ab8-4a1b-86a3-8fa86d5c9981)
 
