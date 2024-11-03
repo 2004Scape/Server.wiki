@@ -31,3 +31,4 @@
 ### [Jordan's Notes](https://github.com/2004scape/Server/wiki/Jordan-Notes)
 ### [World Processing Cycle](https://github.com/2004scape/Server/wiki/World-Processing-Cycle)
 ### [Zone Protocol](https://github.com/2004scape/Server/wiki/Zone-Protocol)
+### [Free 2 Play Zones](https://github.com/2004Scape/Server/wiki/Free-2-Play-Zones)
