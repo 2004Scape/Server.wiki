@@ -7,9 +7,6 @@ Content is written to our best understanding of mechanics and we aim to implemen
 ```
 TODO
 
-Engine
-- Friend server
-
 Client
 - Multiple sound effects can play at once currently
 
