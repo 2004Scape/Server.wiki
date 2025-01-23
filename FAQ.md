@@ -168,6 +168,6 @@ https://www.youtube.com/watch?v=rPzUZDYAiqs
 ***
 
 ## I keep disconnecting when I login.
-* If on older hardware and/or slow internet speeds, you may experience disconnection when logging into the game. The client only processes up to 5 packets at a time, and if the client is stuck downloading map data for too long, you will disconnect because the client never told the server to do a `NO_TIMEOUT` packet.
+* If on older hardware and/or slow internet speeds, you may experience disconnection when logging into the game. The client only processes up to 5 packets at a time, and if the client is stuck downloading map data for too long, you will disconnect because the client never told the server to do a `NO_TIMEOUT` packet fast enough.
 
 ***
