@@ -159,7 +159,7 @@ For those unfamiliar with PvP, when attacking another player you receive a PK Sk
 ***
 
 ## Npc or Player stuck sat?
-* We don't believe this to be a server issue. We believe there is some sort of client bug that causes this, possibly missed packets or something due to network disruption. This was/is a problem in RuneScape/Old School RuneScape.
+* We don't believe this to be a server issue. We believe there is some sort of authentic client bug that causes this, possibly missed packets or something due to network disruption. This was/is a problem in RuneScape/Old School RuneScape.
 
 ![image](https://github.com/user-attachments/assets/c45f71fe-38cd-4309-8ea6-dcb686341da1)
 
