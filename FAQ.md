@@ -168,6 +168,5 @@ https://www.youtube.com/watch?v=rPzUZDYAiqs
 ***
 
 ## Disconnect on first login after creating a new account
-* If on older hardware and/or slow internet speeds, you may experience disconnection when logging into the game for the first time causing you to miss character design. The client only processes up to 5 packets at a time, and you will disconnect because the client never told the server to send the 6th NO_TIMEOUT packet fast enough.
-now I can remove this info from my readme and we have it all in 1 place lol DONT COPY THIS LINE
+* If on older hardware and/or slow internet speeds, you may experience disconnection when logging into the game for the first time causing you to miss character design. The client only processes up to 5 packets at a time, and you will disconnect because the client never told the server to send the 6th `NO_TIMEOUT` packet fast enough.
 ***
